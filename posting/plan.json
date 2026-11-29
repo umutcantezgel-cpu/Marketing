@@ -1,8 +1,8 @@
 {
  "start": "2026-11-02",
- "heute": "2026-11-28",
- "lauf": "2026-11-28T15:02:08",
- "voriger_lauf": "2026-11-26T05:36:25",
+ "heute": "2026-11-29",
+ "lauf": "2026-11-29T05:36:10",
+ "voriger_lauf": "2026-11-28T15:02:08",
  "firmen": {
   "coday": {
    "eintraege": [
@@ -1265,34 +1265,6 @@
   "bad-energie": {
    "eintraege": [
     {
-     "datum": "2026-11-29",
-     "art": "feed",
-     "post": "BE-116",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "BE-116"
-     ],
-     "titel": "Erster Advent",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-11-29",
-     "art": "story",
-     "post": "BE-065",
-     "nr": 1,
-     "typ": "story",
-     "ids": [
-      "BE-065"
-     ],
-     "titel": "Story-Umfrage: Alter der Heizung",
-     "sticker": true,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
      "datum": "2026-11-30",
      "art": "feed",
      "post": "BE-005",
@@ -1365,13 +1337,13 @@
     {
      "datum": "2026-12-02",
      "art": "story",
-     "post": "BE-066",
+     "post": "BE-065",
      "nr": 1,
      "typ": "story",
      "ids": [
-      "BE-066"
+      "BE-065"
      ],
-     "titel": "Story-Umfrage: Wanne oder Dusche",
+     "titel": "Story-Umfrage: Alter der Heizung",
      "sticker": true,
      "quelle": "auffueller",
      "wartet": []
@@ -1421,13 +1393,13 @@
     {
      "datum": "2026-12-05",
      "art": "story",
-     "post": "BE-067",
+     "post": "BE-066",
      "nr": 1,
      "typ": "story",
      "ids": [
-      "BE-067"
+      "BE-066"
      ],
-     "titel": "Story: Termin anfragen",
+     "titel": "Story-Umfrage: Wanne oder Dusche",
      "sticker": true,
      "quelle": "auffueller",
      "wartet": []
@@ -1435,34 +1407,16 @@
     {
      "datum": "2026-12-06",
      "art": "feed",
-     "post": "BE-001",
+     "post": "BE-049",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "BE-001"
+      "BE-049"
      ],
-     "titel": "100 Jahre: Hauptmotiv",
+     "titel": "Heizungsdruck prüfen",
      "sticker": false,
      "quelle": "auffueller",
-     "wartet": [
-      "BE-001"
-     ]
-    },
-    {
-     "datum": "2026-12-06",
-     "art": "story",
-     "post": "BE-120",
-     "nr": 1,
-     "typ": "story",
-     "ids": [
-      "BE-120"
-     ],
-     "titel": "Story: 100 Jahre: Hauptmotiv",
-     "sticker": false,
-     "quelle": "zu BE-001",
-     "wartet": [
-      "BE-120"
-     ]
+     "wartet": []
     },
     {
      "datum": "2026-12-07",
@@ -1495,33 +1449,33 @@
     {
      "datum": "2026-12-08",
      "art": "feed",
-     "post": "BE-003",
+     "post": "BE-001",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "BE-003"
+      "BE-001"
      ],
-     "titel": "Heizungsförderung",
+     "titel": "100 Jahre: Hauptmotiv",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": [
-      "BE-003"
+      "BE-001"
      ]
     },
     {
      "datum": "2026-12-08",
      "art": "story",
-     "post": "BE-121",
+     "post": "BE-120",
      "nr": 1,
      "typ": "story",
      "ids": [
-      "BE-121"
+      "BE-120"
      ],
-     "titel": "Story: Heizungsförderung",
+     "titel": "Story: 100 Jahre: Hauptmotiv",
      "sticker": false,
-     "quelle": "zu BE-003",
+     "quelle": "zu BE-001",
      "wartet": [
-      "BE-121"
+      "BE-120"
      ]
     },
     {
@@ -1541,49 +1495,47 @@
     {
      "datum": "2026-12-09",
      "art": "story",
-     "post": "BE-068",
+     "post": "BE-067",
      "nr": 1,
      "typ": "story",
      "ids": [
-      "BE-068"
+      "BE-067"
      ],
-     "titel": "Story: 100 Jahre Bad & Energie",
+     "titel": "Story: Termin anfragen",
      "sticker": true,
      "quelle": "auffueller",
-     "wartet": [
-      "BE-068"
-     ]
+     "wartet": []
     },
     {
      "datum": "2026-12-10",
      "art": "feed",
-     "post": "BE-016",
+     "post": "BE-003",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "BE-016"
+      "BE-003"
      ],
-     "titel": "Ausbildung",
+     "titel": "Heizungsförderung",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": [
-      "BE-016"
+      "BE-003"
      ]
     },
     {
      "datum": "2026-12-10",
      "art": "story",
-     "post": "BE-126",
+     "post": "BE-121",
      "nr": 1,
      "typ": "story",
      "ids": [
-      "BE-126"
+      "BE-121"
      ],
-     "titel": "Story: Ausbildung",
+     "titel": "Story: Heizungsförderung",
      "sticker": false,
-     "quelle": "zu BE-016",
+     "quelle": "zu BE-003",
      "wartet": [
-      "BE-126"
+      "BE-121"
      ]
     },
     {
@@ -1605,31 +1557,33 @@
     {
      "datum": "2026-12-12",
      "art": "feed",
-     "post": "BE-049",
+     "post": "BE-016",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "BE-049"
+      "BE-016"
      ],
-     "titel": "Heizungsdruck prüfen",
+     "titel": "Ausbildung",
      "sticker": false,
      "quelle": "auffueller",
-     "wartet": []
+     "wartet": [
+      "BE-016"
+     ]
     },
     {
      "datum": "2026-12-12",
      "art": "story",
-     "post": "BE-089",
+     "post": "BE-126",
      "nr": 1,
      "typ": "story",
      "ids": [
-      "BE-089"
+      "BE-126"
      ],
-     "titel": "Story-Quiz: Förderantrag vor Baubeginn",
-     "sticker": true,
-     "quelle": "auffueller",
+     "titel": "Story: Ausbildung",
+     "sticker": false,
+     "quelle": "zu BE-016",
      "wartet": [
-      "BE-089"
+      "BE-126"
      ]
     },
     {
@@ -1645,6 +1599,22 @@
      "sticker": false,
      "quelle": "auffueller",
      "wartet": []
+    },
+    {
+     "datum": "2026-12-13",
+     "art": "story",
+     "post": "BE-068",
+     "nr": 1,
+     "typ": "story",
+     "ids": [
+      "BE-068"
+     ],
+     "titel": "Story: 100 Jahre Bad & Energie",
+     "sticker": true,
+     "quelle": "auffueller",
+     "wartet": [
+      "BE-068"
+     ]
     },
     {
      "datum": "2026-12-14",
@@ -1671,20 +1641,6 @@
      ],
      "titel": "Heizung bei Abwesenheit",
      "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-15",
-     "art": "story",
-     "post": "BE-099",
-     "nr": 1,
-     "typ": "story",
-     "ids": [
-      "BE-099"
-     ],
-     "titel": "Story-Umfrage: Fliesen hell oder dunkel",
-     "sticker": true,
      "quelle": "auffueller",
      "wartet": []
     },
@@ -1735,6 +1691,22 @@
      "wartet": []
     },
     {
+     "datum": "2026-12-17",
+     "art": "story",
+     "post": "BE-089",
+     "nr": 1,
+     "typ": "story",
+     "ids": [
+      "BE-089"
+     ],
+     "titel": "Story-Quiz: Förderantrag vor Baubeginn",
+     "sticker": true,
+     "quelle": "auffueller",
+     "wartet": [
+      "BE-089"
+     ]
+    },
+    {
      "datum": "2026-12-18",
      "art": "feed",
      "post": "BE-019",
@@ -1747,22 +1719,6 @@
      "sticker": false,
      "quelle": "plan",
      "wartet": []
-    },
-    {
-     "datum": "2026-12-18",
-     "art": "story",
-     "post": "BE-100",
-     "nr": 1,
-     "typ": "story",
-     "ids": [
-      "BE-100"
-     ],
-     "titel": "Story: Zuschuss mit Pflegegrad",
-     "sticker": true,
-     "quelle": "auffueller",
-     "wartet": [
-      "BE-100"
-     ]
     },
     {
      "datum": "2026-12-19",
@@ -1793,6 +1749,20 @@
      "wartet": []
     },
     {
+     "datum": "2026-12-20",
+     "art": "story",
+     "post": "BE-099",
+     "nr": 1,
+     "typ": "story",
+     "ids": [
+      "BE-099"
+     ],
+     "titel": "Story-Umfrage: Fliesen hell oder dunkel",
+     "sticker": true,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
      "datum": "2026-12-21",
      "art": "feed",
      "post": "BE-015",
@@ -1804,20 +1774,6 @@
      "titel": "Online-Termin",
      "sticker": false,
      "quelle": "plan",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-21",
-     "art": "story",
-     "post": "BE-105",
-     "nr": 1,
-     "typ": "story",
-     "ids": [
-      "BE-105"
-     ],
-     "titel": "Story-Umfrage: Photovoltaik",
-     "sticker": true,
-     "quelle": "auffueller",
      "wartet": []
     },
     {
@@ -1851,6 +1807,22 @@
      ]
     },
     {
+     "datum": "2026-12-23",
+     "art": "story",
+     "post": "BE-108",
+     "nr": 1,
+     "typ": "story",
+     "ids": [
+      "BE-108"
+     ],
+     "titel": "Story-Quiz: Seit wann gibt es uns",
+     "sticker": true,
+     "quelle": "auffueller",
+     "wartet": [
+      "BE-108"
+     ]
+    },
+    {
      "datum": "2026-12-24",
      "art": "feed",
      "post": "BE-K1",
@@ -1879,22 +1851,6 @@
      ]
     },
     {
-     "datum": "2026-12-24",
-     "art": "story",
-     "post": "BE-108",
-     "nr": 1,
-     "typ": "story",
-     "ids": [
-      "BE-108"
-     ],
-     "titel": "Story-Quiz: Seit wann gibt es uns",
-     "sticker": true,
-     "quelle": "auffueller",
-     "wartet": [
-      "BE-108"
-     ]
-    },
-    {
      "datum": "2026-12-26",
      "art": "feed",
      "post": "BE-002",
@@ -1911,6 +1867,22 @@
      ]
     },
     {
+     "datum": "2026-12-26",
+     "art": "story",
+     "post": "BE-100",
+     "nr": 1,
+     "typ": "story",
+     "ids": [
+      "BE-100"
+     ],
+     "titel": "Story: Zuschuss mit Pflegegrad",
+     "sticker": true,
+     "quelle": "auffueller",
+     "wartet": [
+      "BE-100"
+     ]
+    },
+    {
      "datum": "2026-12-27",
      "art": "feed",
      "post": "BE-111",
@@ -1924,22 +1896,6 @@
      "quelle": "auffueller",
      "wartet": [
       "BE-111"
-     ]
-    },
-    {
-     "datum": "2026-12-27",
-     "art": "story",
-     "post": "BE-109",
-     "nr": 1,
-     "typ": "story",
-     "ids": [
-      "BE-109"
-     ],
-     "titel": "Story: Handwerk mit Zukunft",
-     "sticker": true,
-     "quelle": "auffueller",
-     "wartet": [
-      "BE-109"
      ]
     },
     {
@@ -1971,6 +1927,20 @@
      "wartet": []
     },
     {
+     "datum": "2026-12-29",
+     "art": "story",
+     "post": "BE-105",
+     "nr": 1,
+     "typ": "story",
+     "ids": [
+      "BE-105"
+     ],
+     "titel": "Story-Umfrage: Photovoltaik",
+     "sticker": true,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
      "datum": "2026-12-30",
      "art": "feed",
      "post": "BE-048",
@@ -1982,20 +1952,6 @@
      "titel": "Heizkörper entlüften",
      "sticker": false,
      "quelle": "plan",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-30",
-     "art": "story",
-     "post": "BE-119",
-     "nr": 1,
-     "typ": "story",
-     "ids": [
-      "BE-119"
-     ],
-     "titel": "Story-Umfrage: Vorsatz fürs neue Jahr",
-     "sticker": true,
-     "quelle": "auffueller",
      "wartet": []
     },
     {
@@ -2026,6 +1982,20 @@
      "titel": "Gutes neues Jahr",
      "sticker": false,
      "quelle": "plan",
+     "wartet": []
+    },
+    {
+     "datum": "2027-01-01",
+     "art": "story",
+     "post": "BE-119",
+     "nr": 1,
+     "typ": "story",
+     "ids": [
+      "BE-119"
+     ],
+     "titel": "Story-Umfrage: Vorsatz fürs neue Jahr",
+     "sticker": true,
+     "quelle": "auffueller",
      "wartet": []
     },
     {
@@ -2072,6 +2042,22 @@
      "quelle": "plan",
      "wartet": [
       "BE-004"
+     ]
+    },
+    {
+     "datum": "2027-01-04",
+     "art": "story",
+     "post": "BE-109",
+     "nr": 1,
+     "typ": "story",
+     "ids": [
+      "BE-109"
+     ],
+     "titel": "Story: Handwerk mit Zukunft",
+     "sticker": true,
+     "quelle": "auffueller",
+     "wartet": [
+      "BE-109"
      ]
     },
     {
@@ -2751,41 +2737,19 @@
      "wartet": []
     }
    ],
-   "nicht_eingeplant": [],
+   "nicht_eingeplant": [
+    {
+     "post": "BE-116",
+     "titel": "Erster Advent",
+     "grund": "Zeitfenster bis 2026-11-29 verpasst"
+    }
+   ],
    "monatslimit": {},
    "wartet_ohne_termin": [],
    "nach_frist": []
   },
   "tezgel": {
    "eintraege": [
-    {
-     "datum": "2026-11-29",
-     "art": "feed",
-     "post": "TZ-110",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "TZ-110"
-     ],
-     "titel": "Erster Advent",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-11-29",
-     "art": "story",
-     "post": "TZ-065",
-     "nr": 1,
-     "typ": "story",
-     "ids": [
-      "TZ-065"
-     ],
-     "titel": "Umfrage: Wanne oder Dusche",
-     "sticker": true,
-     "quelle": "auffueller",
-     "wartet": []
-    },
     {
      "datum": "2026-11-30",
      "art": "feed",
@@ -2798,6 +2762,20 @@
      "titel": "Staubschutz",
      "sticker": false,
      "quelle": "plan",
+     "wartet": []
+    },
+    {
+     "datum": "2026-11-30",
+     "art": "story",
+     "post": "TZ-065",
+     "nr": 1,
+     "typ": "story",
+     "ids": [
+      "TZ-065"
+     ],
+     "titel": "Umfrage: Wanne oder Dusche",
+     "sticker": true,
+     "quelle": "auffueller",
      "wartet": []
     },
     {
@@ -2829,20 +2807,6 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-02",
-     "art": "story",
-     "post": "TZ-113",
-     "nr": 1,
-     "typ": "story",
-     "ids": [
-      "TZ-113"
-     ],
-     "titel": "Frage: Was stört Sie am Bad",
-     "sticker": true,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
      "datum": "2026-12-03",
      "art": "feed",
      "post": "TZ-045",
@@ -2853,6 +2817,20 @@
      ],
      "titel": "Treppe innen",
      "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-03",
+     "art": "story",
+     "post": "TZ-113",
+     "nr": 1,
+     "typ": "story",
+     "ids": [
+      "TZ-113"
+     ],
+     "titel": "Frage: Was stört Sie am Bad",
+     "sticker": true,
      "quelle": "auffueller",
      "wartet": []
     },
@@ -2885,7 +2863,21 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-05",
+     "datum": "2026-12-06",
+     "art": "feed",
+     "post": "TZ-053",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "TZ-053"
+     ],
+     "titel": "Marmor und Kalkstein",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-06",
      "art": "story",
      "post": "TZ-114",
      "nr": 1,
@@ -2899,7 +2891,7 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-06",
+     "datum": "2026-12-07",
      "art": "feed",
      "post": "TZ-018",
      "nr": 1,
@@ -2915,7 +2907,7 @@
      ]
     },
     {
-     "datum": "2026-12-07",
+     "datum": "2026-12-08",
      "art": "feed",
      "post": "TZ-001",
      "nr": 1,
@@ -2931,7 +2923,7 @@
      ]
     },
     {
-     "datum": "2026-12-07",
+     "datum": "2026-12-08",
      "art": "story",
      "post": "TZ-121",
      "nr": 1,
@@ -2944,38 +2936,6 @@
      "quelle": "zu TZ-001",
      "wartet": [
       "TZ-121"
-     ]
-    },
-    {
-     "datum": "2026-12-08",
-     "art": "feed",
-     "post": "TZ-002",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "TZ-002"
-     ],
-     "titel": "Dusche ohne Stufe",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": [
-      "TZ-002"
-     ]
-    },
-    {
-     "datum": "2026-12-08",
-     "art": "story",
-     "post": "TZ-122",
-     "nr": 1,
-     "typ": "story",
-     "ids": [
-      "TZ-122"
-     ],
-     "titel": "Story: Dusche ohne Stufe",
-     "sticker": false,
-     "quelle": "zu TZ-002",
-     "wartet": [
-      "TZ-122"
      ]
     },
     {
@@ -3011,33 +2971,33 @@
     {
      "datum": "2026-12-10",
      "art": "feed",
-     "post": "TZ-003",
+     "post": "TZ-002",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "TZ-003"
+      "TZ-002"
      ],
-     "titel": "Große Fliesen",
+     "titel": "Dusche ohne Stufe",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": [
-      "TZ-003"
+      "TZ-002"
      ]
     },
     {
      "datum": "2026-12-10",
      "art": "story",
-     "post": "TZ-123",
+     "post": "TZ-122",
      "nr": 1,
      "typ": "story",
      "ids": [
-      "TZ-123"
+      "TZ-122"
      ],
-     "titel": "Story: Große Fliesen",
+     "titel": "Story: Dusche ohne Stufe",
      "sticker": false,
-     "quelle": "zu TZ-003",
+     "quelle": "zu TZ-002",
      "wartet": [
-      "TZ-123"
+      "TZ-122"
      ]
     },
     {
@@ -3059,6 +3019,38 @@
     {
      "datum": "2026-12-12",
      "art": "feed",
+     "post": "TZ-003",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "TZ-003"
+     ],
+     "titel": "Große Fliesen",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": [
+      "TZ-003"
+     ]
+    },
+    {
+     "datum": "2026-12-12",
+     "art": "story",
+     "post": "TZ-123",
+     "nr": 1,
+     "typ": "story",
+     "ids": [
+      "TZ-123"
+     ],
+     "titel": "Story: Große Fliesen",
+     "sticker": false,
+     "quelle": "zu TZ-003",
+     "wartet": [
+      "TZ-123"
+     ]
+    },
+    {
+     "datum": "2026-12-13",
+     "art": "feed",
      "post": "TZ-006",
      "nr": 1,
      "typ": "bild",
@@ -3073,7 +3065,7 @@
      ]
     },
     {
-     "datum": "2026-12-12",
+     "datum": "2026-12-13",
      "art": "story",
      "post": "TZ-066",
      "nr": 1,
@@ -3086,38 +3078,6 @@
      "quelle": "auffueller",
      "wartet": [
       "TZ-066"
-     ]
-    },
-    {
-     "datum": "2026-12-13",
-     "art": "feed",
-     "post": "TZ-015",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "TZ-015"
-     ],
-     "titel": "Abdichtung nach DIN 18534",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": [
-      "TZ-015"
-     ]
-    },
-    {
-     "datum": "2026-12-13",
-     "art": "story",
-     "post": "TZ-125",
-     "nr": 1,
-     "typ": "story",
-     "ids": [
-      "TZ-125"
-     ],
-     "titel": "Story: Abdichtung nach DIN 18534",
-     "sticker": false,
-     "quelle": "zu TZ-015",
-     "wartet": [
-      "TZ-125"
      ]
     },
     {
@@ -3137,33 +3097,33 @@
     {
      "datum": "2026-12-15",
      "art": "feed",
-     "post": "TZ-017",
+     "post": "TZ-015",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "TZ-017"
+      "TZ-015"
      ],
-     "titel": "Zuschuss der Pflegekasse",
+     "titel": "Abdichtung nach DIN 18534",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": [
-      "TZ-017"
+      "TZ-015"
      ]
     },
     {
      "datum": "2026-12-15",
      "art": "story",
-     "post": "TZ-126",
+     "post": "TZ-125",
      "nr": 1,
      "typ": "story",
      "ids": [
-      "TZ-126"
+      "TZ-125"
      ],
-     "titel": "Story: Zuschuss der Pflegekasse",
+     "titel": "Story: Abdichtung nach DIN 18534",
      "sticker": false,
-     "quelle": "zu TZ-017",
+     "quelle": "zu TZ-015",
      "wartet": [
-      "TZ-126"
+      "TZ-125"
      ]
     },
     {
@@ -3199,16 +3159,34 @@
     {
      "datum": "2026-12-17",
      "art": "feed",
-     "post": "TZ-053",
+     "post": "TZ-017",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "TZ-053"
+      "TZ-017"
      ],
-     "titel": "Marmor und Kalkstein",
+     "titel": "Zuschuss der Pflegekasse",
      "sticker": false,
      "quelle": "auffueller",
-     "wartet": []
+     "wartet": [
+      "TZ-017"
+     ]
+    },
+    {
+     "datum": "2026-12-17",
+     "art": "story",
+     "post": "TZ-126",
+     "nr": 1,
+     "typ": "story",
+     "ids": [
+      "TZ-126"
+     ],
+     "titel": "Story: Zuschuss der Pflegekasse",
+     "sticker": false,
+     "quelle": "zu TZ-017",
+     "wartet": [
+      "TZ-126"
+     ]
     },
     {
      "datum": "2026-12-18",
@@ -4256,6 +4234,11 @@
      "post": "TZ-U01",
      "titel": "Projektfoto Instagram-fertig (eigenes Foto)",
      "grund": "eigenes Foto nötig, Termin 2026-12-21 ging an einen anderen Post"
+    },
+    {
+     "post": "TZ-110",
+     "titel": "Erster Advent",
+     "grund": "Zeitfenster bis 2026-11-29 verpasst"
     }
    ],
    "monatslimit": {},
