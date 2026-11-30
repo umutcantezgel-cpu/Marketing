@@ -3,6 +3,9 @@
   "readme_plan_ab": "2026-11-02",
   "vorlauf_tage": 7,
   "zeitzone": "Europe/Berlin",
+  "buffer_organisation": "6b0dc0348f42c4e1f7a7164d",
+  "showcase_medien_url": "https://raw.githubusercontent.com/umutcantezgel-cpu/Marketing-Bilder/main/Coday/showcase/{datei}",
+  "showcase_medien_ordner": "~/Marketing-Bilder/Coday/showcase",
   "bild_repo": "umutcantezgel-cpu/Marketing-Bilder",
   "bild_repo_ordner": "~/Marketing-Bilder",
   "bild_url": "https://raw.githubusercontent.com/umutcantezgel-cpu/Marketing/main/{pfad}",
@@ -12,19 +15,27 @@
   "zurueckhalten": {
     "CD-067": "Die Caption verweist auf eine Erklärung im ersten Kommentar, die noch fehlt",
     "CD-069": "Die Erklärung zu Next.js fehlt noch (in der Caption oder als ersten Kommentar ergänzen)",
-    "CD-082": "Leistungsumfang mit dem aktuellen Wartungsangebot abgleichen",
+    "CD-082": "Leistungsumfang mit dem aktuellen Wartungsangebot abgleichen (30.11.2026 abgeglichen mit codayweb.de/de/wordpress-wartung, Stand 03.11.2026: passt; nicht wiederholen, ohne neuen Abgleich)",
     "BE-017": "Offene Stellen mit der Stellenseite abgleichen"
   },
   "firmen": {
     "coday": {
+      "weg": "buffer",
+      "buffer_kanaele": {"instagram": "6b0dc6638541f09ecbfaa84c", "facebook": "6b0dc7dd8541f09ecbfad28d"},
+      "buffer_ausgeschlossen": {"6b0dc8048541f09ecbfadc75": "persönliches LinkedIn-Profil, nicht die Seite Coday: wartet auf OK von Umut"},
       "metricool_marke": "codayweb",
       "blogId": "7535708",
       "modus": "direkt",
       "link": "https://www.codayweb.de/de/website-check",
       "feed_zeit": {"werktags": "07:30", "wochenende": "10:00"},
       "story_zeit": "12:30",
-      "netzwerke": ["instagram", "facebook", "gmb"],
-      "max_pro_monat": 20,
+      "feed_pro_tag": 3,
+      "feed_zeiten": {"werktags": ["07:30", "12:30", "18:00"], "wochenende": ["10:00", "14:00", "18:30"]},
+      "showcase_slot": 1,
+      "vorlauf_tage": 2,
+      "wiederholung_tage": 90,
+      "nicht_wiederholen": [],
+      "netzwerke": ["instagram", "facebook", "gmb", "linkedin"],
       "stories": "aus"
     },
     "bad-energie": {
