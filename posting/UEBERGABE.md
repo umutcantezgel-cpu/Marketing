@@ -80,8 +80,10 @@ Konto ist laut Umut gelöscht (30.11.).
   `Coday/showcase/probe/` auf dem Arbeitsbranch (nur für Test und Abnahme).
 - Buffer-Entwurfstest 30.11. mit raw-Link von GitHub: angenommen (Instagram-Reel `6b0ddec745874ff0ee02c13f`, Facebook
   `6b0ddecd09dd927e08bac5a4`, beide Status draft, `video/mp4`, 18 s). Diese zwei Entwürfe nur mit Umuts OK löschen.
-- Offen bei Umut: Abnahme Beispielvideo und Texte, Unterseiten, Kundenzustimmungen, Ablage der Medien (Repo
-  Marketing-Bilder fehlt oder ist für Claude nicht freigegeben). Erst danach alle Seiten aufnehmen.
+- 30.11. abends: Beispielvideo von Umut abgenommen, alle Seiten aufgenommen und betextet. Alle Kunden haben laut Umut
+  zugestimmt: CD-W001 bis CD-W030 in `geprueft.txt` (ohne CD-W023, gesperrt). Mittags-Slot mit Showcase ab 3.12.;
+  Vorrat dann bis 29.12., der erste leere Slot am 30.12.
+- Medien vorerst im Arbeitsbranch unter `Coday/showcase/medien/`, weil das Repo Marketing-Bilder fehlt.
 - Werkzeuge: `tools/showcase.py` (status, abgleich, aufnehmen, bilder, neuaufnahme, neu, texte),
   `tools/showcase_capture.js`, `tools/showcase_setup.sh`; Tests `python3 -m unittest tools/tests/test_showcase.py`.
 
@@ -106,6 +108,6 @@ Konto ist laut Umut gelöscht (30.11.).
 - **CD-082:** am 30.11. mit codayweb.de/de/wordpress-wartung (Stand 03.11.2026) abgeglichen: passt.
 - **LinkedIn:** Profil freigeben (aus `buffer_ausgeschlossen` streichen) oder die Seite Coday verbinden.
 - **Google-Unternehmensprofil:** braucht einen vierten Kanal (Essentials) oder den Tausch gegen einen anderen Kanal.
-- **Showcase:** Kundenzustimmungen, Coday-Logo und Akzentfarbe, Ablage der Videos (Repo Marketing-Bilder fehlt).
+- **Showcase:** Ablage der Videos im Repo Marketing-Bilder (fehlt noch); bis dahin im Arbeitsbranch.
 - **Bad & Energie, Tezgel:** keine Kanäle; 30 bzw. 34 Posts warten auf eine Faktencheck-Freigabe.
 - **Verpasst:** CD-101 und CD-102 (nur November-Fenster).
