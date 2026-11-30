@@ -12,6 +12,7 @@ kostenlosen Metricool-Plans eingestellt: etwa alle 5 Tage ein Post, keine Storie
 | [geprueft.txt](geprueft.txt) | freigegebene Posts |
 | [log.csv](log.csv) | was in Metricool liegt und ob es veröffentlicht wurde (schreibt die Aufgabe; pro Post und Netzwerk zählt der letzte Eintrag: `geplant`, `veroeffentlicht`, `gescheitert`, `fehlt`, `fehler` beim Anlegen) |
 | [ANLEITUNG.md](ANLEITUNG.md) | Ablauf der täglichen Aufgabe |
+| [UEBERGABE.md](UEBERGABE.md) | Stand, offene Punkte und nächster Schritt (Umstellung auf Buffer) für den nächsten Chat |
 
 ## Was die Automation macht
 
