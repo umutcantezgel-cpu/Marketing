@@ -1,7 +1,7 @@
 {
  "start": "2026-11-02",
  "heute": "2026-11-30",
- "lauf": "2026-11-30T21:37:15",
+ "lauf": "2026-11-30T21:43:46",
  "voriger_lauf": "2026-11-29T05:36:10",
  "firmen": {
   "coday": {
@@ -249,9 +249,7 @@
      "titel": "Core Web Vitals",
      "sticker": false,
      "quelle": "auffueller",
-     "wartet": [
-      "CD-067"
-     ]
+     "wartet": []
     },
     {
      "datum": "2026-12-04",
@@ -743,9 +741,7 @@
      "titel": "Was ist Next.js?",
      "sticker": false,
      "quelle": "auffueller",
-     "wartet": [
-      "CD-069"
-     ]
+     "wartet": []
     },
     {
      "datum": "2026-12-15",

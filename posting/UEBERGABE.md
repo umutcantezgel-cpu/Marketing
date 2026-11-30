@@ -102,7 +102,7 @@ Konto ist laut Umut gelöscht (30.11.).
 - Stand 30.11.: Alles Freigegebene ist bis 29.12. eingeplant (auch in der Simulation mit Absturz, zwei ausgefallenen
   Läufen und Facebook-Ausfall). Erst im Januar wegen ihres Zeitfensters: CD-087 (1.1.) und CD-114 (2.1.).
 - Nicht dabei: CD-001 bis CD-016, K1, K2 (Arena-Lizenz), CD-101 und CD-102 (November verpasst), Stories (aus),
-  CD-067 und CD-069 (warten auf Umuts OK für die ergänzten Captions).
+  CD-067 und CD-069 laufen seit 30.11. mit ergänzter Caption (`caption_ersatz`, von Umut freigegeben): 3.12. und 14.12.
 
 ## Offene Punkte
 
@@ -112,8 +112,8 @@ Konto ist laut Umut gelöscht (30.11.).
   - 30 Tage Abstand mit Showcase: etwa 2,3; 21 Tage mit Showcase: etwa 2,9; 21 Tage ohne Showcase: etwa 2,2
   - 47 zeitlose Bild-Posts tragen bei 90 Tagen nur etwa 0,5 Posts pro Tag. Für dauerhaft 3 pro Tag mit 90 Tagen
     fehlen rund 150 zeitlose Posts, oder `wiederholung_tage` sinkt auf etwa 21.
-- **CD-067, CD-069:** In `geprueft.txt` auskommentiert, bis Umut entscheidet: Die Caption verweist auf eine Erklärung,
-  die fehlt, und Buffer gratis plant keinen ersten Kommentar.
+- **CD-067, CD-069:** erledigt. Die Captions sind über `caption_ersatz` in `einstellungen.json` ergänzt (Umuts OK vom
+  30.11.), beide wieder in `geprueft.txt`.
 - **CD-082:** am 30.11. mit codayweb.de/de/wordpress-wartung (Stand 03.11.2026) abgeglichen: passt.
 - **LinkedIn:** Profil freigeben (aus `buffer_ausgeschlossen` streichen) oder die Seite Coday verbinden.
 - **Google-Unternehmensprofil:** braucht einen vierten Kanal (Essentials) oder den Tausch gegen einen anderen Kanal.

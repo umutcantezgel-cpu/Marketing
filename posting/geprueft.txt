@@ -6,9 +6,11 @@
 # 2026-11-07: alle wartenden Coday-Posts freigegeben (Anweisung im Chat: „gib alle frei“)
 CD-017
 CD-044
-# CD-067 zurückgestellt am 30.11.2026: Erklärung fehlt in der Caption, Buffer gratis plant keinen ersten Kommentar. Klärung mit Umut offen.
+CD-067
+# CD-067: am 30.11.2026 von Umut freigegeben, mit ergänzter Caption (caption_ersatz in einstellungen.json)
 CD-068
-# CD-069 zurückgestellt am 30.11.2026: Erklärung fehlt in der Caption, Buffer gratis plant keinen ersten Kommentar. Klärung mit Umut offen.
+CD-069
+# CD-069: am 30.11.2026 von Umut freigegeben, mit ergänzter Caption (caption_ersatz in einstellungen.json)
 CD-070
 CD-071
 CD-073

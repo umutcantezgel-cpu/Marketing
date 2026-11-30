@@ -94,6 +94,9 @@ noch keinen Kanal; für sie wird nichts angelegt (alter Metricool-Weg, unveränd
 - `wiederholung_tage`, `nicht_wiederholen`: Wiederholung zeitloser Bild-Posts.
 - `netzwerke`: wohin gepostet wird, sofern ein Buffer-Kanal eingetragen ist.
 - `zurueckhalten`: weitere Posts, die erst nach einer Freigabe rausgehen, mit Grund.
+- `caption_ersatz`: ersetzt die Caption einzelner Posts (nur mit Umuts OK), zum Beispiel wenn sie auf einen ersten
+  Kommentar verweist, den Buffer gratis nicht plant.
+- `frist` pro Firma (Buffer-Weg): bis dahin soll alles Freigegebene draußen sein; `vorrat` meldet, was erst danach käme.
 - `modus`: über Buffer nur `direkt`.
 - `showcase_medien_url`, `showcase_medien_ordner`: wo die Showcase-Medien liegen (Link und lokaler Ordner).
 - Für den Metricool-Weg (Bad & Energie, Tezgel) gelten weiter `blogId`, `metricool_marke`, `max_pro_monat`, `bis`,

@@ -12,9 +12,13 @@
   "ki_kennzeichnung": true,
   "sticker_stories": "manuell",
   "netzwerke": ["instagram", "facebook", "linkedin", "gmb", "threads", "bluesky", "twitter"],
+  "caption_ersatz": {
+    "CD-067": "Core Web Vitals sind drei Messwerte von Google für die Nutzererfahrung: wie schnell der größte Inhalt sichtbar ist (LCP), wie schnell die Seite auf Klicks reagiert (INP) und ob beim Laden etwas verrutscht (CLS). Kostenloser Check: Link in Bio.",
+    "CD-069": "Next.js ist das Gerüst, mit dem ich die meisten Websites baue. Für dich heißt das: Die Seiten werden vorbereitet ausgeliefert, das hilft der Ladezeit, und auf dem Server läuft kein PHP. Kostenloser Check: Link in Bio."
+  },
   "zurueckhalten": {
-    "CD-067": "Die Caption verweist auf eine Erklärung im ersten Kommentar, die noch fehlt",
-    "CD-069": "Die Erklärung zu Next.js fehlt noch (in der Caption oder als ersten Kommentar ergänzen)",
+    "CD-067": "Caption ersetzt über caption_ersatz (von Umut am 30.11.2026 freigegeben); nicht ohne neue Prüfung wiederholen",
+    "CD-069": "Caption ersetzt über caption_ersatz (von Umut am 30.11.2026 freigegeben); nicht ohne neue Prüfung wiederholen",
     "CD-082": "Leistungsumfang mit dem aktuellen Wartungsangebot abgleichen (30.11.2026 abgeglichen mit codayweb.de/de/wordpress-wartung, Stand 03.11.2026: passt; nicht wiederholen, ohne neuen Abgleich)",
     "BE-017": "Offene Stellen mit der Stellenseite abgleichen"
   },

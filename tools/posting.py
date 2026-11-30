@@ -191,7 +191,14 @@ def day(text):
 
 
 def entries_of(key):
-    return load_json(ROOT / bib.COMPANIES[key]["folder"] / "prompts.json")
+    """Einträge aus prompts.json; caption_ersatz in den Einstellungen ersetzt einzelne Captions (nur mit Umuts OK, zum
+    Beispiel wenn eine Caption auf einen ersten Kommentar verweist, den Buffer gratis nicht plant)."""
+    entries = load_json(ROOT / bib.COMPANIES[key]["folder"] / "prompts.json")
+    swap = load_json(SETTINGS).get("caption_ersatz", {}) if SETTINGS.exists() else {}
+    for e in entries:
+        if e["id"] in swap:
+            e["caption"] = swap[e["id"]]
+    return entries
 
 
 def image_file(key, entry_id, story=False):
