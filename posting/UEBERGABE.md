@@ -95,6 +95,15 @@ Konto ist laut Umut gelöscht (30.11.).
 - Statuswerte: `geplant`, `veroeffentlicht`, `gescheitert`, `fehlt`, `fehler` (beim Anlegen); `entwurf`, `manuell`,
   `freigabe` nur im Metricool-Weg.
 
+## Ziel bis Jahresende
+
+- Umut (30.11.): Alles, was es für Coday gibt, soll bis 1.1.2027 gepostet sein; ab Januar kommt ein neuer Vorrat für
+  3 Monate. `frist: 2026-12-31` bei Coday: `vorrat` meldet jeden freigegebenen Post, der erst danach käme.
+- Stand 30.11.: Alles Freigegebene ist bis 29.12. eingeplant (auch in der Simulation mit Absturz, zwei ausgefallenen
+  Läufen und Facebook-Ausfall). Erst im Januar wegen ihres Zeitfensters: CD-087 (1.1.) und CD-114 (2.1.).
+- Nicht dabei: CD-001 bis CD-016, K1, K2 (Arena-Lizenz), CD-101 und CD-102 (November verpasst), Stories (aus),
+  CD-067 und CD-069 (warten auf Umuts OK für die ergänzten Captions).
+
 ## Offene Punkte
 
 - **Vorrat** (Simulation 1.12.2026–30.6.2027, Instagram, Posts pro Tag im Monatsschnitt):

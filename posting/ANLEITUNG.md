@@ -122,5 +122,7 @@ committen, nur melden: „Die alte Metricool-Aufgabe läuft noch. Bitte im alten
    - wartet auf Freigabe: die Zeilen „wartet“ aus `vorrat` und die Showcase-Posts, die auf Kundenzustimmung warten
      (ID gehört zum Freigeben in `posting/geprueft.txt`)
    - Vorrat: die Zeile mit den leeren Slots; steht dort „Achtung“, deutlich melden, wie viele Posts fehlen
+   - Frist: die Zeile „Frist“ aus `vorrat` (bis 31.12. soll alles Freigegebene draußen sein); steht dort „Achtung“,
+     deutlich melden
    - Buffer-Kontingent: `remaining` der drei Fenster aus der letzten Antwort
    - übersprungene Kanäle, aufgegebene Aufträge und alle Fehler

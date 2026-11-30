@@ -993,6 +993,16 @@ def build_slots(key, s, today, log, held, previous=None, previous_today=None, no
     lost = [{"post": p["post"], "titel": p["titel"], "grund": f"Zeitfenster bis {p['fenster'][1]} verpasst"}
             for p in lost if p not in still]
     entries_out = sorted(rows, key=lambda r: (r["datum"], not is_feed(r["art"]), r["art"]))
+    late = []
+    if cfg.get("frist"):  # alles, was es gibt, bis zur Frist: erstmals geplante Posts danach melden
+        deadline = day(cfg["frist"])
+        for r in entries_out:
+            p = known.get(r["post"])
+            if p and is_feed(r["art"]) and r["nr"] == 1 and day(r["datum"]) > deadline and not r["wartet"] \
+                    and not (p["fenster"] and window(p)[0] > deadline):
+                late.append({"post": r["post"], "datum": r["datum"]})
+        late += [{"post": p["post"], "datum": None} for p in pool
+                 if not waits(p) and (not p["fenster"] or window(p)[0] <= deadline)]
     for r in entries_out:
         if r["post"] in shows:
             r["variante"] = 1 if r["nr"] % 2 else 2
@@ -1000,7 +1010,7 @@ def build_slots(key, s, today, log, held, previous=None, previous_today=None, no
     return {"eintraege": entries_out, "nicht_eingeplant": blocked + notes + lost, "monatslimit": {},
             "wartet_ohne_termin": [{"post": p["post"], "titel": p["titel"], "ids": [i for i in p["ids"] if i in held],
                                     "bis": p["fenster"][1] if p["fenster"] else None} for p in still],
-            "nach_frist": [], "leere_slots": empty, "neuaufnahme": renew,
+            "nach_frist": late, "leere_slots": empty, "neuaufnahme": renew,
             "showcase": {"freigegeben": sorted(p for p in shows if show_ok(shows[p])),
                          "wartet": sorted(p for p in shows if not shows[p]["gesperrt"] and p not in checked),
                          "nicht_aufgenommen": sorted(p for p in shows if not shows[p]["gesperrt"]
@@ -1100,7 +1110,7 @@ def write_md(key, s, fp, today, held):
     if limit_text(fp.get("monatslimit")):
         lines += ["", "## Monatslimit", "", limit_text(fp["monatslimit"]) + "."]
     if fp.get("nach_frist"):
-        lines += ["", "## Nach der Frist", "", f"Für diese freigegebenen Posts war bis {s['firmen'][key].get('bis')} "
+        lines += ["", "## Nach der Frist", "", f"Für diese freigegebenen Posts war bis {s['firmen'][key].get('bis') or s['firmen'][key].get('frist')} "
                   "kein Platz mehr:", ""] + [f"- {x['post']} am {x['datum']}" for x in fp["nach_frist"]]
     lines += ["", "## Nicht eingeplant", "", "| Post | Titel | Grund |", "| --- | --- | --- |"]
     lines += [f"| {n['post']} | {md_cell(n['titel'])} | {md_cell(n['grund'])} |" for n in fp["nicht_eingeplant"]]
@@ -1170,7 +1180,7 @@ def cmd_plan(s, today, now=None):
         print(f"{key}: {len(feed)} Feed-Posts {span}" + (f" ({multi} Tage mit mehreren)" if multi else "") +
               f", davon {waiting} Posts mit Wartegrund; nicht eingeplant: {dict(reasons)}")
         if fp.get("nach_frist"):
-            print(f"  Achtung, Frist {s['firmen'][key]['bis']} verpasst (zu wenig Platz): " +
+            print(f"  Achtung, Frist {s['firmen'][key].get('bis') or s['firmen'][key].get('frist')} verpasst: " +
                   ", ".join(f"{x['post']} am {x['datum']}" for x in fp["nach_frist"]))
         if limit_text(fp.get("monatslimit")):
             print(f"  {limit_text(fp['monatslimit'])}")
@@ -1571,6 +1581,13 @@ def slot_report(s, key, fp, log, today):
               "Posts oder freigegebene Showcase-Posts sind nötig.")
     else:
         print(f"  Alle Slots der nächsten {PLAN_DAYS} Tage sind belegt.")
+    if cfg.get("frist"):
+        late = fp.get("nach_frist") or []
+        jan = sorted({r["post"] for r in fp["eintraege"] if r["nr"] == 1 and day(r["datum"]) > day(cfg["frist"])
+                      and r["post"] not in {x["post"] for x in late}})
+        print(f"  Frist {cfg['frist']}: " + ("alle freigegebenen Posts sind bis dahin eingeplant" if not late else
+              "Achtung, erst danach: " + ", ".join(f"{x['post']} ({x['datum'] or 'ohne Termin'})" for x in late)) +
+              (f"; Zeitfenster erst danach: {', '.join(jan)}" if jan else ""))
     rep = Counter(r["quelle"] for r in fp["eintraege"] if day(r["datum"]) > today)
     print(f"  Herkunft der Posts ab morgen: {rep.get('auffueller', 0)} erstmals, {rep.get('wiederholung', 0)} "
           f"Wiederholungen, {rep.get('showcase', 0)} Showcase, {rep.get('log', 0) + rep.get('plan', 0)} schon angelegt")
@@ -1620,7 +1637,7 @@ def cmd_vorrat(s, today):
                 print(f"  wartet: {w['post']} (noch ohne Termin" + (f", Zeitfenster bis {w['bis']}" if w["bis"] else "") +
                       "): " + " / ".join(held[ids[0]])[:240])
         if fp.get("nach_frist"):
-            print(f"  Achtung, Frist {s['firmen'][key].get('bis')} verpasst (zu wenig Platz): " +
+            print(f"  Achtung, Frist {s['firmen'][key].get('bis') or s['firmen'][key].get('frist')} verpasst: " +
                   ", ".join(f"{x['post']} am {x['datum']}" for x in fp["nach_frist"]))
         lim = limit_info(key, s, fp["eintraege"], log, today)
         if limit_text(lim):

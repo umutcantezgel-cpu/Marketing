@@ -34,6 +34,7 @@
       "showcase_slot": 1,
       "vorlauf_tage": 2,
       "wiederholung_tage": 90,
+      "frist": "2026-12-31",
       "nicht_wiederholen": [],
       "netzwerke": ["instagram", "facebook", "gmb", "linkedin"],
       "stories": "aus"
