@@ -63,8 +63,10 @@ noch keinen Kanal; für sie wird nichts angelegt (alter Metricool-Weg, unveränd
 - **Gesperrt:** CD-001 bis CD-016 und die Coday-Karussells K1 und K2, deren Cover aus Arena stammt. Arena erlaubt
   Werbung nur mit schriftlicher Zustimmung.
 - **Medien:** Buffer lädt Bilder und Videos über öffentliche Links. Bilder kommen direkt aus diesem Repo, Branch `main`
-  (`bild_url`); neue Bilder müssen deshalb auf `main`. Showcase-Videos liegen im Repo Marketing-Bilder
-  (`showcase_medien_url`). `posting.py bilder` prüft vor dem Anlegen jeden Link.
+  (`bild_url`); neue Bilder müssen deshalb auf `main`. Showcase-Videos liegen zurzeit im Arbeitsbranch unter
+  `Coday/showcase/medien/` (`showcase_medien_url`; Buffer nimmt den GitHub-Link an, getestet am 30.11.). Gibt es später
+  das öffentliche Repo Marketing-Bilder, dort ablegen und `showcase_medien_url` umstellen. `posting.py bilder` prüft
+  vor dem Anlegen jeden Link.
 
 ## Website-Showcase
 
@@ -79,7 +81,8 @@ noch keinen Kanal; für sie wird nichts angelegt (alter Metricool-Weg, unveränd
   Textvariante; vor einer Wiederholung neu aufnehmen, wenn die Aufnahme älter als 60 Tage ist. Verschwindet eine
   Referenz von /de/work oder ist die Website nicht erreichbar, werden ihre Posts gesperrt.
 - **Neue Referenzen:** Die Aufgabe „Social Media: Content aus Referenzen“ gleicht /de/work jeden Morgen ab, nimmt neue
-  Referenzen auf, schreibt die Texte und legt neue IDs an. Freigeben musst du sie selbst in `geprueft.txt`.
+  Referenzen auf, schreibt die Texte und legt neue IDs an ([Coday/showcase/ANLEITUNG.md](../Coday/showcase/ANLEITUNG.md)).
+  Freigeben musst du sie selbst in `geprueft.txt`.
 
 ## Einstellungen
 

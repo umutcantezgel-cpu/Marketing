@@ -487,8 +487,9 @@ def run_buffer():
         site = shows[post]["website"]
         site_dates[site].add(d)
         midday[art] += 1
-        want = "Text A" if int(nr) % 2 else "Text B"
-        if want not in b["text"]:
+        texts = shows[post]["daten"]["texte"]
+        want = " ".join(texts[(0 if int(nr) % 2 else 1) % len(texts)]["text"].split())[:60]
+        if want not in " ".join(b["text"].split()):
             variant_bad.append((post, nr))
         if site in blocked_sites and d >= blocked_sites[site] + dt.timedelta(days=P.lead_days(s, cfg) + 1):
             blocked_bad.append((post, str(d)))

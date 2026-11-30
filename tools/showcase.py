@@ -19,6 +19,9 @@ Aufruf:
   python3 tools/showcase.py neu SLUG SEITE=URL …       Posts für eine Website anlegen (nächste freie IDs)
   python3 tools/showcase.py texte ID DATEI             Texte für einen Post setzen ({"texte": [{zeile1, text}, …],
                                                        "hashtags": "…"}, "-" = stdin), mit Prüfung
+  python3 tools/showcase.py lesen SLUG                 Case Study als Text, Live-Link, Unterseiten-Kandidaten
+  python3 tools/showcase.py quelle DATEI               neue Referenz in quellen.json eintragen ("-" = stdin), mit Prüfung
+  python3 tools/showcase.py sperren ID|SLUG GRUND      Post oder Website sperren
 """
 
 import argparse
@@ -56,7 +59,7 @@ SPEED = 230                             # Video-Pixel pro Sekunde, so bleiben Ü
 MAX_VIEWS = 8                           # längere Seiten: bis 8 Fensterhöhen scrollen, dann Schnitt auf den Footer
 MAX_BYTES = 8 * 1024 * 1024
 PAGE_W = 1440                           # Desktop-Breite der Aufnahme
-FORBIDDEN = re.compile(r"impressum|datenschutz|privacy|agb|terms|login|anmelden|konto|account|warenkorb|cart|"
+FORBIDDEN = re.compile(r"impressum|datenschutz|privacy|agb|terms|widerruf|cookie|manifest|login|anmelden|konto|account|warenkorb|cart|"
                        r"checkout|kasse|danke|thank|404|fehler|error|suche|search|\.pdf$", re.I)
 PHONE = re.compile(r"(?:\+49|\b0)\s*\d[\d\s/()-]{6,}\d")
 SET_L = "#wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar"
@@ -429,18 +432,22 @@ def cmd_abgleich(args):
     src = sources()
     known = {w["slug"] for w in src["websites"]}
     new, gone = [s for s in live if s not in known], [s for s in known if s not in live]
-    report = {"neu": new, "entfernt": gone, "nicht_erreichbar": [], "gesperrt_neu": []}
+    report = {"neu": new, "entfernt": gone, "nicht_erreichbar": [], "gesperrt_neu": [], "wieder_frei": []}
     for w in src["websites"]:
         if w["slug"] in gone and not w.get("gesperrt"):
             w["gesperrt"] = f"Referenz am {dt.date.today()} nicht mehr auf /de/work"
             report["gesperrt_neu"].append(w["slug"])
-        if w.get("live_url") and not w.get("gesperrt") and not w.get("ausgenommen"):
+        offline = (w.get("gesperrt") or "").startswith("Live-Website am")
+        if w.get("live_url") and (not w.get("gesperrt") or offline) and not w.get("ausgenommen"):
             code, _ = fetch(w["live_url"])
-            if code is None or code >= 400:
+            if (code is None or code >= 400) and not offline:
                 report["nicht_erreichbar"].append(f"{w['slug']} ({code})")
                 w["gesperrt"] = f"Live-Website am {dt.date.today()} nicht erreichbar ({code})"
                 report["gesperrt_neu"].append(w["slug"])
-    if args.schreiben and report["gesperrt_neu"]:
+            elif code == 200 and offline and w["slug"] not in gone:
+                w["gesperrt"] = None  # nur die Sperre wegen Nichterreichbarkeit hebt sich von selbst auf
+                report["wieder_frei"].append(w["slug"])
+    if args.schreiben and (report["gesperrt_neu"] or report["wieder_frei"]):
         save(SOURCES, src)
     print(json.dumps(report, ensure_ascii=False, indent=1))
 
@@ -571,6 +578,108 @@ def cmd_texte(args):
     print(f"{args.id}: Texte gesetzt")
 
 
+def page_text(html):
+    """Sichtbarer Text einer Seite, Zeile für Zeile (ohne Skripte und Styles)."""
+    import html as h
+    body = re.sub(r"<script.*?</script>|<style.*?</style>|<noscript.*?</noscript>", "", html, flags=re.S)
+    return [x.strip() for x in h.unescape(re.sub(r"<[^>]+>", "\n", body)).splitlines() if x.strip()]
+
+
+def candidates(live):
+    """Unterseiten einer Live-Website aus sitemap.xml (auch über robots.txt) und den Links der Startseite, ohne
+    verbotene Seiten."""
+    base = "{0.scheme}://{0.netloc}".format(urllib.parse.urlsplit(live))
+    urls = set()
+    status, robots = fetch(base + "/robots.txt")
+    maps = re.findall(r"(?im)^sitemap:\s*(\S+)", robots or "") or [base + "/sitemap.xml"]
+    seen = 0
+    while maps and seen < 6:
+        seen += 1
+        code, xml = fetch(maps.pop(0))
+        if code != 200:
+            continue
+        locs = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", xml)
+        maps += [u for u in locs if u.endswith(".xml")]
+        urls |= {u for u in locs if not u.endswith(".xml")}
+    code, home = fetch(live)
+    for href in re.findall(r'href="([^"#]+)"', home or ""):
+        u = urllib.parse.urljoin(live, href)
+        if urllib.parse.urlsplit(u).netloc == urllib.parse.urlsplit(live).netloc:
+            urls.add(u.split("?")[0])
+    keep = sorted(u for u in urls if not FORBIDDEN.search(urllib.parse.urlsplit(u).path)
+                  and not re.search(r"\.(jpg|jpeg|png|webp|avif|svg|css|js|ico|xml|txt|woff2?|ttf|otf)$|/_next/|/wp-|"
+                                    r"/(blog|journal|ratgeber|news|magazin)/[^/]+", u, re.I))
+    return keep
+
+
+def cmd_lesen(args):
+    """Material für eine neue Referenz: Text der Case Study, Live-Link und Unterseiten-Kandidaten."""
+    url = f"{WORK_URL}/{args.slug}"
+    code, html = fetch(url)
+    if code != 200:
+        sys.exit(f"{url}: HTTP {code}")
+    lines = page_text(html)
+    start = next((i for i, x in enumerate(lines) if x == "Referenz"), 0)
+    end = next((i for i, x in enumerate(lines) if x.startswith("Ähnliches Projekt")), len(lines))
+    live = re.search(r'<a[^>]+href="(https?://[^"]+)"[^>]*>(?:(?!</a>).)*Live-Website ansehen', html, re.S)
+    print(f"CASE STUDY {url}\nLIVE-LINK {live.group(1) if live else 'keiner gefunden'}\n")
+    print("\n".join(lines[start:end]))
+    if live:
+        print("\nUNTERSEITEN-KANDIDATEN (ohne Impressum, Datenschutz, Login …):")
+        for u in candidates(live.group(1))[:80]:
+            print(u)
+
+
+REQUIRED = ("slug", "case_study", "kunde", "titel", "branche", "live_url", "seiten")
+
+
+def cmd_quelle(args):
+    """Eine neue Referenz in quellen.json eintragen (JSON von stdin oder Datei), mit Prüfung."""
+    entry = json.loads(sys.stdin.read() if args.datei == "-" else Path(args.datei).read_text(encoding="utf-8"))
+    src = sources()
+    missing = [k for k in REQUIRED if not entry.get(k)]
+    problems = [f"fehlt: {', '.join(missing)}"] if missing else []
+    if entry.get("slug") in {w["slug"] for w in src["websites"]}:
+        problems.append(f"{entry['slug']} steht schon in quellen.json (bestehende Einträge nicht überschreiben)")
+    if entry.get("case_study") != f"{WORK_URL}/{entry.get('slug')}":
+        problems.append("case_study muss https://www.codayweb.de/de/work/<slug> sein")
+    pages = entry.get("seiten") or []
+    if not 3 <= len(pages) <= 4 or pages[0].get("name") != "Startseite":
+        problems.append("seiten: Startseite zuerst, dazu 2 bis 3 Unterseiten")
+    for s in pages:
+        if FORBIDDEN.search(urllib.parse.urlsplit(s.get("url", "")).path):
+            problems.append(f"verbotene Seite: {s.get('url')}")
+        code, _ = fetch(s.get("url", ""))
+        if code != 200:
+            problems.append(f"nicht erreichbar ({code}): {s.get('url')}")
+    if problems:
+        sys.exit("Nichts eingetragen:\n" + "\n".join(problems))
+    entry.setdefault("abgerufen", dt.date.today().isoformat())
+    for s in pages:
+        s["gewaehlt"] = True
+    entry.update(farbe=None, gesperrt=None, ausgenommen=entry.get("ausgenommen"))
+    src["websites"].append(entry)
+    save(SOURCES, src)
+    print(f"{entry['slug']}: eingetragen. Weiter mit: showcase.py neu {entry['slug']} \"Name=URL\" …")
+
+
+def cmd_sperren(args):
+    """Einen Post (CD-W…) oder eine Website (slug) sperren, mit Grund."""
+    data, src = posts(), sources()
+    hit = False
+    for p in data["posts"]:
+        if p["id"] == args.ziel:
+            p["gesperrt"], hit = args.grund, True
+    for w in src["websites"]:
+        if w["slug"] == args.ziel:
+            w["gesperrt"], hit = args.grund, True
+    if not hit:
+        sys.exit(f"Unbekannt: {args.ziel}")
+    save(POSTS, data)
+    save(SOURCES, src)
+    print(f"{args.ziel} gesperrt: {args.grund}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -594,8 +703,15 @@ def main():
     t.add_argument("id")
     t.add_argument("datei")
     t.add_argument("--ersetzen", action="store_true")
+    le = sub.add_parser("lesen")
+    le.add_argument("slug")
+    qu = sub.add_parser("quelle")
+    qu.add_argument("datei")
+    sp = sub.add_parser("sperren")
+    sp.add_argument("ziel")
+    sp.add_argument("grund")
     args = ap.parse_args()
-    {"status": cmd_status, "abgleich": cmd_abgleich, "aufnehmen": cmd_aufnehmen, "bilder": cmd_bilder,
+    {"lesen": cmd_lesen, "quelle": cmd_quelle, "sperren": cmd_sperren, "status": cmd_status, "abgleich": cmd_abgleich, "aufnehmen": cmd_aufnehmen, "bilder": cmd_bilder,
      "neuaufnahme": cmd_neuaufnahme, "neu": cmd_neu, "texte": cmd_texte}[args.cmd](args)
 
 

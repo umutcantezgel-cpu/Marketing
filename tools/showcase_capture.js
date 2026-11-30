@@ -71,8 +71,10 @@ const CONSENT_SEL = ['#usercentrics-root', '#CybotCookiebotDialog', '#onetrust-c
     const info = await page.evaluate((consentSel) => {
       const res = { fixiert: 0, bewertungen: 0, banner: 0, eingeblendet: 0 };
       const style = document.createElement('style');
+      // content-visibility: auto lässt Bereiche außerhalb des Bildschirms leer: für die Aufnahme alles zeichnen
       style.textContent = '*,*::before,*::after{animation-duration:0s!important;animation-delay:0s!important;' +
-        'transition:none!important;scroll-behavior:auto!important;caret-color:transparent!important}';
+        'transition:none!important;scroll-behavior:auto!important;caret-color:transparent!important;' +
+        'content-visibility:visible!important;contain-intrinsic-size:none!important}';
       document.head.appendChild(style);
       const hide = (el) => { el.style.setProperty('display', 'none', 'important'); };
       for (const sel of consentSel) {

@@ -98,7 +98,12 @@
     }
    ],
    "hinweise": "Umfang laut Case Study: 163 Seiten. Lighthouse-Werte laut Seite: Mittel aus nur 2 von 3 Läufen. Hinweis im Abschnitt Ergebnisse: Gemessen von Coday am 16.10.2026: Lighthouse 13.3, mobil, Startseite. Von drei Läufen lieferten zwei ein Ergebnis; die Werte sind das Mittel dieser zwei. Anfrage- oder Umsatzzahlen nennen wir nicht, die liegen beim Betrieb.",
-   "farbe": null,
+   "farbe": {
+    "hintergrund": "#0A1129",
+    "text": "#FFFFFF",
+    "quelle": "Knopf",
+    "fest": false
+   },
    "gesperrt": null,
    "ausgenommen": null
   },
@@ -201,7 +206,12 @@
     }
    ],
    "hinweise": "Umfang laut Case Study: 29 Seiten. Hinweis im Abschnitt Ergebnisse: Gemessen von Coday am 16.10.2026: Lighthouse 13.3, mobil, Startseite, Median aus drei Läufen. Buchungs- oder Umsatzzahlen nennen wir nicht, die liegen beim Studio.",
-   "farbe": null,
+   "farbe": {
+    "hintergrund": "#3C5244",
+    "text": "#FFFFFF",
+    "quelle": "theme-color",
+    "fest": false
+   },
    "gesperrt": null,
    "ausgenommen": null
   },
@@ -299,7 +309,12 @@
     }
    ],
    "hinweise": "Umfang laut Case Study: 77 Seiten. theme-color hat Light- und Dark-Variante (prefers-color-scheme). Hinweis im Abschnitt Ergebnisse: Gemessen von Coday am 16.10.2026: Lighthouse 13.3, mobil, Startseite, Median aus drei Läufen. Bewerbungszahlen nennen wir nicht, die liegen beim Betrieb.",
-   "farbe": null,
+   "farbe": {
+    "hintergrund": "#D60000",
+    "text": "#FFFFFF",
+    "quelle": "Knopf",
+    "fest": false
+   },
    "gesperrt": null,
    "ausgenommen": null
   },
@@ -398,7 +413,12 @@
     }
    ],
    "hinweise": "Umfang laut Case Study: 27 Seiten. Hinweis im Abschnitt Ergebnisse: Gemessen von Coday am 16.10.2026: Lighthouse 13.3, mobil, Startseite, Median aus drei Läufen. Auftrags- oder Umsatzzahlen nennen wir nicht, die liegen beim Betrieb.",
-   "farbe": null,
+   "farbe": {
+    "hintergrund": "#121417",
+    "text": "#FFFFFF",
+    "quelle": "theme-color",
+    "fest": false
+   },
    "gesperrt": null,
    "ausgenommen": null
   },
@@ -482,7 +502,12 @@
     }
    ],
    "hinweise": "Zitat auf der Case Study: Wir waren handwerklich Top-Liga, aber digital Kreisklasse. Coday hat das geändert. — Batherm Haustechnik Case Study hat nur Ansicht 01.1 (Smartphone-Startseite).",
-   "farbe": null,
+   "farbe": {
+    "hintergrund": "#1C1F26",
+    "text": "#FFFFFF",
+    "quelle": "theme-color",
+    "fest": false
+   },
    "gesperrt": null,
    "ausgenommen": null
   },
@@ -566,7 +591,12 @@
     }
    ],
    "hinweise": "Domain ist eine IDN (punycode xn--wetzlar-schlsseldienst-3lc.de); URLs im Browser als wetzlar-schlüsseldienst.de. Fokus laut Case Study: Notfallkunden. Case Study erwähnt Echtzeit-Verfügbarkeitsanzeige und Trust-Marquee (Plattform). Zitat auf der Case Study: Die Leute hatten Angst vor Schlüsseldiensten wegen der ganzen Abzocker. Unsere neue Website zeigt sofort: Wir sind anders. — Mina Saad, Inhaber Case Study zeigt unter Ansichten nur die Smartphone-Startseite.",
-   "farbe": null,
+   "farbe": {
+    "hintergrund": "#B31B1B",
+    "text": "#FFFFFF",
+    "quelle": "theme-color",
+    "fest": false
+   },
    "gesperrt": null,
    "ausgenommen": null
   },
@@ -734,7 +764,12 @@
    ],
    "hinweise": "Status laut Case Study: Live. Nur 2 Unterseiten aus der Case Study (Lookbook, Journal); weitere Seiten sind Blog-Einzelartikel oder Rechtliches. Kein Ort im Feld Projektdetails (Wetzlar, Bahnhofstraße nur im Text). Hinweis im Abschnitt Ergebnisse: Die Website der Talia Boutique ist online, mit Lookbook, Journal und Kundenstimmen. Umsatz- oder Besucherzahlen nennen wir nicht, die liegen bei der Boutique. Kein <meta name=\"theme-color\"> auf der Startseite.",
    "ort_quelle": "Plattform-Text: „Boutique in der Bahnhofstraße in Wetzlar“",
-   "farbe": null,
+   "farbe": {
+    "hintergrund": "#D9A5B3",
+    "text": "#0B1220",
+    "quelle": "Knopf",
+    "fest": false
+   },
    "gesperrt": null,
    "ausgenommen": null
   },
@@ -956,7 +991,12 @@
     }
    ],
    "hinweise": "Umfang laut Case Study: 44 Seiten. Hinweis im Abschnitt Ergebnisse: Alle Angaben am 21.09.2026 selbst gemessen und öffentlich nachprüfbar. Bestell- oder Umsatzzahlen nennen wir nicht: die Seite steht vor dem ersten Kollektionsstart, es gibt sie schlicht noch nicht. Case Study zeigt unter Ansichten nur die Smartphone-Startseite.",
-   "farbe": null,
+   "farbe": {
+    "hintergrund": "#4A3F41",
+    "text": "#FFFFFF",
+    "quelle": "theme-color",
+    "fest": false
+   },
    "gesperrt": null,
    "ausgenommen": null
   },
@@ -1042,7 +1082,12 @@
    ],
    "hinweise": "Design laut Case Study: Cinematic Dark. Case Study nennt keinen Ort im Feld Projektdetails (Aßlar nur im Text). Case Study zeigt unter Ansichten nur die Smartphone-Startseite.",
    "ort_quelle": "Titel der Case Study: „Premium Garten- & Landschaftsbau aus Aßlar“",
-   "farbe": null,
+   "farbe": {
+    "hintergrund": "#2D5016",
+    "text": "#FFFFFF",
+    "quelle": "theme-color",
+    "fest": false
+   },
    "gesperrt": null,
    "ausgenommen": null
   }

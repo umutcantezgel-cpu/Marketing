@@ -9,10 +9,44 @@
    "url": "https://www.tezgel.de",
    "case_study": "https://www.codayweb.de/de/work/fliesen-tezgel",
    "warum": "Startseite",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Neue Website für Fliesenverlegung Tezgel aus Aßlar",
+     "text": "Badsanierung, Böden und Wände, Balkon und Terrasse sowie Reparaturen haben je einen eigenen Bereich, dazu kommen zwölf Musterbäder in drei Stufen. Laut Sitemap sind es 163 Seiten, gebaut mit Next.js."
+    },
+    {
+     "zeile1": "Neue Website für Fliesenverlegung Tezgel aus Aßlar",
+     "text": "Auf dem Handy stehen Anruf, WhatsApp und Terminanfrage als eigene Knöpfe bereit. Den kostenfreien Besuch vor Ort wählt man direkt auf der Seite, den Materialbedarf rechnet vorher der Fliesen-Konfigurator aus."
+    }
+   ],
+   "hashtags": "#fliesenleger #badsanierung #asslar #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Startseite von tezgel.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 18.0,
+    "4x5": 18.0
+   },
+   "medien": {
+    "9x16": "CD-W001-9x16.mp4",
+    "4x5": "CD-W001-4x5.mp4",
+    "bild": "CD-W001-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 982443,
+    "4x5": 861222
+   },
+   "aufnahme_info": {
+    "cookie": "abgelehnt: Alle ablehnen",
+    "ausgeblendet": {
+     "fixiert": 1,
+     "bewertungen": 2,
+     "banner": 0,
+     "eingeblendet": 6
+    },
+    "seiten_hoehe": 8401,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W002",
@@ -23,10 +57,44 @@
    "url": "https://www.tezgel.de/termin",
    "case_study": "https://www.codayweb.de/de/work/fliesen-tezgel",
    "warum": "Ansicht 01.2 Terminwahl / Ansatz 03.3",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Terminseite für Fliesenverlegung Tezgel: freies Zeitfenster fürs Aufmaß direkt auf der Seite",
+     "text": "Der kostenfreie Besuch vor Ort ist der Einstieg in jeden Auftrag, deshalb hat er eine eigene Seite. Besucher wählen dort ein freies Zeitfenster, statt auf einen Rückruf zu warten."
+    },
+    {
+     "zeile1": "Terminseite für Fliesenverlegung Tezgel: freies Zeitfenster fürs Aufmaß direkt auf der Seite",
+     "text": "Termin statt Rückrufschleife: Für das Vor-Ort-Aufmaß wählt man ein freies Zeitfenster direkt auf der Seite. Express-Anfrage und WhatsApp-Schnellkontakt ergänzen den Weg."
+    }
+   ],
+   "hashtags": "#fliesenleger #badsanierung #asslar #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Termin vereinbaren von tezgel.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 12.0,
+    "4x5": 12.0
+   },
+   "medien": {
+    "9x16": "CD-W002-9x16.mp4",
+    "4x5": "CD-W002-4x5.mp4",
+    "bild": "CD-W002-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 647579,
+    "4x5": 543731
+   },
+   "aufnahme_info": {
+    "cookie": "abgelehnt: Alle ablehnen",
+    "ausgeblendet": {
+     "fixiert": 1,
+     "bewertungen": 0,
+     "banner": 0,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 4020,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W003",
@@ -37,10 +105,44 @@
    "url": "https://www.tezgel.de/fliesen/konfigurator",
    "case_study": "https://www.codayweb.de/de/work/fliesen-tezgel",
    "warum": "Ansicht 01.3 Fliesen-Konfigurator / Ansatz 03.2",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Fliesen-Konfigurator für Fliesenverlegung Tezgel: Materialbedarf ausrechnen statt raten",
+     "text": "Der Konfigurator rechnet Materialbedarf und Verschnitt aus und bereitet damit die Anfrage vor. Das Ergebnis geht per WhatsApp oder E-Mail direkt an den Betrieb."
+    },
+    {
+     "zeile1": "Fliesen-Konfigurator für Fliesenverlegung Tezgel: Materialbedarf ausrechnen statt raten",
+     "text": "Rechnen statt raten: Wer ein Bad oder einen Boden plant, sieht vorab, wie viel Material samt Verschnitt nötig ist. Laut Seite speichert die Website dabei nichts."
+    }
+   ],
+   "hashtags": "#fliesenleger #badsanierung #asslar #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Fliesen-Konfigurator von tezgel.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 18.0,
+    "4x5": 18.0
+   },
+   "medien": {
+    "9x16": "CD-W003-9x16.mp4",
+    "4x5": "CD-W003-4x5.mp4",
+    "bild": "CD-W003-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 1116902,
+    "4x5": 992015
+   },
+   "aufnahme_info": {
+    "cookie": "abgelehnt: Alle ablehnen",
+    "ausgeblendet": {
+     "fixiert": 1,
+     "bewertungen": 0,
+     "banner": 0,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 8465,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W004",
@@ -51,10 +153,44 @@
    "url": "https://www.revepur.de",
    "case_study": "https://www.codayweb.de/de/work/reve-pur",
    "warum": "Startseite",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Neue Website für Rêve Pur aus Wetzlar-Steindorf",
+     "text": "Ein Massage-Studio nur für Frauen, mit klaren Wegen: Zwei Fragen im Behandlungsfinder führen zur passenden Behandlung, und jede Behandlungsseite nennt Dauer und Preis."
+    },
+    {
+     "zeile1": "Neue Website für Rêve Pur aus Wetzlar-Steindorf",
+     "text": "Die Signature-Behandlungen zeigen ihren Ablauf in drei Schritten, damit vor dem Klick klar ist, was im Termin passiert. Überschrift und Knopf zur Terminanfrage passen auch auf dem Handy in den ersten Bildschirm."
+    }
+   ],
+   "hashtags": "#massage #wellness #steindorf #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Startseite von revepur.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 14.97,
+    "4x5": 15.77
+   },
+   "medien": {
+    "9x16": "CD-W004-9x16.mp4",
+    "4x5": "CD-W004-4x5.mp4",
+    "bild": "CD-W004-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 674195,
+    "4x5": 610730
+   },
+   "aufnahme_info": {
+    "cookie": "ausgeblendet",
+    "ausgeblendet": {
+     "fixiert": 1,
+     "bewertungen": 0,
+     "banner": 1,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 5675,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W005",
@@ -65,10 +201,44 @@
    "url": "https://www.revepur.de/booking",
    "case_study": "https://www.codayweb.de/de/work/reve-pur",
    "warum": "Ansicht 01.2 Anfrageseite / Ansatz 03.2 Terminanfrage in drei Schritten",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Terminanfrage für Rêve Pur: in drei Schritten zum Wunschtermin",
+     "text": "Behandlung, Wunschtermin, Angaben. Weil das Studio jeden Termin persönlich bestätigt, ist es bewusst eine Anfrage und keine Sofortbuchung."
+    },
+    {
+     "zeile1": "Terminanfrage für Rêve Pur: in drei Schritten zum Wunschtermin",
+     "text": "Statt einen Kalender etwas zusagen zu lassen, fragt die Kundin ihren Termin in drei kurzen Schritten an. Das Studio bestätigt ihn persönlich."
+    }
+   ],
+   "hashtags": "#massage #wellness #steindorf #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Terminanfrage von revepur.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 12.0,
+    "4x5": 12.0
+   },
+   "medien": {
+    "9x16": "CD-W005-9x16.mp4",
+    "4x5": "CD-W005-4x5.mp4",
+    "bild": "CD-W005-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 462735,
+    "4x5": 399783
+   },
+   "aufnahme_info": {
+    "cookie": "ausgeblendet",
+    "ausgeblendet": {
+     "fixiert": 1,
+     "bewertungen": 0,
+     "banner": 1,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 2395,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W006",
@@ -79,10 +249,44 @@
    "url": "https://www.revepur.de/preise",
    "case_study": "https://www.codayweb.de/de/work/reve-pur",
    "warum": "Ansicht 01.4 Preise und Zeiten",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Preise und Zeiten für Rêve Pur: jede Behandlung mit Dauer und Preis",
+     "text": "Alle Behandlungen stehen in einer Liste, nach Art gruppiert: klassische Massagen, Aromaölmassage, Schwangerschaftsmassage und Head Spa. So ist vor der Anfrage klar, was ein Termin kostet."
+    },
+    {
+     "zeile1": "Preise und Zeiten für Rêve Pur: jede Behandlung mit Dauer und Preis",
+     "text": "Viele Behandlungen mit unterschiedlicher Dauer und unterschiedlichem Preis, übersichtlich auf einer Seite, damit die Wahl leicht fällt."
+    }
+   ],
+   "hashtags": "#massage #wellness #steindorf #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Preise und Zeiten von revepur.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 12.0,
+    "4x5": 12.17
+   },
+   "medien": {
+    "9x16": "CD-W006-9x16.mp4",
+    "4x5": "CD-W006-4x5.mp4",
+    "bild": "CD-W006-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 535629,
+    "4x5": 447935
+   },
+   "aufnahme_info": {
+    "cookie": "ausgeblendet",
+    "ausgeblendet": {
+     "fixiert": 1,
+     "bewertungen": 0,
+     "banner": 1,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 4483,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W007",
@@ -93,10 +297,44 @@
    "url": "https://karriere.bad-energie.de",
    "case_study": "https://www.codayweb.de/de/work/bad-energie-karriere",
    "warum": "Startseite",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Neue Karriereseite für Bad & Energie aus Wetzlar",
+     "text": "Für den SHK-Meisterbetrieb habe ich eine Karriereseite gebaut, auf der man sich in 60 Sekunden bewirbt, ohne Lebenslauf und direkt vom Handy. Jede der acht offenen Stellen hat ihre eigene Seite."
+    },
+    {
+     "zeile1": "Neue Karriereseite für Bad & Energie aus Wetzlar",
+     "text": "Wer schon angestellt ist, braucht Diskretion: Eine eigene Seite erklärt den diskreten Wechsel. Dazu kommen Ortsseiten mit Entfernung und Fahrzeit bis Wetzlar."
+    }
+   ],
+   "hashtags": "#shk #karriere #handwerk #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Startseite von karriere.bad-energie.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 18.0,
+    "4x5": 18.0
+   },
+   "medien": {
+    "9x16": "CD-W007-9x16.mp4",
+    "4x5": "CD-W007-4x5.mp4",
+    "bild": "CD-W007-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 1687028,
+    "4x5": 1433773
+   },
+   "aufnahme_info": {
+    "cookie": "keiner",
+    "ausgeblendet": {
+     "fixiert": 1,
+     "bewertungen": 1,
+     "banner": 0,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 13058,
+    "schnitt": true
+   }
   },
   {
    "id": "CD-W008",
@@ -107,10 +345,44 @@
    "url": "https://karriere.bad-energie.de/arbeiten-bei-uns/waermepumpen",
    "case_study": "https://www.codayweb.de/de/work/bad-energie-karriere",
    "warum": "Ansicht 01.1 Schwerpunkt Wärmepumpen",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Themenseite für Bad & Energie: der Schwerpunkt Wärmepumpen",
+     "text": "Die Seite zeigt den Schwerpunkt des Betriebs und die Hersteller, mit denen er arbeitet. Bewerber sehen so vorab, mit welcher Technik sie arbeiten."
+    },
+    {
+     "zeile1": "Themenseite für Bad & Energie: der Schwerpunkt Wärmepumpen",
+     "text": "Arbeiten bei uns, konkret: Themenseiten zeigen Schwerpunkt, Herstellerpartner und Ausstattung, darunter persönliches Akku-Werkzeug und ein Servicefahrzeug, das auch privat genutzt werden darf."
+    }
+   ],
+   "hashtags": "#shk #karriere #waermepumpe #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Wärmepumpen-Jobs von karriere.bad-energie.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 18.0,
+    "4x5": 18.0
+   },
+   "medien": {
+    "9x16": "CD-W008-9x16.mp4",
+    "4x5": "CD-W008-4x5.mp4",
+    "bild": "CD-W008-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 1480146,
+    "4x5": 1412507
+   },
+   "aufnahme_info": {
+    "cookie": "keiner",
+    "ausgeblendet": {
+     "fixiert": 1,
+     "bewertungen": 0,
+     "banner": 0,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 10822,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W009",
@@ -121,10 +393,44 @@
    "url": "https://karriere.bad-energie.de/bewerbung",
    "case_study": "https://www.codayweb.de/de/work/bad-energie-karriere",
    "warum": "Ansicht 01.2 Bewerbungsseite / Ansatz 03.1 Bewerbung in 60 Sekunden",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Bewerbung für Bad & Energie: in 60 Sekunden, ohne Lebenslauf",
+     "text": "Die Bewerbung ist in vier kurze Schritte geteilt, damit jeder Schritt auch auf dem Handy kurz bleibt. Erreichbar ist sie von jeder Stellenseite."
+    },
+    {
+     "zeile1": "Bewerbung für Bad & Energie: in 60 Sekunden, ohne Lebenslauf",
+     "text": "Ohne Lebenslauf und in vier Schritten, dazu WhatsApp mit vorbereitetem Text, Telefon und E-Mail. So gelingt die Bewerbung auch vom Handy aus."
+    }
+   ],
+   "hashtags": "#shk #karriere #handwerk #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Bewerbung von karriere.bad-energie.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 17.03,
+    "4x5": 17.8
+   },
+   "medien": {
+    "9x16": "CD-W009-9x16.mp4",
+    "4x5": "CD-W009-4x5.mp4",
+    "bild": "CD-W009-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 1061231,
+    "4x5": 958331
+   },
+   "aufnahme_info": {
+    "cookie": "keiner",
+    "ausgeblendet": {
+     "fixiert": 1,
+     "bewertungen": 0,
+     "banner": 0,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 6356,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W010",
@@ -135,10 +441,44 @@
    "url": "https://www.akan-dienstleistungen.de",
    "case_study": "https://www.codayweb.de/de/work/akan",
    "warum": "Startseite",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Neue Website für AKAN Dienstleistung aus Gudensberg",
+     "text": "Für die inhabergeführte Gebäudereinigung habe ich 27 Seiten gebaut: sechs Leistungsseiten, zwölf Standortseiten von Gudensberg bis Wabern und ein FAQ mit sieben häufigen Fragen."
+    },
+    {
+     "zeile1": "Neue Website für AKAN Dienstleistung aus Gudensberg",
+     "text": "Telefon und E-Mail stehen auf jeder Seite, die Route zum Betrieb plant man mit einem Klick, und der Weg zur kostenlosen Besichtigung vor Ort ist so kurz wie möglich."
+    }
+   ],
+   "hashtags": "#gebaeudereinigung #reinigung #gudensberg #nordhessen #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Startseite von akan-dienstleistungen.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 18.0,
+    "4x5": 18.0
+   },
+   "medien": {
+    "9x16": "CD-W010-9x16.mp4",
+    "4x5": "CD-W010-4x5.mp4",
+    "bild": "CD-W010-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 1258663,
+    "4x5": 1125928
+   },
+   "aufnahme_info": {
+    "cookie": "abgelehnt: Nur notwendige",
+    "ausgeblendet": {
+     "fixiert": 2,
+     "bewertungen": 0,
+     "banner": 1,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 10074,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W011",
@@ -149,10 +489,44 @@
    "url": "https://www.akan-dienstleistungen.de/leistungen",
    "case_study": "https://www.codayweb.de/de/work/akan",
    "warum": "Ansicht 01.1 Sechs Leistungen / Ansatz 03.1 Eine Seite je Leistung",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Leistungen für AKAN Dienstleistung: sechs Leistungen, jede mit eigener Seite",
+     "text": "Unterhaltsreinigung, Fensterreinigung, Bauendreinigung, Industriereinigung, Sonderreinigung und Privathaushalte stehen als eigene Karten nebeneinander statt in einer Sammelliste."
+    },
+    {
+     "zeile1": "Leistungen für AKAN Dienstleistung: sechs Leistungen, jede mit eigener Seite",
+     "text": "Jede Leistung für Gewerbe und Privathaushalte bekommt ihre eigene Unterseite und wird dort einzeln erklärt."
+    }
+   ],
+   "hashtags": "#gebaeudereinigung #reinigung #gudensberg #nordhessen #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Leistungen von akan-dienstleistungen.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 18.0,
+    "4x5": 18.0
+   },
+   "medien": {
+    "9x16": "CD-W011-9x16.mp4",
+    "4x5": "CD-W011-4x5.mp4",
+    "bild": "CD-W011-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 1080118,
+    "4x5": 944193
+   },
+   "aufnahme_info": {
+    "cookie": "abgelehnt: Nur notwendige",
+    "ausgeblendet": {
+     "fixiert": 2,
+     "bewertungen": 0,
+     "banner": 1,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 6976,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W012",
@@ -163,10 +537,44 @@
    "url": "https://www.akan-dienstleistungen.de/referenzen",
    "case_study": "https://www.codayweb.de/de/work/akan",
    "warum": "Ansicht 01.2 Schieberegler auf der Referenzseite / Ansatz 03.2",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Referenzen für AKAN Dienstleistung: vorher und nachher per Schieberegler",
+     "text": "Statt Sauberkeit zu beschreiben, zeigt die Seite sie: Ein Schieberegler legt Vorher und Nachher übereinander, an fünf Beispielen vom Industrieboden bis zum Wintergarten."
+    },
+    {
+     "zeile1": "Referenzen für AKAN Dienstleistung: vorher und nachher per Schieberegler",
+     "text": "Vorher und nachher direkt vergleichen: fünf Beispiele mit Schieberegler, ergänzt durch eine Galerie mit Kategorienfilter."
+    }
+   ],
+   "hashtags": "#gebaeudereinigung #reinigung #gudensberg #nordhessen #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Referenzen (Vorher/Nachher) von akan-dienstleistungen.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 18.0,
+    "4x5": 18.0
+   },
+   "medien": {
+    "9x16": "CD-W012-9x16.mp4",
+    "4x5": "CD-W012-4x5.mp4",
+    "bild": "CD-W012-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 1298183,
+    "4x5": 1080359
+   },
+   "aufnahme_info": {
+    "cookie": "abgelehnt: Nur notwendige",
+    "ausgeblendet": {
+     "fixiert": 2,
+     "bewertungen": 0,
+     "banner": 1,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 7904,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W013",
@@ -177,10 +585,44 @@
    "url": "https://www.batherm.de",
    "case_study": "https://www.codayweb.de/de/work/batherm",
    "warum": "Startseite",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Neue Website für Batherm Haustechnik aus Wetzlar",
+     "text": "Die alte Website war eine Visitenkarte ohne Funktion. Jetzt buchen Kunden ihre kostenlose Fachberatung online in einem eingebundenen Kalender, und für Notfälle gibt es eine eigene Seite."
+    },
+    {
+     "zeile1": "Neue Website für Batherm Haustechnik aus Wetzlar",
+     "text": "Kein Redesign, sondern eine Neupositionierung: Ich habe Batherm als Premium-Dienstleister inszeniert, mit einer Next.js-Website, die auf schnelles Laden ausgelegt ist."
+    }
+   ],
+   "hashtags": "#sanitaer #heizung #handwerk #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Startseite von batherm.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 14.1,
+    "4x5": 14.9
+   },
+   "medien": {
+    "9x16": "CD-W013-9x16.mp4",
+    "4x5": "CD-W013-4x5.mp4",
+    "bild": "CD-W013-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 686413,
+    "4x5": 620954
+   },
+   "aufnahme_info": {
+    "cookie": "abgelehnt: Nur Essenzielle",
+    "ausgeblendet": {
+     "fixiert": 1,
+     "bewertungen": 0,
+     "banner": 0,
+     "eingeblendet": 6
+    },
+    "seiten_hoehe": 5388,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W014",
@@ -191,10 +633,44 @@
    "url": "https://www.batherm.de/beratung",
    "case_study": "https://www.codayweb.de/de/work/batherm",
    "warum": "Ansatz 03.2 Terminbuchung (Calendly) für die kostenlose Fachberatung",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Erstberatung für Batherm: die kostenlose Fachberatung online buchen",
+     "text": "Kunden buchen ihre kostenlose Fachberatung direkt in einem eingebundenen Kalender (Calendly). Vorher kostete die Terminvereinbarung viel Handarbeit."
+    },
+    {
+     "zeile1": "Erstberatung für Batherm: die kostenlose Fachberatung online buchen",
+     "text": "Die kostenlose Fachberatung ist der Einstieg: Termin im eingebundenen Kalender wählen, fertig. Für Notfälle gibt es eine eigene Seite."
+    }
+   ],
+   "hashtags": "#sanitaer #heizung #handwerk #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Kostenlose Erstberatung von batherm.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 12.0,
+    "4x5": 12.73
+   },
+   "medien": {
+    "9x16": "CD-W014-9x16.mp4",
+    "4x5": "CD-W014-4x5.mp4",
+    "bild": "CD-W014-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 523542,
+    "4x5": 490618
+   },
+   "aufnahme_info": {
+    "cookie": "abgelehnt: Nur Essenzielle",
+    "ausgeblendet": {
+     "fixiert": 1,
+     "bewertungen": 0,
+     "banner": 0,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 4674,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W015",
@@ -205,10 +681,44 @@
    "url": "https://www.batherm.de/notdienst",
    "case_study": "https://www.codayweb.de/de/work/batherm",
    "warum": "Ansatz 03.2: eigene Seite für Notfälle",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Notdienst-Seite für Batherm: ein eigener Weg für Notfälle",
+     "text": "Wer einen Notfall hat, soll nicht lange suchen: Für Notfälle hat Batherm eine eigene Seite, getrennt von der Terminbuchung für die Fachberatung."
+    },
+    {
+     "zeile1": "Notdienst-Seite für Batherm: ein eigener Weg für Notfälle",
+     "text": "Terminbuchung für die Beratung und eine eigene Seite für Notfälle: zwei klare Wege auf einer Next.js-Website, die auf schnelles Laden ausgelegt ist."
+    }
+   ],
+   "hashtags": "#sanitaer #heizung #notdienst #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Notdienst von batherm.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 12.0,
+    "4x5": 12.0
+   },
+   "medien": {
+    "9x16": "CD-W015-9x16.mp4",
+    "4x5": "CD-W015-4x5.mp4",
+    "bild": "CD-W015-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 514973,
+    "4x5": 466870
+   },
+   "aufnahme_info": {
+    "cookie": "abgelehnt: Nur Essenzielle",
+    "ausgeblendet": {
+     "fixiert": 1,
+     "bewertungen": 0,
+     "banner": 0,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 3124,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W016",
@@ -219,10 +729,44 @@
    "url": "https://www.xn--wetzlar-schlsseldienst-3lc.de/",
    "case_study": "https://www.codayweb.de/de/work/schluesseldienst-wetzlar",
    "warum": "Startseite",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Neue Website für die Schlüssel Schmiede Wetzlar",
+     "text": "Ein Schlüsseldienst muss sofort Vertrauen aufbauen. Deshalb stehen Festpreise ab 99 € prominent auf der Seite, dazu echte Fotos vom Ladengeschäft und vom Einsatzfahrzeug."
+    },
+    {
+     "zeile1": "Neue Website für die Schlüssel Schmiede Wetzlar",
+     "text": "Gebaut für Notfallkunden am Handy: Anruf mit einem Tipp, eine Echtzeit-Verfügbarkeitsanzeige und für jeden Wetzlarer Stadtteil eine eigene Seite."
+    }
+   ],
+   "hashtags": "#schluesseldienst #notdienst #handwerk #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Startseite von wetzlar-schlüsseldienst.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 18.0,
+    "4x5": 18.0
+   },
+   "medien": {
+    "9x16": "CD-W016-9x16.mp4",
+    "4x5": "CD-W016-4x5.mp4",
+    "bild": "CD-W016-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 1485964,
+    "4x5": 1257407
+   },
+   "aufnahme_info": {
+    "cookie": "abgelehnt: Ablehnen",
+    "ausgeblendet": {
+     "fixiert": 4,
+     "bewertungen": 1,
+     "banner": 3,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 12645,
+    "schnitt": true
+   }
   },
   {
    "id": "CD-W017",
@@ -233,10 +777,44 @@
    "url": "https://www.xn--wetzlar-schlsseldienst-3lc.de/leistungen/notdienst",
    "case_study": "https://www.codayweb.de/de/work/schluesseldienst-wetzlar",
    "warum": "Ergebnisse: Notdienst mobil; Fokus Notfallkunden (Seite aus Navigation/Sitemap)",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Notdienst-Seite für die Schlüssel Schmiede Wetzlar: Anruf mit einem Tipp",
+     "text": "Wer vor der verschlossenen Tür steht, hat das Handy in der Hand. Die Website ist für mobile Notfallkunden gebaut, mit Click-to-Call-Buttons und Festpreisen ab 99 €."
+    },
+    {
+     "zeile1": "Notdienst-Seite für die Schlüssel Schmiede Wetzlar: Anruf mit einem Tipp",
+     "text": "Unseriöse Anbieter haben der Branche ein schlechtes Image eingebracht. Deshalb zeigt die Seite klare Festpreise, echte Fotos vom Laden und vom Einsatzfahrzeug und den Anruf mit einem Tipp."
+    }
+   ],
+   "hashtags": "#schluesseldienst #notdienst #handwerk #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Notdienst von wetzlar-schlüsseldienst.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 18.0,
+    "4x5": 18.0
+   },
+   "medien": {
+    "9x16": "CD-W017-9x16.mp4",
+    "4x5": "CD-W017-4x5.mp4",
+    "bild": "CD-W017-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 1648157,
+    "4x5": 1330423
+   },
+   "aufnahme_info": {
+    "cookie": "abgelehnt: Ablehnen",
+    "ausgeblendet": {
+     "fixiert": 4,
+     "bewertungen": 0,
+     "banner": 3,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 12328,
+    "schnitt": true
+   }
   },
   {
    "id": "CD-W018",
@@ -247,10 +825,44 @@
    "url": "https://www.xn--wetzlar-schlsseldienst-3lc.de/schluesseldienst-wetzlar-altstadt",
    "case_study": "https://www.codayweb.de/de/work/schluesseldienst-wetzlar",
    "warum": "Ansatz 03.2 Stadtteil-Landingpages für jeden Wetzlarer Bezirk",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Stadtteilseite für die Schlüssel Schmiede Wetzlar: eine eigene Seite für die Altstadt",
+     "text": "Jeder Wetzlarer Bezirk bekommt eine eigene Landingpage, ausgezeichnet mit Schema.org (LocalBusiness, Locksmith, EmergencyService), für die Sichtbarkeit bei der Suche im eigenen Stadtteil."
+    },
+    {
+     "zeile1": "Stadtteilseite für die Schlüssel Schmiede Wetzlar: eine eigene Seite für die Altstadt",
+     "text": "Lokale Suchmaschinenoptimierung mit System: Stadtteil-Landingpages für jeden Bezirk, jede Unterseite für einen bestimmten Stadtteil optimiert."
+    }
+   ],
+   "hashtags": "#schluesseldienst #notdienst #lokaleseo #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Stadtteilseite Altstadt von wetzlar-schlüsseldienst.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 18.0,
+    "4x5": 18.0
+   },
+   "medien": {
+    "9x16": "CD-W018-9x16.mp4",
+    "4x5": "CD-W018-4x5.mp4",
+    "bild": "CD-W018-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 1143347,
+    "4x5": 1288477
+   },
+   "aufnahme_info": {
+    "cookie": "abgelehnt: Ablehnen",
+    "ausgeblendet": {
+     "fixiert": 2,
+     "bewertungen": 0,
+     "banner": 3,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 10846,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W019",
@@ -309,10 +921,44 @@
    "url": "https://www.lindener-ratsstuben.de/de/menu",
    "case_study": "https://www.codayweb.de/de/work/lindener-ratsstuben",
    "warum": "Ansatz 03.2 Digitale Speisekarte; Startseiten-Button Speisekarte entdecken",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Speisekarte für die Lindener Ratsstuben: lesbar auf jedem Handy, ohne PDF",
+     "text": "Vorher gab es die Speisekarte nur als PDF oder gar nicht. Jetzt steht sie direkt auf der Website, nach Kategorien geordnet, mit Preisen und Allergenen."
+    },
+    {
+     "zeile1": "Speisekarte für die Lindener Ratsstuben: lesbar auf jedem Handy, ohne PDF",
+     "text": "Eine responsive Speisekarte mit Kategorien, Preisen und Allergeninformationen. So ist schon vor dem Besuch klar, was es gibt."
+    }
+   ],
+   "hashtags": "#gastronomie #restaurant #linden #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Speisekarte von lindener-ratsstuben.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 12.0,
+    "4x5": 12.0
+   },
+   "medien": {
+    "9x16": "CD-W020-9x16.mp4",
+    "4x5": "CD-W020-4x5.mp4",
+    "bild": "CD-W020-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 475824,
+    "4x5": 403520
+   },
+   "aufnahme_info": {
+    "cookie": "keiner",
+    "ausgeblendet": {
+     "fixiert": 3,
+     "bewertungen": 0,
+     "banner": 0,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 2826,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W021",
@@ -323,10 +969,44 @@
    "url": "https://www.lindener-ratsstuben.de/de/reservation",
    "case_study": "https://www.codayweb.de/de/work/lindener-ratsstuben",
    "warum": "Ansicht 01.1: Button Tisch reservieren; Problem: Reservierung nur telefonisch",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Reservierungsseite für die Lindener Ratsstuben: der Weg zum Tisch mit einem Klick",
+     "text": "Vorher gingen Reservierungen nur telefonisch. Jetzt führt die Schaltfläche „Tisch reservieren“ von der Startseite direkt auf eine eigene Reservierungsseite."
+    },
+    {
+     "zeile1": "Reservierungsseite für die Lindener Ratsstuben: der Weg zum Tisch mit einem Klick",
+     "text": "Zwei klare Wege gleich auf der Startseite: „Speisekarte entdecken“ und „Tisch reservieren“. Der zweite führt auf diese Seite."
+    }
+   ],
+   "hashtags": "#gastronomie #restaurant #linden #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Tisch reservieren von lindener-ratsstuben.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 12.0,
+    "4x5": 12.0
+   },
+   "medien": {
+    "9x16": "CD-W021-9x16.mp4",
+    "4x5": "CD-W021-4x5.mp4",
+    "bild": "CD-W021-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 439301,
+    "4x5": 362239
+   },
+   "aufnahme_info": {
+    "cookie": "keiner",
+    "ausgeblendet": {
+     "fixiert": 1,
+     "bewertungen": 0,
+     "banner": 0,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 2757,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W022",
@@ -337,10 +1017,44 @@
    "url": "https://talia-boutique.de/",
    "case_study": "https://www.codayweb.de/de/work/talia-boutique",
    "warum": "Startseite",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Neue Website für die Talia Boutique aus Wetzlar",
+     "text": "Große Bilder, ruhige Schrift: Die Startseite beginnt mit einer typografischen Überschrift und der Schaltfläche „Kollektion entdecken“, passend zum exklusiven Charakter der Boutique."
+    },
+    {
+     "zeile1": "Neue Website für die Talia Boutique aus Wetzlar",
+     "text": "Die Boutique in der Bahnhofstraße zeigt online Lookbook, Journal und Kundenstimmen, dazu gibt es eine Anmeldung für Neuigkeiten zu Kollektionen. Mobile First, gebaut mit Next.js."
+    }
+   ],
+   "hashtags": "#boutique #mode #einzelhandel #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Startseite von talia-boutique.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 18.0,
+    "4x5": 18.0
+   },
+   "medien": {
+    "9x16": "CD-W022-9x16.mp4",
+    "4x5": "CD-W022-4x5.mp4",
+    "bild": "CD-W022-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 1453009,
+    "4x5": 1191113
+   },
+   "aufnahme_info": {
+    "cookie": "keiner",
+    "ausgeblendet": {
+     "fixiert": 3,
+     "bewertungen": 0,
+     "banner": 0,
+     "eingeblendet": 7
+    },
+    "seiten_hoehe": 9866,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W023",
@@ -351,10 +1065,44 @@
    "url": "https://talia-boutique.de/lookbook",
    "case_study": "https://www.codayweb.de/de/work/talia-boutique",
    "warum": "Ansatz 03.2 Lookbook und Journal",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Lookbook für die Talia Boutique: die Looks der Kollektion auf einer eigenen Seite",
+     "text": "Eine eigene Seite für die Looks der Kollektion, mit großen Bildern und minimalistischer Typografie, gebaut auch für die Bedienung am Smartphone."
+    },
+    {
+     "zeile1": "Lookbook für die Talia Boutique: die Looks der Kollektion auf einer eigenen Seite",
+     "text": "Mode lebt von Bildern. Deshalb hat das Lookbook eine eigene Seite, mit viel Raum für die Looks und wenig Ablenkung."
+    }
+   ],
+   "hashtags": "#boutique #mode #einzelhandel #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Lookbook von talia-boutique.de im Browserfenster, Referenz von Coday",
+   "gesperrt": "Lookbook ist eine interaktive Fläche (Drag to explore), als Scroll-Video ungeeignet (Sichtprüfung 30.11.2026)",
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 12.0,
+    "4x5": 12.0
+   },
+   "medien": {
+    "9x16": "CD-W023-9x16.mp4",
+    "4x5": "CD-W023-4x5.mp4",
+    "bild": "CD-W023-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 408247,
+    "4x5": 359118
+   },
+   "aufnahme_info": {
+    "cookie": "keiner",
+    "ausgeblendet": {
+     "fixiert": 3,
+     "bewertungen": 0,
+     "banner": 0,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 1745,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W024",
@@ -365,10 +1113,44 @@
    "url": "https://talia-boutique.de/journal",
    "case_study": "https://www.codayweb.de/de/work/talia-boutique",
    "warum": "Ansatz 03.2 Lookbook und Journal",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Journal für die Talia Boutique: Beiträge direkt aus der Boutique",
+     "text": "Neben dem Lookbook hat die Boutique ein Journal für eigene Beiträge. Beides ist auch für die Bedienung am Smartphone gebaut."
+    },
+    {
+     "zeile1": "Journal für die Talia Boutique: Beiträge direkt aus der Boutique",
+     "text": "Ein Journal mit Beiträgen aus der Boutique, im selben ruhigen Stil wie der Rest der Website: große Bilder, minimalistische Typografie."
+    }
+   ],
+   "hashtags": "#boutique #mode #einzelhandel #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Journal von talia-boutique.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 12.0,
+    "4x5": 12.0
+   },
+   "medien": {
+    "9x16": "CD-W024-9x16.mp4",
+    "4x5": "CD-W024-4x5.mp4",
+    "bild": "CD-W024-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 524791,
+    "4x5": 463658
+   },
+   "aufnahme_info": {
+    "cookie": "keiner",
+    "ausgeblendet": {
+     "fixiert": 3,
+     "bewertungen": 0,
+     "banner": 0,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 2687,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W025",
@@ -379,10 +1161,44 @@
    "url": "https://ay-nur.de",
    "case_study": "https://www.codayweb.de/de/work/ay-nur",
    "warum": "Startseite",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Neue Website für Nur – Islamic Lifestyle Manufaktur",
+     "text": "Eine Marke sichtbar machen, bevor es das erste Produkt zu kaufen gibt: Die Startseite führt auf eine VIP-Warteliste statt auf einen Warenkorb. 44 Seiten, ausgeliefert über das Vercel Edge-Netz."
+    },
+    {
+     "zeile1": "Neue Website für Nur – Islamic Lifestyle Manufaktur",
+     "text": "Nur fertigt Koranhüllen, Suren-Marker und Gebetsteppiche in Istanbuler Manufakturen. Bis zum Verkaufsstart muss die Website Vertrauen aufbauen und die Warteliste füllen."
+    }
+   ],
+   "hashtags": "#manufaktur #markenauftritt #handwerk #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Startseite von ay-nur.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 18.0,
+    "4x5": 18.0
+   },
+   "medien": {
+    "9x16": "CD-W025-9x16.mp4",
+    "4x5": "CD-W025-4x5.mp4",
+    "bild": "CD-W025-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 800679,
+    "4x5": 719244
+   },
+   "aufnahme_info": {
+    "cookie": "ausgeblendet",
+    "ausgeblendet": {
+     "fixiert": 2,
+     "bewertungen": 0,
+     "banner": 1,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 6961,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W026",
@@ -393,10 +1209,44 @@
    "url": "https://ay-nur.de/kollektionen",
    "case_study": "https://www.codayweb.de/de/work/ay-nur",
    "warum": "Ansatz 03.1: Kollektionen als Vorschau mit Launch-Zeitraum; Lösung nennt Kollektions-Vorschau",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Kollektionen für Nur: Vorschau mit Launch-Zeitraum",
+     "text": "Die Kollektionen sind als Vorschau angelegt und nennen ihren Launch-Zeitraum. Wer informiert werden will, trägt sich in die Warteliste ein und bekommt eine Mail mit Bestätigungslink."
+    },
+    {
+     "zeile1": "Kollektionen für Nur: Vorschau mit Launch-Zeitraum",
+     "text": "Noch kein Produkt im Verkauf, aber schon ein Publikum: Die Kollektions-Vorschau zeigt, was kommt, und führt auf die Warteliste statt auf einen Warenkorb."
+    }
+   ],
+   "hashtags": "#manufaktur #markenauftritt #handwerk #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Kollektionen von ay-nur.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 12.0,
+    "4x5": 12.0
+   },
+   "medien": {
+    "9x16": "CD-W026-9x16.mp4",
+    "4x5": "CD-W026-4x5.mp4",
+    "bild": "CD-W026-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 472302,
+    "4x5": 419090
+   },
+   "aufnahme_info": {
+    "cookie": "ausgeblendet",
+    "ausgeblendet": {
+     "fixiert": 2,
+     "bewertungen": 0,
+     "banner": 1,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 4205,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W027",
@@ -407,10 +1257,44 @@
    "url": "https://ay-nur.de/gemeinden",
    "case_study": "https://www.codayweb.de/de/work/ay-nur",
    "warum": "Ansatz 03.2 Eigener B2B-Pfad für Gemeinden",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Bereich für Gemeinden bei Nur: ein eigener Weg für Moscheen und Medresen",
+     "text": "Moschee, Medrese und Spendenprojekte bekommen jeweils eine eigene Strecke, samt Musterkoffer-Anfrage und Preisrechner, getrennt vom Angebot für Privatkunden."
+    },
+    {
+     "zeile1": "Bereich für Gemeinden bei Nur: ein eigener Weg für Moscheen und Medresen",
+     "text": "Zwei sehr verschiedene Zielgruppen auf einer Website: Privatkunden und Gemeinden. Für Gemeinden gibt es deshalb einen vollständig getrennten Bereich."
+    }
+   ],
+   "hashtags": "#manufaktur #b2b #markenauftritt #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Gemeinden (B2B) von ay-nur.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 18.0,
+    "4x5": 18.0
+   },
+   "medien": {
+    "9x16": "CD-W027-9x16.mp4",
+    "4x5": "CD-W027-4x5.mp4",
+    "bild": "CD-W027-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 930630,
+    "4x5": 910213
+   },
+   "aufnahme_info": {
+    "cookie": "ausgeblendet",
+    "ausgeblendet": {
+     "fixiert": 2,
+     "bewertungen": 0,
+     "banner": 1,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 10384,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W028",
@@ -421,10 +1305,44 @@
    "url": "https://memobaut.de",
    "case_study": "https://www.codayweb.de/de/work/memobaut",
    "warum": "Startseite",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Neue Website für Memo BauT aus Aßlar",
+     "text": "Gärten und Außenanlagen im gehobenen Segment wollen gezeigt werden: Die Leistungsseiten setzen auf große Bilder, dazu kommen ein Ratgeber und ein Anfrageformular."
+    },
+    {
+     "zeile1": "Neue Website für Memo BauT aus Aßlar",
+     "text": "Im Anfrageformular wählen Kunden die gewünschte Leistung, etwa Gartengestaltung, Pflasterarbeiten oder Pflege, und beschreiben ihr Vorhaben. Gebaut mit React, Vite und Tailwind."
+    }
+   ],
+   "hashtags": "#galabau #gartenbau #asslar #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Startseite von memobaut.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 14.8,
+    "4x5": 15.57
+   },
+   "medien": {
+    "9x16": "CD-W028-9x16.mp4",
+    "4x5": "CD-W028-4x5.mp4",
+    "bild": "CD-W028-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 811611,
+    "4x5": 742274
+   },
+   "aufnahme_info": {
+    "cookie": "ausgeblendet",
+    "ausgeblendet": {
+     "fixiert": 0,
+     "bewertungen": 0,
+     "banner": 1,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 5618,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W029",
@@ -435,10 +1353,44 @@
    "url": "https://memobaut.de/leistungen/landschaftsbau",
    "case_study": "https://www.codayweb.de/de/work/memobaut",
    "warum": "Ansatz 03.1 große Bilder auf den Leistungsseiten (Plattform: Leistungsseiten)",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Leistungsseite für Memo BauT: Landschaftsbau mit großen Bildern",
+     "text": "Exklusive Naturstein- und Terrassenprojekte brauchen eine Bühne. Die Leistungsseiten setzen deshalb auf große Bilder."
+    },
+    {
+     "zeile1": "Leistungsseite für Memo BauT: Landschaftsbau mit großen Bildern",
+     "text": "Von der Gartengestaltung über Pflasterarbeiten bis zur Pflege: Die Leistungen haben eigene Seiten, mit viel Raum für Bilder."
+    }
+   ],
+   "hashtags": "#galabau #gartenbau #asslar #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Leistung Landschaftsbau von memobaut.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 12.0,
+    "4x5": 12.0
+   },
+   "medien": {
+    "9x16": "CD-W029-9x16.mp4",
+    "4x5": "CD-W029-4x5.mp4",
+    "bild": "CD-W029-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 640908,
+    "4x5": 543324
+   },
+   "aufnahme_info": {
+    "cookie": "ausgeblendet",
+    "ausgeblendet": {
+     "fixiert": 0,
+     "bewertungen": 0,
+     "banner": 1,
+     "eingeblendet": 1
+    },
+    "seiten_hoehe": 4231,
+    "schnitt": false
+   }
   },
   {
    "id": "CD-W030",
@@ -449,10 +1401,44 @@
    "url": "https://memobaut.de/standorte",
    "case_study": "https://www.codayweb.de/de/work/memobaut",
    "warum": "Ansatz 03.3 Local SEO: Standortseite mit Einsatzgebiet",
-   "texte": [],
-   "hashtags": "",
-   "alt": "",
-   "gesperrt": null
+   "texte": [
+    {
+     "zeile1": "Standortseite für Memo BauT: Sitz in Aßlar-Werdorf und Einsatzgebiet auf der Karte",
+     "text": "Die Standortseite zeigt den Sitz in Aßlar-Werdorf, das Einsatzgebiet auf der Karte und die Kontaktwege, für die Sichtbarkeit bei lokalen Suchanfragen."
+    },
+    {
+     "zeile1": "Standortseite für Memo BauT: Sitz in Aßlar-Werdorf und Einsatzgebiet auf der Karte",
+     "text": "Lokal gefunden werden: eine eigene Standortseite mit Einsatzgebiet und Kontaktwegen, damit Memo BauT bei Suchen in der Region auftaucht."
+    }
+   ],
+   "hashtags": "#galabau #gartenbau #lokaleseo #webdesign #websiteerstellen #wetzlar #mittelhessen #lahndill #giessen #webdesignwetzlar",
+   "alt": "Standort Aßlar-Werdorf von memobaut.de im Browserfenster, Referenz von Coday",
+   "gesperrt": null,
+   "aufnahme": "2026-11-30",
+   "dauer_s": {
+    "9x16": 12.0,
+    "4x5": 12.0
+   },
+   "medien": {
+    "9x16": "CD-W030-9x16.mp4",
+    "4x5": "CD-W030-4x5.mp4",
+    "bild": "CD-W030-4x5.jpg"
+   },
+   "groesse": {
+    "9x16": 473946,
+    "4x5": 410259
+   },
+   "aufnahme_info": {
+    "cookie": "ausgeblendet",
+    "ausgeblendet": {
+     "fixiert": 0,
+     "bewertungen": 0,
+     "banner": 1,
+     "eingeblendet": 0
+    },
+    "seiten_hoehe": 2455,
+    "schnitt": false
+   }
   }
  ]
 }

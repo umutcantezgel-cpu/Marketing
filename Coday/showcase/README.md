@@ -11,9 +11,9 @@ Standbild 4:5 (Google). Die tägliche Aufgabe plant sie in den Mittags-Slot, sob
 | [posts.json](posts.json) | ein Eintrag pro Seite: ID (CD-W001 …), URL, zwei Textvarianten, Hashtags, Aufnahmedatum, Medien |
 | [../../tools/showcase.py](../../tools/showcase.py) | Aufnahme, Videos, Abgleich mit /de/work, Texte; `tools/showcase_setup.sh` richtet den Container ein |
 
-Medien liegen im Repo Marketing-Bilder unter `Coday/showcase/` (`showcase_medien_url` in `posting/einstellungen.json`).
+Medien liegen zurzeit hier unter [medien/](medien/) im Arbeitsbranch (`showcase_medien_url` in `posting/einstellungen.json`); gibt es später das öffentliche Repo Marketing-Bilder, ziehen sie dorthin um. Ablauf der täglichen Aufgabe: [ANLEITUNG.md](ANLEITUNG.md).
 
-## Seiten (Stand 30.11.2026, Freigabe durch Umut offen)
+## Seiten (Stand 30.11.2026)
 
 | ID | Website | Seite | URL | Warum |
 | --- | --- | --- | --- | --- |

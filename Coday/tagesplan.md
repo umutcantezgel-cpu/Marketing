@@ -154,7 +154,6 @@ Zum Freigeben die ID in `posting/geprueft.txt` eintragen, sobald der Kunde zuges
 | CD-W020 | lindener-ratsstuben.de | Speisekarte |
 | CD-W021 | lindener-ratsstuben.de | Tisch reservieren |
 | CD-W022 | talia-boutique.de | Startseite |
-| CD-W023 | talia-boutique.de | Lookbook |
 | CD-W024 | talia-boutique.de | Journal |
 | CD-W025 | ay-nur.de | Startseite |
 | CD-W026 | ay-nur.de | Kollektionen |
@@ -203,5 +202,6 @@ Zum Freigeben die ID in `posting/geprueft.txt` eintragen, sobald der Kunde zuges
 | CD-125 | Story: Festpreis | Stories aus |
 | CD-126 | Story: Ein Ansprechpartner | Stories aus |
 | CD-127 | Story: Gastro | Stories aus |
+| CD-W023 | Talia Boutique: Lookbook | Showcase gesperrt: Lookbook ist eine interaktive Fläche (Drag to explore), als Scroll-Video ungeeignet (Sichtprüfung 30.11.2026) |
 | CD-102 | Blumenladen: Adventskranz vorbestellen | Zeitfenster bis 2026-11-27 verpasst |
 | CD-101 | Kfz-Werkstatt: Reifenwechsel | Zeitfenster bis 2026-11-30 verpasst |
