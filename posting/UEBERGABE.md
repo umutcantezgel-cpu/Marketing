@@ -56,7 +56,20 @@ deshalb stehen hier keine E-Mail-Adressen oder Schlüssel.
 
 ## Geplante Aufgaben in dieser Sitzung
 
-Noch nicht angelegt (warten auf Umuts Bestätigung, dass die alte Aufgabe im anderen Konto gelöscht ist).
+Angelegt am 30.11.2026 mit `create_trigger`, gebunden an die Cloud-Sitzung, in der sie entstanden sind (ohne eigene
+Konnektoren; sie nutzen die der Sitzung). Diese Sitzung **nie archivieren**. Die alte Metricool-Aufgabe im anderen
+Konto ist laut Umut gelöscht (30.11.).
+
+| Aufgabe | ID | Zeit | Kennwort im Prompt | Anleitung |
+| --- | --- | --- | --- | --- |
+| Social Media: Posts einplanen | `trig_01S7jLAeE5ufdXCpzqdqNndy` | `CRON_TZ=Europe/Berlin 30 6 * * *` | Buffer-Lauf | [ANLEITUNG.md](ANLEITUNG.md) |
+| Social Media: Content aus Referenzen | `trig_01MXpo6Wa1FJMPDAWxUf8cNB` | `CRON_TZ=Europe/Berlin 12 5 * * *` | Showcase-Lauf | [../Coday/showcase/ANLEITUNG.md](../Coday/showcase/ANLEITUNG.md) |
+
+- A darf Buffer `get_account`, `list_channels`, `get_channel`, `list_posts`, `get_post`, `create_post` (nur Argumente
+  aus `faellig --datum`) und Metricool `getBrandSettings`, `getScheduledPosts`; verboten sind `edit_post`,
+  `delete_post`, `shareNow`, `shareNext`, `addToQueue`, Entwürfe, Ideen, Tags, Vorlagen.
+- B darf keine Buffer- oder Metricool-Aufrufe, nie `git add posting`, nichts freigeben.
+- Prompts wörtlich: `get_trigger` mit der ID. Ändern mit `update_trigger`, nie löschen und neu anlegen.
 
 ## Website-Showcase (Stand 30.11., abends)
 
