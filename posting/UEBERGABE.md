@@ -58,6 +58,20 @@ deshalb stehen hier keine E-Mail-Adressen oder Schlüssel.
 
 Noch nicht angelegt (warten auf Umuts Bestätigung, dass die alte Aufgabe im anderen Konto gelöscht ist).
 
+## Website-Showcase (Stand 30.11., abends)
+
+- `Coday/showcase/quellen.json`: 12 Referenzen von /de/work (Abruf 30.11.); Starpi (eigene App) und Hey Fede (keine
+  Live-Website, HTTP 503) ausgenommen. `posts.json`: CD-W001 bis CD-W030 (Startseite und 2 Unterseiten je Website),
+  Tabelle in `Coday/showcase/README.md`.
+- Beispiel CD-W019 (Lindener Ratsstuben, Startseite) aufgenommen und betextet; Probe-Medien in
+  `Coday/showcase/probe/` auf dem Arbeitsbranch (nur für Test und Abnahme).
+- Buffer-Entwurfstest 30.11. mit raw-Link von GitHub: angenommen (Instagram-Reel `6b0ddec745874ff0ee02c13f`, Facebook
+  `6b0ddecd09dd927e08bac5a4`, beide Status draft, `video/mp4`, 18 s). Diese zwei Entwürfe nur mit Umuts OK löschen.
+- Offen bei Umut: Abnahme Beispielvideo und Texte, Unterseiten, Kundenzustimmungen, Ablage der Medien (Repo
+  Marketing-Bilder fehlt oder ist für Claude nicht freigegeben). Erst danach alle Seiten aufnehmen.
+- Werkzeuge: `tools/showcase.py` (status, abgleich, aufnehmen, bilder, neuaufnahme, neu, texte),
+  `tools/showcase_capture.js`, `tools/showcase_setup.sh`; Tests `python3 -m unittest tools/tests/test_showcase.py`.
+
 ## Log und Kontrolle (kurz)
 
 - In `log.csv` zählt pro Schlüssel (`firma|art|post|nr|netzwerk`) der letzte Eintrag. `art` ist der Slot (`feed`,
