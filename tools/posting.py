@@ -831,12 +831,12 @@ def showcase_posts(key):
     out = {}
     for x in load_json(folder / "posts.json")["posts"]:
         site = sites.get(x["website"], {})
-        why = x.get("gesperrt") or site.get("gesperrt")
-        if not why and not (x.get("aufnahme") and (x.get("medien") or {}).get("4x5")):
-            why = "noch nicht aufgenommen"
+        blocked = x.get("gesperrt") or site.get("gesperrt") or site.get("ausgenommen")
+        recorded = bool(x.get("aufnahme") and (x.get("medien") or {}).get("4x5") and x.get("texte"))
         out[x["id"]] = {"post": x["id"], "art": "feed", "typ": "video", "ids": [x["id"]],
                         "titel": f"{x['kunde']}: {x['seite']}", "kategorie": "Showcase", "sticker": False, "eltern": None,
-                        "sperre": why, "fenster": None, "website": x["website"], "aufnahme": x.get("aufnahme"), "daten": x}
+                        "sperre": blocked or (None if recorded else "noch nicht aufgenommen"), "gesperrt": blocked,
+                        "fenster": None, "website": x["website"], "aufnahme": x.get("aufnahme"), "daten": x}
     return out
 
 
@@ -985,8 +985,8 @@ def build_slots(key, s, today, log, held, previous=None, previous_today=None, no
                     and (day(r["datum"]) - day(shows[r["post"]]["aufnahme"])).days > SHOW_MAX_AGE - WARN_DAYS})
     notes += [{"post": p["post"], "titel": p["titel"], "grund": "Stories aus"} for p in stories.values()
               if not p["sperre"] and ("story", p["post"], 1) not in pinned]
-    notes += [{"post": p["post"], "titel": p["titel"], "grund": f"Showcase gesperrt: {p['sperre']}"}
-              for p in shows.values() if p["sperre"]]
+    notes += [{"post": p["post"], "titel": p["titel"], "grund": f"Showcase gesperrt: {p['gesperrt']}"}
+              for p in shows.values() if p["gesperrt"]]
     still = [p for p in lost if waits(p) and window(p)[1] >= today]
     blocked = [{"post": p["post"], "titel": p["titel"], "grund": p["sperre"]} for p in list(feed.values()) +
                list(stories.values()) if p["sperre"]]
@@ -1002,8 +1002,10 @@ def build_slots(key, s, today, log, held, previous=None, previous_today=None, no
                                     "bis": p["fenster"][1] if p["fenster"] else None} for p in still],
             "nach_frist": [], "leere_slots": empty, "neuaufnahme": renew,
             "showcase": {"freigegeben": sorted(p for p in shows if show_ok(shows[p])),
-                         "wartet": sorted(p for p in shows if not shows[p]["sperre"] and p not in checked),
-                         "gesperrt": {p: shows[p]["sperre"] for p in shows if shows[p]["sperre"]}}}
+                         "wartet": sorted(p for p in shows if not shows[p]["gesperrt"] and p not in checked),
+                         "nicht_aufgenommen": sorted(p for p in shows if not shows[p]["gesperrt"]
+                                                     and shows[p]["sperre"]),
+                         "gesperrt": {p: shows[p]["gesperrt"] for p in shows if shows[p]["gesperrt"]}}}
 
 
 def md_cell(text):
@@ -1576,7 +1578,7 @@ def slot_report(s, key, fp, log, today):
     if sc:
         print(f"  Showcase: {len(sc.get('freigegeben', []))} freigegeben, {len(sc.get('wartet', []))} warten auf "
               f"Kundenzustimmung ({', '.join(sc.get('wartet', [])[:12])}{' …' if len(sc.get('wartet', [])) > 12 else ''}), "
-              f"{len(sc.get('gesperrt', {}))} gesperrt")
+              f"{len(sc.get('nicht_aufgenommen', []))} noch nicht aufgenommen, {len(sc.get('gesperrt', {}))} gesperrt")
         for pid, why in sorted((sc.get("gesperrt") or {}).items()):
             print(f"    gesperrt: {pid}: {why}")
     if fp.get("neuaufnahme"):

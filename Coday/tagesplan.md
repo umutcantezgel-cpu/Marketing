@@ -126,6 +126,43 @@ Zum Freigeben die ID in `posting/geprueft.txt` eintragen.
 | [CD-067](prompts.md#cd-067) | Die Caption verweist auf eine Erklärung im ersten Kommentar, die noch fehlt |
 | [CD-069](prompts.md#cd-069) | Die Erklärung zu Next.js fehlt noch (in der Caption oder als ersten Kommentar ergänzen) |
 
+## Showcase: wartet auf Kundenzustimmung
+
+Zum Freigeben die ID in `posting/geprueft.txt` eintragen, sobald der Kunde zugestimmt hat.
+
+| ID | Website | Seite |
+| --- | --- | --- |
+| CD-W001 | tezgel.de | Startseite |
+| CD-W002 | tezgel.de | Termin vereinbaren |
+| CD-W003 | tezgel.de | Fliesen-Konfigurator |
+| CD-W004 | revepur.de | Startseite |
+| CD-W005 | revepur.de | Terminanfrage |
+| CD-W006 | revepur.de | Preise und Zeiten |
+| CD-W007 | karriere.bad-energie.de | Startseite |
+| CD-W008 | karriere.bad-energie.de | Wärmepumpen-Jobs |
+| CD-W009 | karriere.bad-energie.de | Bewerbung |
+| CD-W010 | akan-dienstleistungen.de | Startseite |
+| CD-W011 | akan-dienstleistungen.de | Leistungen |
+| CD-W012 | akan-dienstleistungen.de | Referenzen (Vorher/Nachher) |
+| CD-W013 | batherm.de | Startseite |
+| CD-W014 | batherm.de | Kostenlose Erstberatung |
+| CD-W015 | batherm.de | Notdienst |
+| CD-W016 | wetzlar-schlüsseldienst.de | Startseite |
+| CD-W017 | wetzlar-schlüsseldienst.de | Notdienst |
+| CD-W018 | wetzlar-schlüsseldienst.de | Stadtteilseite Altstadt |
+| CD-W019 | lindener-ratsstuben.de | Startseite |
+| CD-W020 | lindener-ratsstuben.de | Speisekarte |
+| CD-W021 | lindener-ratsstuben.de | Tisch reservieren |
+| CD-W022 | talia-boutique.de | Startseite |
+| CD-W023 | talia-boutique.de | Lookbook |
+| CD-W024 | talia-boutique.de | Journal |
+| CD-W025 | ay-nur.de | Startseite |
+| CD-W026 | ay-nur.de | Kollektionen |
+| CD-W027 | ay-nur.de | Gemeinden (B2B) |
+| CD-W028 | memobaut.de | Startseite |
+| CD-W029 | memobaut.de | Leistung Landschaftsbau |
+| CD-W030 | memobaut.de | Standort Aßlar-Werdorf |
+
 ## Leere Slots
 
 251 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-20 um 10:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.

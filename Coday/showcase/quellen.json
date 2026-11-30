@@ -1,0 +1,1050 @@
+{
+ "abgerufen": "2026-11-30",
+ "uebersicht": "https://www.codayweb.de/de/work",
+ "hinweis": "Fakten nur von der Case-Study-Seite. farbe: wird bei der Aufnahme der Startseite gesetzt; mit \"fest\": true bleibt eine eigene Farbe. ausgenommen: keine Videos (Grund). gesperrt: Referenz entfernt oder Website nicht erreichbar.",
+ "websites": [
+  {
+   "slug": "fliesen-tezgel",
+   "case_study": "https://www.codayweb.de/de/work/fliesen-tezgel",
+   "kunde": "Fliesenverlegung Tezgel",
+   "titel": "Fliesenverlegung Tezgel – Website mit Konfigurator",
+   "unterzeile": "Fliesenfachbetrieb aus Aßlar: Website mit Konfigurator, Badplaner und Terminwahl",
+   "branche": "Fliesen- und Plattenleger",
+   "ort": "Aßlar",
+   "leistung": "Webentwicklung & Anfrage-Strecken",
+   "tech_stack": [
+    "Next.js",
+    "Vercel"
+   ],
+   "live_url": "https://www.tezgel.de",
+   "live_status": 200,
+   "domain": "tezgel.de",
+   "ansichten": [
+    {
+     "nr": "01.1",
+     "titel": "Leistungen im Überblick",
+     "text": "Badsanierung, Böden und Wände, Balkon und Terrasse sowie Reparaturen stehen als eigene Bereiche nebeneinander. Jeder führt auf seine Unterseiten, statt alles in einer Leistungsliste zu sammeln."
+    },
+    {
+     "nr": "01.2",
+     "titel": "Terminwahl für den Besuch vor Ort",
+     "text": "Der kostenfreie Besuch vor Ort ist der Einstieg in jeden Auftrag, deshalb hat er eine eigene Seite. Die freien Zeitfenster erscheinen, sobald die Seite vollständig geladen ist."
+    },
+    {
+     "nr": "01.3",
+     "titel": "Fliesen-Konfigurator",
+     "text": "Der Konfigurator rechnet Materialbedarf und Verschnitt aus und bereitet damit die Anfrage vor. Das Ergebnis geht per WhatsApp oder E-Mail an den Betrieb."
+    },
+    {
+     "nr": "01.4",
+     "titel": "Startseite auf dem Smartphone",
+     "text": "Dieselbe Startseite in Smartphone-Breite (390 Pixel): Anruf, WhatsApp und Terminanfrage stehen als eigene Knöpfe bereit."
+    }
+   ],
+   "herausforderung": "Der Betrieb: Fliesenverlegung Tezgel ist ein eingetragener Fliesen-, Platten- und Mosaiklegerbetrieb der Handwerkskammer Wiesbaden mit Sitz in Aßlar. Das Angebot reicht von der kompletten Badsanierung mit bodengleichen Walk-In-Duschen über fugenarme XXL-Großformate bis 120 × 278 cm bis zu Balkon, Terrasse und Abdichtung nach DIN 18534. Stichpunkte: Vier Leistungsbereiche und 13 Standorte so ordnen, dass jede Anfrage beim richtigen Thema ankommt; Die Zusagen des Betriebs sichtbar machen: kostenloses Vor-Ort-Aufmaß, verbindlicher Festpreis, Staubschutzgarantie; Anfragen vorbereiten, bevor das erste Telefonat stattfindet: Materialbedarf, Badwunsch, Wunschtermin",
+   "ansatz": [
+    {
+     "titel": "Leistungen nach Gewerk",
+     "text": "Badsanierung, Böden und Wände, Balkon und Terrasse sowie Reparaturen haben je einen eigenen Bereich, dazu zwölf Musterbäder in den Stufen Basic, Premium und Luxus."
+    },
+    {
+     "titel": "Rechnen statt raten",
+     "text": "Der Fliesen-Konfigurator berechnet Materialbedarf und Verschnitt. Das Ergebnis geht per WhatsApp oder E-Mail an den Betrieb; laut Seite speichert die Website dabei nichts."
+    },
+    {
+     "titel": "Termin statt Rückrufschleife",
+     "text": "Für das kostenfreie Vor-Ort-Aufmaß wählen Besucher ein freies Zeitfenster direkt auf der Seite. Express-Anfrage und WhatsApp-Schnellkontakt ergänzen den Weg."
+    }
+   ],
+   "plattform": "Laut Sitemap 163 Seiten: vier Leistungsbereiche mit Unterseiten für die Standorte, 20 Seiten rund ums Bad, 13 Ratgeber-Artikel, Referenzen mit Bewertungsseite und eine Karriereseite. Die interaktive Karte lädt erst nach Einwilligung. Gebaut mit Next.js, ausgeliefert über Vercel.",
+   "ergebnisse": [
+    {
+     "wert": "98",
+     "label": "Performance (Lighthouse mobil, Mittel aus 2 Läufen)"
+    },
+    {
+     "wert": "1,8 s",
+     "label": "Largest Contentful Paint (mobil, gemessen 16.10.2026)"
+    },
+    {
+     "wert": "100",
+     "label": "Barrierefreiheit (Lighthouse-Kategorie)"
+    }
+   ],
+   "seiten": [
+    {
+     "name": "Startseite",
+     "url": "https://www.tezgel.de",
+     "warum": "Startseite",
+     "gewaehlt": true
+    },
+    {
+     "name": "Leistungen",
+     "url": "https://www.tezgel.de/leistungen",
+     "warum": "Ansicht 01.1 Leistungen im Überblick / Ansatz 03.1",
+     "gewaehlt": false
+    },
+    {
+     "name": "Termin vereinbaren",
+     "url": "https://www.tezgel.de/termin",
+     "warum": "Ansicht 01.2 Terminwahl / Ansatz 03.3",
+     "gewaehlt": true
+    },
+    {
+     "name": "Fliesen-Konfigurator",
+     "url": "https://www.tezgel.de/fliesen/konfigurator",
+     "warum": "Ansicht 01.3 Fliesen-Konfigurator / Ansatz 03.2",
+     "gewaehlt": true
+    }
+   ],
+   "hinweise": "Umfang laut Case Study: 163 Seiten. Lighthouse-Werte laut Seite: Mittel aus nur 2 von 3 Läufen. Hinweis im Abschnitt Ergebnisse: Gemessen von Coday am 16.10.2026: Lighthouse 13.3, mobil, Startseite. Von drei Läufen lieferten zwei ein Ergebnis; die Werte sind das Mittel dieser zwei. Anfrage- oder Umsatzzahlen nennen wir nicht, die liegen beim Betrieb.",
+   "farbe": null,
+   "gesperrt": null,
+   "ausgenommen": null
+  },
+  {
+   "slug": "reve-pur",
+   "case_study": "https://www.codayweb.de/de/work/reve-pur",
+   "kunde": "Rêve Pur",
+   "titel": "Rêve Pur – Website mit Terminanfrage",
+   "unterzeile": "Massage und Wellness nur für Frauen in Wetzlar-Steindorf",
+   "branche": "Massage & Wellness",
+   "ort": "Wetzlar-Steindorf",
+   "leistung": "Webdesign & Terminanfrage",
+   "tech_stack": [
+    "Next.js"
+   ],
+   "live_url": "https://www.revepur.de",
+   "live_status": 200,
+   "domain": "revepur.de",
+   "ansichten": [
+    {
+     "nr": "01.1",
+     "titel": "Die Signature-Behandlungen",
+     "text": "Zwei Behandlungen stehen stellvertretend für das Angebot: Schwangerschaftsmassage und japanisches Head Spa. Jede Karte zeigt den Ablauf in drei Schritten, damit vor dem Klick klar ist, was im Termin passiert, und führt auf die eigene Behandlungsseite. Eine dritte Karte öffnet das vollständige Menü."
+    },
+    {
+     "nr": "01.2",
+     "titel": "Anfrageseite, erster Schritt",
+     "text": "Die Anfrage läuft in drei Schritten: Behandlung, Wunschtermin, Angaben. Weil das Studio jeden Termin persönlich bestätigt, ist es eine Anfrage und keine Sofortbuchung."
+    },
+    {
+     "nr": "01.3",
+     "titel": "Seite zur 10er-Karte",
+     "text": "Der Stempelpass ist digital: Nach jeder Behandlung ab 60 Minuten wird der Stempel im Profil hinterlegt. Nach zehn Stempeln schenkt das Studio eine 60-minütige Behandlung, dazu kommt ein Empfehlungs-Link."
+    },
+    {
+     "nr": "01.4",
+     "titel": "Preise und Zeiten",
+     "text": "Jede Behandlung steht mit Dauer und Preis in einer Liste, nach Art gruppiert: klassische Massagen, Aromaölmassage, Schwangerschaftsmassage und Head Spa. So ist vor der Anfrage klar, was ein Termin kostet."
+    },
+    {
+     "nr": "01.5",
+     "titel": "Startseite auf dem Smartphone",
+     "text": "Dieselbe Startseite in Smartphone-Breite (390 Pixel), aufgenommen von Coday: Überschrift und Knopf zur Terminanfrage passen auch hier in den ersten Bildschirm."
+    }
+   ],
+   "herausforderung": "Das Studio: Rêve Pur ist ein Massage-Studio nur für Frauen in Wetzlar-Steindorf. Das Angebot reicht von klassischen Massagen ab 40 € über Aromaöl- und Hot-Stone-Massage bis zum japanischen Head Spa, zur Gesichtsbehandlung und zur Schwangerschaftsmassage ab der 13. Schwangerschaftswoche. Stichpunkte: Viele Behandlungen mit unterschiedlicher Dauer und unterschiedlichem Preis so zeigen, dass die Wahl leicht fällt; Termine anfragen lassen, die das Studio persönlich bestätigt, statt einen Kalender etwas zusagen zu lassen; Stammkundinnen einen Grund geben wiederzukommen",
+   "ansatz": [
+    {
+     "titel": "Behandlungsfinder",
+     "text": "Zwei Fragen führen zur passenden Behandlung. Jede Behandlungsseite nennt Dauer und Preis."
+    },
+    {
+     "titel": "Terminanfrage in drei Schritten",
+     "text": "Behandlung, Wunschtermin, Angaben. Das Studio bestätigt jeden Termin persönlich."
+    },
+    {
+     "titel": "Digitale 10er-Karte",
+     "text": "Ein Stempelpass mit Profil: Nach zehn Stempeln schenkt das Studio eine 60-minütige Behandlung. Ein Empfehlungs-Link gehört dazu."
+    }
+   ],
+   "plattform": "Laut Sitemap 29 Seiten: acht Behandlungsseiten, Preise und Gutscheine, Studio, Anfahrt und FAQ, ein Journal mit Ratgeber-Beiträgen, Kontakt mit Datenschutz-Pflichthaken und die Rechtstexte. Gebaut mit Next.js; die Cookie-Einstellungen bleiben im Seitenfuß erreichbar.",
+   "ergebnisse": [
+    {
+     "wert": "98",
+     "label": "Performance (Lighthouse mobil, Median aus 3 Läufen)"
+    },
+    {
+     "wert": "2,0 s",
+     "label": "Largest Contentful Paint (mobil, gemessen 16.10.2026)"
+    },
+    {
+     "wert": "100",
+     "label": "Barrierefreiheit (Lighthouse-Kategorie)"
+    }
+   ],
+   "seiten": [
+    {
+     "name": "Startseite",
+     "url": "https://www.revepur.de",
+     "warum": "Startseite",
+     "gewaehlt": true
+    },
+    {
+     "name": "Terminanfrage",
+     "url": "https://www.revepur.de/booking",
+     "warum": "Ansicht 01.2 Anfrageseite / Ansatz 03.2 Terminanfrage in drei Schritten",
+     "gewaehlt": true
+    },
+    {
+     "name": "Digitale 10er-Karte",
+     "url": "https://www.revepur.de/treueprogramm",
+     "warum": "Ansicht 01.3 Seite zur 10er-Karte / Ansatz 03.3",
+     "gewaehlt": false
+    },
+    {
+     "name": "Preise und Zeiten",
+     "url": "https://www.revepur.de/preise",
+     "warum": "Ansicht 01.4 Preise und Zeiten",
+     "gewaehlt": true
+    }
+   ],
+   "hinweise": "Umfang laut Case Study: 29 Seiten. Hinweis im Abschnitt Ergebnisse: Gemessen von Coday am 16.10.2026: Lighthouse 13.3, mobil, Startseite, Median aus drei Läufen. Buchungs- oder Umsatzzahlen nennen wir nicht, die liegen beim Studio.",
+   "farbe": null,
+   "gesperrt": null,
+   "ausgenommen": null
+  },
+  {
+   "slug": "bad-energie-karriere",
+   "case_study": "https://www.codayweb.de/de/work/bad-energie-karriere",
+   "kunde": "Bad & Energie",
+   "titel": "Bad & Energie – Karriereseite mit Bewerbung ohne Lebenslauf",
+   "unterzeile": "Karriereseite eines SHK-Meisterbetriebs in Wetzlar, mit Bewerbung in 60 Sekunden",
+   "branche": "SHK-Meisterbetrieb",
+   "ort": "Wetzlar",
+   "leistung": "Karriereseite & Bewerbung",
+   "tech_stack": [
+    "Next.js"
+   ],
+   "live_url": "https://karriere.bad-energie.de",
+   "live_status": 200,
+   "domain": "karriere.bad-energie.de",
+   "ansichten": [
+    {
+     "nr": "01.1",
+     "titel": "Schwerpunkt Wärmepumpen",
+     "text": "Die Themenseite zeigt den Schwerpunkt des Betriebs und die Hersteller, mit denen er arbeitet. Bewerber sehen so vorab, mit welcher Technik sie arbeiten."
+    },
+    {
+     "nr": "01.2",
+     "titel": "Bewerbungsseite, Schritt 1 von 4",
+     "text": "Die Bewerbung kommt ohne Lebenslauf aus und ist in vier Schritte geteilt, damit jeder Schritt auch auf dem Handy kurz bleibt."
+    },
+    {
+     "nr": "01.3",
+     "titel": "Ausstattung",
+     "text": "Ein eigener Abschnitt zeigt, was zur Stelle gehört: persönliches Akku-Werkzeug und ein Servicefahrzeug, das auch privat genutzt werden darf."
+    },
+    {
+     "nr": "01.4",
+     "titel": "Startseite auf dem Smartphone",
+     "text": "Dieselbe Startseite in Smartphone-Breite (390 Pixel), mit Hero und Stellenliste."
+    }
+   ],
+   "herausforderung": "Der Betrieb: Die Bad und Energie GmbH Lahn Dill ist ein Meisterbetrieb des SHK-Handwerks in Wetzlar. Schwerpunkt sind laut Betrieb moderne Wärmepumpen, dazu Heizungen, Fußbodenheizungen und schlüsselfertige Badsanierungen. Die Karriereseite sucht Verstärkung für diese Arbeit, im Einsatzgebiet rund 35 Kilometer um Wetzlar. Stichpunkte: Acht offene Stellen von der Ausbildung bis zum Büro einzeln auffindbar machen; Die Bewerbung so kurz halten, dass sie ohne Lebenslauf und vom Handy aus gelingt; Wer schon angestellt ist, braucht Diskretion: Der Betrieb kontaktiert den aktuellen Arbeitgeber nicht",
+   "ansatz": [
+    {
+     "titel": "Bewerbung in 60 Sekunden",
+     "text": "Eine mehrstufige Bewerbung ohne Lebenslauf, erreichbar von jeder Stellenseite. Dazu WhatsApp mit vorbereitetem Text, Telefon und E-Mail."
+    },
+    {
+     "titel": "Einsatzgebiet mit Ortsseiten",
+     "text": "Jeder Ort im Einsatzgebiet hat eine eigene Seite mit Entfernung und Fahrzeit bis Wetzlar. Die Karte lädt Google Maps erst nach einem Klick."
+    },
+    {
+     "titel": "Arbeiten bei uns, konkret",
+     "text": "Themenseiten zeigen Schwerpunkt, Herstellerpartner und Ausstattung, darunter persönliches Akku-Werkzeug und ein Servicefahrzeug mit Privatnutzung."
+    }
+   ],
+   "plattform": "Laut Sitemap 77 Seiten in vier Teil-Sitemaps: Startseite, Stellenübersicht und Bewerbung, acht Stellenseiten, das Einsatzgebiet mit Ortsseiten und sechs Themenseiten unter „Arbeiten bei uns“. Stimmen lassen sich nach Kunden und Team filtern, eine eigene Seite erklärt den diskreten Wechsel. Gebaut mit Next.js.",
+   "ergebnisse": [
+    {
+     "wert": "87",
+     "label": "Performance (Lighthouse mobil, Median aus 3 Läufen)"
+    },
+    {
+     "wert": "2,4 s",
+     "label": "Largest Contentful Paint (mobil, gemessen 16.10.2026)"
+    },
+    {
+     "wert": "100",
+     "label": "Barrierefreiheit (Lighthouse-Kategorie)"
+    }
+   ],
+   "seiten": [
+    {
+     "name": "Startseite",
+     "url": "https://karriere.bad-energie.de",
+     "warum": "Startseite",
+     "gewaehlt": true
+    },
+    {
+     "name": "Wärmepumpen-Jobs",
+     "url": "https://karriere.bad-energie.de/arbeiten-bei-uns/waermepumpen",
+     "warum": "Ansicht 01.1 Schwerpunkt Wärmepumpen",
+     "gewaehlt": true
+    },
+    {
+     "name": "Bewerbung",
+     "url": "https://karriere.bad-energie.de/bewerbung",
+     "warum": "Ansicht 01.2 Bewerbungsseite / Ansatz 03.1 Bewerbung in 60 Sekunden",
+     "gewaehlt": true
+    },
+    {
+     "name": "Servicefahrzeug und Werkzeug",
+     "url": "https://karriere.bad-energie.de/arbeiten-bei-uns/fahrzeug-und-werkzeug",
+     "warum": "Ansicht 01.3 Ausstattung / Ansatz 03.3",
+     "gewaehlt": false
+    }
+   ],
+   "hinweise": "Umfang laut Case Study: 77 Seiten. theme-color hat Light- und Dark-Variante (prefers-color-scheme). Hinweis im Abschnitt Ergebnisse: Gemessen von Coday am 16.10.2026: Lighthouse 13.3, mobil, Startseite, Median aus drei Läufen. Bewerbungszahlen nennen wir nicht, die liegen beim Betrieb.",
+   "farbe": null,
+   "gesperrt": null,
+   "ausgenommen": null
+  },
+  {
+   "slug": "akan",
+   "case_study": "https://www.codayweb.de/de/work/akan",
+   "kunde": "AKAN Dienstleistung",
+   "titel": "AKAN Dienstleistung – Website mit 27 Seiten",
+   "unterzeile": "Inhabergeführte Gebäudereinigung in Gudensberg und Nordhessen",
+   "branche": "Gebäudereinigung",
+   "ort": "Gudensberg, Nordhessen",
+   "leistung": "Webentwicklung & Local SEO",
+   "tech_stack": [
+    "Next.js",
+    "Tailwind"
+   ],
+   "live_url": "https://www.akan-dienstleistungen.de",
+   "live_status": 200,
+   "domain": "akan-dienstleistungen.de",
+   "ansichten": [
+    {
+     "nr": "01.1",
+     "titel": "Sechs Leistungen",
+     "text": "Sechs Leistungen für Gewerbe und Privathaushalte, jede als eigene Karte mit eigener Unterseite statt einer Sammelliste."
+    },
+    {
+     "nr": "01.2",
+     "titel": "Schieberegler auf der Referenzseite",
+     "text": "Statt Sauberkeit zu beschreiben, zeigt die Referenzseite sie: Ein Schieberegler legt Vorher und Nachher übereinander, an fünf Beispielen vom Industrieboden bis zum Wintergarten."
+    },
+    {
+     "nr": "01.3",
+     "titel": "Besichtigung vereinbaren",
+     "text": "Die kostenlose Besichtigung vor Ort ist der Einstieg in jeden Auftrag. Der Abschnitt erklärt den Ablauf und führt zum Anfrageformular."
+    },
+    {
+     "nr": "01.4",
+     "titel": "Startseite auf dem Smartphone",
+     "text": "Dieselbe Startseite in Smartphone-Breite (390 Pixel), mit Hero und Menü."
+    }
+   ],
+   "herausforderung": "Der Betrieb: AKAN Dienstleistung ist ein inhabergeführter Betrieb für Gebäudereinigung aus Gudensberg, gegründet 2024. Er reinigt Büros, Praxen, Gewerbe- und Industrieobjekte sowie Privathaushalte in Nordhessen. Stichpunkte: Sechs Leistungen von der Unterhaltsreinigung bis zur Sonderreinigung einzeln erklären; Zwölf Orte im Einzugsgebiet abdecken, von Gudensberg und Kassel bis Schwalmstadt und Wabern; Den Weg zur kostenlosen Erstbesichtigung vor Ort so kurz wie möglich halten",
+   "ansatz": [
+    {
+     "titel": "Eine Seite je Leistung",
+     "text": "Unterhaltsreinigung, Fensterreinigung, Bauendreinigung, Industriereinigung, Sonderreinigung und Privathaushalte haben jeweils eine eigene Seite."
+    },
+    {
+     "titel": "Vorher und nachher",
+     "text": "Auf der Referenzseite vergleicht ein Schieberegler fünf Beispiele direkt; eine Galerie mit Kategorienfilter ergänzt sie."
+    },
+    {
+     "titel": "Ein Weg zur Besichtigung",
+     "text": "Das Anfrageformular führt durch fünf Angaben. Nach der Besichtigung folgt laut Betrieb innerhalb von 48 Stunden ein festes Angebot ohne versteckte Kosten."
+    }
+   ],
+   "plattform": "Laut Sitemap 27 Seiten: Startseite, acht Hauptseiten, sechs Leistungsseiten und zwölf Standortseiten von Gudensberg bis Wabern. Telefon und E-Mail stehen auf jeder Seite, die Route zum Betrieb lässt sich mit einem Klick planen, und ein FAQ beantwortet sieben häufige Fragen. Gebaut mit Next.js und Tailwind.",
+   "ergebnisse": [
+    {
+     "wert": "90",
+     "label": "Performance (Lighthouse mobil, Median aus 3 Läufen)"
+    },
+    {
+     "wert": "3,2 s",
+     "label": "Largest Contentful Paint (mobil, gemessen 16.10.2026)"
+    },
+    {
+     "wert": "100",
+     "label": "Barrierefreiheit (Lighthouse-Kategorie)"
+    }
+   ],
+   "seiten": [
+    {
+     "name": "Startseite",
+     "url": "https://www.akan-dienstleistungen.de",
+     "warum": "Startseite",
+     "gewaehlt": true
+    },
+    {
+     "name": "Leistungen",
+     "url": "https://www.akan-dienstleistungen.de/leistungen",
+     "warum": "Ansicht 01.1 Sechs Leistungen / Ansatz 03.1 Eine Seite je Leistung",
+     "gewaehlt": true
+    },
+    {
+     "name": "Referenzen (Vorher/Nachher)",
+     "url": "https://www.akan-dienstleistungen.de/referenzen",
+     "warum": "Ansicht 01.2 Schieberegler auf der Referenzseite / Ansatz 03.2",
+     "gewaehlt": true
+    },
+    {
+     "name": "Angebot einholen (Anfrage)",
+     "url": "https://www.akan-dienstleistungen.de/contact",
+     "warum": "Ansicht 01.3 Besichtigung vereinbaren / Ansatz 03.3 Anfrageformular",
+     "gewaehlt": false
+    }
+   ],
+   "hinweise": "Umfang laut Case Study: 27 Seiten. Hinweis im Abschnitt Ergebnisse: Gemessen von Coday am 16.10.2026: Lighthouse 13.3, mobil, Startseite, Median aus drei Läufen. Auftrags- oder Umsatzzahlen nennen wir nicht, die liegen beim Betrieb.",
+   "farbe": null,
+   "gesperrt": null,
+   "ausgenommen": null
+  },
+  {
+   "slug": "batherm",
+   "case_study": "https://www.codayweb.de/de/work/batherm",
+   "kunde": "Batherm Haustechnik",
+   "titel": "Batherm – Website mit Online-Terminbuchung",
+   "unterzeile": "Digitalisierung im Handwerk",
+   "branche": "Sanitär & Heizung",
+   "ort": "Wetzlar und Region",
+   "leistung": "Web Development & Lead Gen",
+   "tech_stack": [
+    "Next.js",
+    "Tailwind"
+   ],
+   "live_url": "https://www.batherm.de",
+   "live_status": 200,
+   "domain": "batherm.de",
+   "ansichten": [
+    {
+     "nr": "01.1",
+     "titel": "Startseite auf dem Smartphone",
+     "text": "Dieselbe Startseite in Smartphone-Breite (390 Pixel), aufgenommen von Coday: Oben steht die Überschrift zu Sanitär und Heizung, darunter die Vorstellung des Betriebs und der Knopf Angebot anfordern."
+    }
+   ],
+   "herausforderung": "Das Problem: Batherm Haustechnik ist ein Betrieb für Sanitär und Heizung in Wetzlar. Die alte Website war eine Visitenkarte ohne Funktion. Stichpunkte: Veraltetes Image; Hoher manueller Aufwand bei der Terminvereinbarung; Keine automatische Filterung von \"Billig-Kunden\"",
+   "ansatz": [
+    {
+     "titel": "Brand Audit",
+     "text": "Identifikation der \"Unfair Advantage\"."
+    },
+    {
+     "titel": "Terminbuchung und Notfälle",
+     "text": "Kunden buchen ihre kostenlose Fachberatung online in einem eingebundenen Kalender (Calendly); für Notfälle gibt es eine eigene Seite."
+    },
+    {
+     "titel": "High-Speed Development",
+     "text": "Entwicklung einer Headless-Lösung, die auf schnelles Laden ausgelegt ist (Core Web Vitals)."
+    }
+   ],
+   "plattform": "Eine Next.js Applikation. Mit eingebundenem Terminkalender (Calendly) für die kostenlose Fachberatung. Ich habe ein hochmodernes, ansprechendes Webdesign entwickelt, das auf Conversion-Optimierung ausgelegt ist. Die Performance-Optimierung durch Headless-Architektur zielt dabei auf schnelle Ladezeiten, was sich auf die Sichtbarkeit in Suchmaschinen auswirken kann.",
+   "ergebnisse": [
+    {
+     "wert": "Online",
+     "label": "Terminbuchung (Kostenlose Fachberatung)"
+    },
+    {
+     "wert": "Premium",
+     "label": "Positionierung (Ziel der Neupositionierung)"
+    },
+    {
+     "wert": "Next.js",
+     "label": "Technik (Mit Tailwind CSS)"
+    }
+   ],
+   "seiten": [
+    {
+     "name": "Startseite",
+     "url": "https://www.batherm.de",
+     "warum": "Startseite",
+     "gewaehlt": true
+    },
+    {
+     "name": "Kostenlose Erstberatung",
+     "url": "https://www.batherm.de/beratung",
+     "warum": "Ansatz 03.2 Terminbuchung (Calendly) für die kostenlose Fachberatung",
+     "gewaehlt": true
+    },
+    {
+     "name": "Notdienst",
+     "url": "https://www.batherm.de/notdienst",
+     "warum": "Ansatz 03.2: eigene Seite für Notfälle",
+     "gewaehlt": true
+    },
+    {
+     "name": "Leistungen",
+     "url": "https://www.batherm.de/leistungen",
+     "warum": "nur Navigation, in der Case Study nicht ausdrücklich genannt",
+     "gewaehlt": false
+    }
+   ],
+   "hinweise": "Zitat auf der Case Study: Wir waren handwerklich Top-Liga, aber digital Kreisklasse. Coday hat das geändert. — Batherm Haustechnik Case Study hat nur Ansicht 01.1 (Smartphone-Startseite).",
+   "farbe": null,
+   "gesperrt": null,
+   "ausgenommen": null
+  },
+  {
+   "slug": "schluesseldienst-wetzlar",
+   "case_study": "https://www.codayweb.de/de/work/schluesseldienst-wetzlar",
+   "kunde": "Schlüssel Schmiede Wetzlar",
+   "titel": "Schlüssel Schmiede Wetzlar",
+   "unterzeile": "24h Schlüsselnotdienst, digital neu gedacht",
+   "branche": "Schlüsseldienst",
+   "ort": "Wetzlar",
+   "leistung": "Web Development & Local SEO",
+   "tech_stack": [
+    "Next.js 15",
+    "Tailwind v4"
+   ],
+   "live_url": "https://www.xn--wetzlar-schlsseldienst-3lc.de/",
+   "live_status": 200,
+   "domain": "wetzlar-schlüsseldienst.de",
+   "ansichten": [
+    {
+     "nr": "01.1",
+     "titel": "Startseite auf dem Smartphone",
+     "text": "Dieselbe Startseite in Smartphone-Breite (390 Pixel), aufgenommen von Coday: Die Notdienst-Website zeigt Telefonnummer und Anruf-Knopf schon im ersten Bildschirm."
+    }
+   ],
+   "herausforderung": "Das Problem: Lokaler Fachbetrieb brauchte digitale Präsenz, die sofort Vertrauen aufbaut. Stichpunkte: Branchenimage durch unseriöse Mitbewerber schwer beschädigt; Keine digitale Sichtbarkeit trotz physischem Ladengeschäft; Kunden konnten seriöse von unseriösen Anbietern nicht unterscheiden",
+   "ansatz": [
+    {
+     "titel": "Trust-First Design",
+     "text": "Festpreise ab 99€ prominent platziert, echte Fotos vom Ladengeschäft und Einsatzfahrzeug, Google-Bewertungen direkt integriert."
+    },
+    {
+     "titel": "Local SEO Architektur",
+     "text": "Stadtteil-Landingpages für jeden Wetzlarer Bezirk, umfangreiche Schema.org-Auszeichnung (LocalBusiness, Locksmith, EmergencyService)."
+    },
+    {
+     "titel": "Performance-Engineering",
+     "text": "Next.js 15 mit SSR, AVIF/WebP-Bildoptimierung, Font-Preloading. Ziel: kurze Ladezeiten auf Mobilgeräten."
+    }
+   ],
+   "plattform": "Eine Next.js-Applikation mit Fokus auf mobile Notfallkunden. Click-to-Call-Buttons, Echtzeit-Verfügbarkeitsanzeige und ein Trust-Marquee mit Zertifizierungen. Jede Unterseite ist für einen spezifischen Stadtteil optimiert.",
+   "ergebnisse": [
+    {
+     "wert": "Stadtteile",
+     "label": "Lokale SEO (Eigene Seite je Bezirk)"
+    },
+    {
+     "wert": "Mobil",
+     "label": "Notdienst (Anruf mit einem Tipp)"
+    },
+    {
+     "wert": "Echtzeit",
+     "label": "Verfügbarkeit (Anzeige auf der Seite)"
+    }
+   ],
+   "seiten": [
+    {
+     "name": "Startseite",
+     "url": "https://www.xn--wetzlar-schlsseldienst-3lc.de/",
+     "warum": "Startseite",
+     "gewaehlt": true
+    },
+    {
+     "name": "Notdienst",
+     "url": "https://www.xn--wetzlar-schlsseldienst-3lc.de/leistungen/notdienst",
+     "warum": "Ergebnisse: Notdienst mobil; Fokus Notfallkunden (Seite aus Navigation/Sitemap)",
+     "gewaehlt": true
+    },
+    {
+     "name": "Stadtteilseite Altstadt",
+     "url": "https://www.xn--wetzlar-schlsseldienst-3lc.de/schluesseldienst-wetzlar-altstadt",
+     "warum": "Ansatz 03.2 Stadtteil-Landingpages für jeden Wetzlarer Bezirk",
+     "gewaehlt": true
+    },
+    {
+     "name": "Preise",
+     "url": "https://www.xn--wetzlar-schlsseldienst-3lc.de/preise",
+     "warum": "Ansatz 03.1 Festpreise ab 99 € prominent",
+     "gewaehlt": false
+    }
+   ],
+   "hinweise": "Domain ist eine IDN (punycode xn--wetzlar-schlsseldienst-3lc.de); URLs im Browser als wetzlar-schlüsseldienst.de. Fokus laut Case Study: Notfallkunden. Case Study erwähnt Echtzeit-Verfügbarkeitsanzeige und Trust-Marquee (Plattform). Zitat auf der Case Study: Die Leute hatten Angst vor Schlüsseldiensten wegen der ganzen Abzocker. Unsere neue Website zeigt sofort: Wir sind anders. — Mina Saad, Inhaber Case Study zeigt unter Ansichten nur die Smartphone-Startseite.",
+   "farbe": null,
+   "gesperrt": null,
+   "ausgenommen": null
+  },
+  {
+   "slug": "lindener-ratsstuben",
+   "case_study": "https://www.codayweb.de/de/work/lindener-ratsstuben",
+   "kunde": "Lindener Ratsstuben",
+   "titel": "Lindener Ratsstuben",
+   "unterzeile": "Tradition trifft Digitalität: Restaurant-Website neu definiert",
+   "branche": "Gastronomie",
+   "ort": "Linden (Landkreis Gießen)",
+   "leistung": "Web Development & Gastronomie",
+   "tech_stack": [
+    "Next.js",
+    "Tailwind"
+   ],
+   "live_url": "https://www.lindener-ratsstuben.de/de",
+   "live_status": 200,
+   "domain": "lindener-ratsstuben.de",
+   "ansichten": [
+    {
+     "nr": "01.1",
+     "titel": "Startseite auf dem Smartphone",
+     "text": "Dieselbe Startseite in Smartphone-Breite (390 Pixel), aufgenommen von Coday: Die Schaltflächen „Speisekarte entdecken“ und „Tisch reservieren“ stehen hier untereinander."
+    }
+   ],
+   "herausforderung": "Die Herausforderung: Ein traditionsreiches Restaurant und Gasthaus in Linden im Landkreis Gießen , das online praktisch nicht existierte. Gäste konnten weder die Speisekarte einsehen noch einen Tisch reservieren. Stichpunkte: Keine professionelle Online-Präsenz vorhanden; Speisekarte nur als PDF oder gar nicht verfügbar; Reservierungen nur telefonisch",
+   "ansatz": [
+    {
+     "titel": "Atmosphäre einfangen",
+     "text": "Warme Farbpalette, hochwertige Bilder und ein Design, das die Gemütlichkeit des Gasthauses widerspiegelt."
+    },
+    {
+     "titel": "Digitale Speisekarte",
+     "text": "Eine responsive Speisekarte mit Kategorien, Preisen und Allergeninformationen."
+    },
+    {
+     "titel": "Lokale Sichtbarkeit",
+     "text": "Google Business Profil-Optimierung, Schema.org-Auszeichnung für Restaurants und lokale SEO."
+    }
+   ],
+   "plattform": "Eine einladende Website, die die Persönlichkeit des Gasthauses perfekt widerspiegelt. Mit integrierter Speisekarte, Google Maps-Anbindung und direkter Kontaktmöglichkeit.",
+   "ergebnisse": [
+    {
+     "wert": "Digital",
+     "label": "Speisekarte (Mit Preisen & Allergenen)"
+    },
+    {
+     "wert": "Google",
+     "label": "Lokale Sichtbarkeit (Business Profil optimiert)"
+    },
+    {
+     "wert": "Restaurant",
+     "label": "Strukturdaten (Schema.org-Auszeichnung)"
+    }
+   ],
+   "seiten": [
+    {
+     "name": "Startseite",
+     "url": "https://www.lindener-ratsstuben.de/de",
+     "warum": "Startseite",
+     "gewaehlt": true
+    },
+    {
+     "name": "Speisekarte",
+     "url": "https://www.lindener-ratsstuben.de/de/menu",
+     "warum": "Ansatz 03.2 Digitale Speisekarte; Startseiten-Button Speisekarte entdecken",
+     "gewaehlt": true
+    },
+    {
+     "name": "Tisch reservieren",
+     "url": "https://www.lindener-ratsstuben.de/de/reservation",
+     "warum": "Ansicht 01.1: Button Tisch reservieren; Problem: Reservierung nur telefonisch",
+     "gewaehlt": true
+    },
+    {
+     "name": "Kontakt, Öffnungszeiten & Anfahrt",
+     "url": "https://www.lindener-ratsstuben.de/de/contact",
+     "warum": "Lösung: Google Maps-Anbindung und direkte Kontaktmöglichkeit",
+     "gewaehlt": false
+    }
+   ],
+   "hinweise": "Typ laut Case Study: Restaurant & Gasthaus. Live-Link der Case Study zeigt direkt auf /de (Startseite). Case Study zeigt unter Ansichten nur die Smartphone-Startseite. Kein <meta name=\"theme-color\"> auf der Startseite.",
+   "farbe": {
+    "hintergrund": "#6D1F25",
+    "text": "#FFFFFF",
+    "quelle": "Knopf",
+    "fest": false
+   },
+   "gesperrt": null,
+   "ausgenommen": null
+  },
+  {
+   "slug": "talia-boutique",
+   "case_study": "https://www.codayweb.de/de/work/talia-boutique",
+   "kunde": "Talia Boutique",
+   "titel": "Talia Boutique",
+   "unterzeile": "Website einer Modeboutique in Wetzlar",
+   "branche": "Fashion & Retail",
+   "ort": "Wetzlar",
+   "leistung": "Webdesign",
+   "tech_stack": [
+    "Next.js",
+    "Tailwind"
+   ],
+   "live_url": "https://talia-boutique.de/",
+   "live_status": 200,
+   "domain": "talia-boutique.de",
+   "ansichten": [
+    {
+     "nr": "01.1",
+     "titel": "Startseite auf dem Smartphone",
+     "text": "Dieselbe Startseite von talia-boutique.de in Smartphone-Breite (390 Pixel), aufgenommen von Coday."
+    }
+   ],
+   "herausforderung": "Das Problem: Eine Premium-Boutique brauchte eine digitale Präsenz, die den exklusiven Charakter der Marke widerspiegelt. Stichpunkte: Kein Online-Verkaufskanal; Veraltetes Markenimage online; Schlechte mobile Nutzererfahrung",
+   "ansatz": [
+    {
+     "titel": "Große Bilder, ruhige Schrift",
+     "text": "Fokus auf große Bilder und minimalistische Typografie: Die Startseite beginnt mit einer typografischen Überschrift und der Schaltfläche „Kollektion entdecken“."
+    },
+    {
+     "titel": "Lookbook und Journal",
+     "text": "Eigene Seiten für Looks der Kollektion und für Beiträge aus der Boutique."
+    },
+    {
+     "titel": "Mobile First",
+     "text": "Die Seiten sind auch für die Bedienung am Smartphone gebaut, vom Lookbook bis zur Anmeldung für Neuigkeiten."
+    }
+   ],
+   "plattform": "Eine Website, die die Boutique in der Bahnhofstraße in Wetzlar mit Lookbook, Journal und Kundenstimmen zeigt, dazu eine Anmeldung für Neuigkeiten zu Kollektionen. Gebaut mit Next.js und Tailwind CSS.",
+   "ergebnisse": [
+    {
+     "wert": "Next.js",
+     "label": "Technik (Mit Tailwind CSS)"
+    },
+    {
+     "wert": "Lookbook & Journal",
+     "label": "Seiten (Looks und Beiträge der Boutique)"
+    },
+    {
+     "wert": "Minimalistisch",
+     "label": "Design (Große Bilder, Typografie)"
+    }
+   ],
+   "seiten": [
+    {
+     "name": "Startseite",
+     "url": "https://talia-boutique.de/",
+     "warum": "Startseite",
+     "gewaehlt": true
+    },
+    {
+     "name": "Lookbook",
+     "url": "https://talia-boutique.de/lookbook",
+     "warum": "Ansatz 03.2 Lookbook und Journal",
+     "gewaehlt": true
+    },
+    {
+     "name": "Journal",
+     "url": "https://talia-boutique.de/journal",
+     "warum": "Ansatz 03.2 Lookbook und Journal",
+     "gewaehlt": true
+    }
+   ],
+   "hinweise": "Status laut Case Study: Live. Nur 2 Unterseiten aus der Case Study (Lookbook, Journal); weitere Seiten sind Blog-Einzelartikel oder Rechtliches. Kein Ort im Feld Projektdetails (Wetzlar, Bahnhofstraße nur im Text). Hinweis im Abschnitt Ergebnisse: Die Website der Talia Boutique ist online, mit Lookbook, Journal und Kundenstimmen. Umsatz- oder Besucherzahlen nennen wir nicht, die liegen bei der Boutique. Kein <meta name=\"theme-color\"> auf der Startseite.",
+   "ort_quelle": "Plattform-Text: „Boutique in der Bahnhofstraße in Wetzlar“",
+   "farbe": null,
+   "gesperrt": null,
+   "ausgenommen": null
+  },
+  {
+   "slug": "hey-fede",
+   "case_study": "https://www.codayweb.de/de/work/hey-fede",
+   "kunde": "Hey Fede! Dessertbar & Café",
+   "titel": "Hey Fede! Dessertbar & Café",
+   "unterzeile": "Dessertbar in der Wetzlarer Altstadt",
+   "branche": "Gastronomie",
+   "ort": "Wetzlar",
+   "leistung": "Gastronomie & Brand Experience",
+   "tech_stack": [
+    "Next.js 15",
+    "Tailwind v4"
+   ],
+   "live_url": null,
+   "live_status": null,
+   "domain": null,
+   "ansichten": [],
+   "herausforderung": "Das Projekt: Eine Dessertbar in der Wetzlarer Langgasse, die Bubble Waffles, Pancake Boxen und Shakes selbst herstellt. Gesucht war ein Auftritt, der Appetit macht, die Speisekarte auf dem Handy lesbar hält und gleichzeitig die praktischen Fragen beantwortet, die vor einem Besuch anfallen. Stichpunkte: Speisekarte muss am Tisch auf dem Smartphone funktionieren, nicht als PDF; Familien brauchen andere Informationen als Paare — Kinderecke, Platz, Öffnungszeiten; Ein neues Lokal in der Altstadt muss lokal auffindbar sein, nicht nur schön aussehen",
+   "ansatz": [
+    {
+     "titel": "Speisekarte als eigene Strecke",
+     "text": "Jede Kategorie bekommt eine eigene Seite statt einer Bilddatei, damit sie auf dem Handy lesbar und für Suchmaschinen sichtbar ist."
+    },
+    {
+     "titel": "Besuchsfragen vorwegnehmen",
+     "text": "Öffnungszeiten, Anfahrt, Kinderecke und Lieferung sind eigene Abschnitte mit FAQ statt Fußnoten im Fließtext."
+    },
+    {
+     "titel": "Lokale Signale setzen",
+     "text": "Organization, OpeningHoursSpecification, OfferCatalog, ReserveAction und GeoCircle als strukturierte Daten, damit Google den Betrieb als Ort versteht."
+    }
+   ],
+   "plattform": "Ein 41-seitiger Auftritt mit durchsuchbarer Speisekarte, Standort- und Besuchsinformationen und einem FAQ-Bereich, ausgeliefert über das Vercel Edge-Netz.",
+   "ergebnisse": [
+    {
+     "wert": "0,2s",
+     "label": "Server-Antwort (TTFB, gemessen 21.09.2026)"
+    },
+    {
+     "wert": "41",
+     "label": "Indexierbare Seiten (laut eigener Sitemap)"
+    },
+    {
+     "wert": "4 Blöcke",
+     "label": "Strukturierte Daten (inkl. FAQPage & OfferCatalog)"
+    }
+   ],
+   "seiten": [],
+   "hinweise": "Umfang laut Case Study: 41 Seiten. Case Study hat KEINEN Link 'Live-Website ansehen', keine Projektdetails-Zeile 'Live-Website' und keine 'Ansichten der Website'; live_url daher null. Nur zur Info (nicht Teil der Case Study): hey-fede.de lieferte bei Abruf HTTP 503 (Seite wird ausgeliefert, aber Status 503, cache-control no-store) und www.hey-fede.de leitet per 308 dorthin; Erreichbarkeit vor Aufnahme manuell prüfen. Keine Unterseiten geprüft. Case Study ist in 4 Abschnitte nummeriert (01 Herausforderung... 04 Ergebnisse). Hinweis im Abschnitt Ergebnisse: Am 21.09.2026 selbst gemessen.",
+   "ort_quelle": "Text: „Dessertbar in der Wetzlarer Langgasse“",
+   "farbe": null,
+   "gesperrt": null,
+   "ausgenommen": "Case Study ohne Live-Website; hey-fede.de antwortete am 30.11.2026 mit HTTP 503"
+  },
+  {
+   "slug": "starpi",
+   "case_study": "https://www.codayweb.de/de/work/starpi",
+   "kunde": "Starpi",
+   "titel": "Starpi – Wissensassistent im Browser",
+   "unterzeile": "Wissensassistent im Browser, der Antworten aus Ihren Dateien mit Quellen belegt und Satz für Satz prüft",
+   "branche": null,
+   "ort": null,
+   "leistung": "Software · Wissensassistent",
+   "tech_stack": null,
+   "live_url": "https://www.starpi.app",
+   "live_status": 200,
+   "domain": "starpi.app",
+   "ansichten": [
+    {
+     "nr": "01.1",
+     "titel": "Antwort mit Quellen",
+     "text": "Eine echte Antwort auf eine Beispielfrage, live erzeugt mit einem kostenlosen Modell der Seite (NVIDIA). Die Aussage verweist auf ihre Datei, die Quellenprüfung findet 1 von 1 Aussage in den zitierten Stellen, und unter der Antwort steht, welches Modell sie geschrieben hat."
+    },
+    {
+     "nr": "01.2",
+     "titel": "Quellenprüfung",
+     "text": "Eine Beispielantwort mit einem absichtlichen Fehler, die die App selbst als Vorführung kennzeichnet: Die Quellenprüfung findet 520,000 nicht in der zitierten Stelle und markiert die Aussage. Eine Übereinstimmung beweist keine Richtigkeit; eine Markierung heißt: Quelle öffnen und prüfen."
+    },
+    {
+     "nr": "01.3",
+     "titel": "Dialog zum Beleg",
+     "text": "Der Beleg listet die zitierten Stellen mit dem Fingerabdruck jeder Datei und der genauen Position jeder Stelle und ist mit einem Schlüssel dieses Geräts signiert. Der Dialog sagt auch, was der Beleg nicht beweist: wer die Antwort geschrieben hat und ob sie richtig ist."
+    },
+    {
+     "nr": "01.4",
+     "titel": "Oberfläche auf Deutsch",
+     "text": "Dieselbe App auf Deutsch, umgeschaltet über die Sprachauswahl oben. Starpi 3.0 gibt es in sechs Sprachen: Englisch, Deutsch, Französisch, Spanisch, Italienisch und Türkisch. Die Beispieldateien gibt es auf Englisch und Deutsch."
+    },
+    {
+     "nr": "01.5",
+     "titel": "Starpi auf dem Smartphone",
+     "text": "Auf dem Smartphone wandert die Navigation in eine Leiste am unteren Rand; Eingabe, Modi und der Hinweis, wohin die Frage geht, bleiben gleich."
+    }
+   ],
+   "herausforderung": "Die Aufgabe: Starpi ist eine eigene Web-App von Coday: ein Wissensassistent, der Fragen zu Ihren Dateien beantwortet und bei jeder Antwort zeigt, wie weit Sie ihr trauen können. Sie brauchen weder ein Konto noch einen eigenen API-Schlüssel und müssen nichts installieren. Stichpunkte: Jede Antwort aus Ihren Dateien soll ihre Quellen nennen und sich gegen die zitierte Stelle prüfen lassen; Dateien sollen auf dem Gerät gelesen und nicht hochgeladen werden; ein KI-Modell bekommt nur die Stellen, die eine Antwort braucht; Freie Antworten ohne Quellen sollen möglich bleiben, aber als nicht geprüft gekennzeichnet sein",
+   "ansatz": [
+    {
+     "titel": "Ein Chat für viele Modelle",
+     "text": "Eine gemeinsame KI-Schicht bindet zehn Anbieter an, darunter Anthropic, OpenAI, Gemini und NVIDIA, dazu Ihren eigenen Server und Modelle, die direkt im Browser laufen. Ohne eigenen Schlüssel können Sie die kostenlosen Modelle der Seite nutzen. Auto geht der Reihe nach vor: zuerst Ihre eigenen Schlüssel, dann die kostenlosen Modelle der Seite, Ihr Server und zuletzt ein Modell, das bereits auf Ihrem Gerät geladen ist."
+    },
+    {
+     "titel": "Geprüft Satz für Satz",
+     "text": "Auto entscheidet bei jeder Frage, ob Ihre Dateien sie beantworten können. Kommt die Antwort aus Ihren Dateien, vergleicht die Quellenprüfung jede Aussage mit den Stellen, die sie zitiert: Zahlen, Daten, Namen, Verneinungen und neu in Version 3.0 auch Veränderungen, Vergleiche und zeitliche Reihenfolgen. Was Starpi vorliest, im Live-Gespräch sagt oder in einen Recherchebericht schreibt, läuft vorher durch eine zweite Prüfung: In einer Antwort aus Ihren Dateien kommt eine Zahl nur durch, wenn die zitierte Stelle sie enthält."
+    },
+    {
+     "titel": "Signierter Beleg",
+     "text": "Zu jeder Antwort aus Ihren Dateien gibt es einen Beleg zum Herunterladen. Er hält jede zitierte Stelle mit dem Fingerabdruck ihrer Datei und ihrer genauen Position fest und wird standardmäßig mit einem Schlüssel Ihres Geräts signiert. Wer dieselben Dateien hat, kann jede Stelle nachprüfen."
+    }
+   ],
+   "plattform": "Starpi läuft im Browser. Dateien im Format PDF, Markdown, Text, JSON, CSV, Word, Excel, PowerPoint und HTML werden auf dem Gerät gelesen und durchsucht und bleiben dort, statt hochgeladen zu werden; auch die Chats liegen auf dem Gerät. Die Eingabe schaltet zwischen Auto, Frei und Quellen um und bietet Nachdenken, Websuche, Werkzeuge und Live, ein Gespräch per Sprache. Dazu kommen Recherche-Aufträge, ein Wissensgraph aus Ihren Dateien, eine Ende-zu-Ende-verschlüsselte Synchronisation, die erst nach dem Einschalten läuft, und Starpi Core, ein lokaler Begleitdienst für den eigenen Rechner. Die Oberfläche gibt es auf Englisch, Deutsch, Französisch, Spanisch, Italienisch und Türkisch. Starpi steht unter MIT-Lizenz.",
+   "ergebnisse": [
+    {
+     "wert": "6",
+     "label": "Sprachen der Oberfläche (Englisch, Deutsch, Französisch, Spanisch, Italienisch, Türkisch)"
+    },
+    {
+     "wert": "10",
+     "label": "KI-Anbieter mit eigenem Schlüssel (dazu kostenlose Modelle der Seite, eigener Server und Modelle im Browser)"
+    },
+    {
+     "wert": "9",
+     "label": "Dateiformate, auf dem Gerät gelesen (PDF, Markdown, Text, JSON, CSV, Word, Excel, PowerPoint, HTML)"
+    }
+   ],
+   "seiten": [
+    {
+     "name": "Startseite",
+     "url": "https://www.starpi.app",
+     "warum": "Startseite",
+     "gewaehlt": true
+    }
+   ],
+   "hinweise": "KEIN klassisches Website-Projekt: eigene Web-App/Software von Coday (Art Web-App, Version 3.0, Lizenz MIT, Quellcode auf GitHub verlinkt). Single-Page-App ohne sitemap.xml (404) und robots.txt (404), keine Navigationslinks im HTML -> keine Unterseiten für Scroll-Videos; für Video eher Screens/Interaktionen der App (Antwort mit Quellen, Quellenprüfung, Beleg-Dialog, Sprachwechsel DE). Ergebnis-Zahlen laut Seite: Stand 20.10.2026 aus Änderungsprotokoll/README; Version 3.0.0 erschienen 19.10.2026. Hinweis im Abschnitt Ergebnisse: Starpi 3.0.0 ist am 19.10.2026 erschienen. Die Angaben stammen aus Änderungsprotokoll und README des Projekts, Stand 20.10.2026; Sprachen und Anbieter zeigt auch die Live-App. Nutzungszahlen nennen wir nicht.",
+   "farbe": null,
+   "gesperrt": null,
+   "ausgenommen": "eigene Web-App von Coday, keine Kunden-Website: kein Showcase-Video, solange Umut es nicht will"
+  },
+  {
+   "slug": "ay-nur",
+   "case_study": "https://www.codayweb.de/de/work/ay-nur",
+   "kunde": "Nur – Islamic Lifestyle Manufaktur",
+   "titel": "Nur — Islamic Lifestyle Manufaktur",
+   "unterzeile": "Markenauftritt und B2B-Portal vor dem ersten Kollektionsstart",
+   "branche": "Premium Handwerk & Retail",
+   "ort": null,
+   "leistung": "E-Commerce & Brand Experience",
+   "tech_stack": [
+    "Next.js 15",
+    "Tailwind",
+    "Vercel"
+   ],
+   "live_url": "https://ay-nur.de",
+   "live_status": 200,
+   "domain": "ay-nur.de",
+   "ansichten": [
+    {
+     "nr": "01.1",
+     "titel": "Startseite auf dem Smartphone",
+     "text": "Dieselbe Startseite in Smartphone-Breite (390 Pixel), aufgenommen von Coday: Überschrift, Hinweis auf die erste Kollektion in Fertigung und das Feld für die Warteliste stehen untereinander im ersten Bildschirm."
+    }
+   ],
+   "herausforderung": "Das Problem: Eine Marke sichtbar machen, bevor es das erste Produkt zu kaufen gibt. Nur fertigt Koranhüllen, Suren-Marker und Gebetsteppiche in Istanbuler Manufakturen; die erste Kollektion ist laut ay-nur.de in Fertigung (Stand 20.10.2026). Bis zum Verkaufsstart muss die Website Vertrauen aufbauen, eine Warteliste füllen und gleichzeitig Gemeinden als Großkunden ansprechen. Stichpunkte: Kein Produkt im Verkauf, aber ein Publikum, das vorab überzeugt werden will; Zwei sehr verschiedene Zielgruppen: Privatkunden und Moscheen beziehungsweise Medresen; Handwerkliche Qualität lässt sich am Bildschirm aus meiner Sicht nur über Gestaltung transportieren",
+   "ansatz": [
+    {
+     "titel": "Warteliste als Hauptziel",
+     "text": "Die Startseite führt auf die VIP-Warteliste statt auf einen Warenkorb. Wer sich einträgt, bekommt eine Mail mit Bestätigungslink und kann sich jederzeit abmelden. Kollektionen sind als Vorschau angelegt und nennen ihren Launch-Zeitraum."
+    },
+    {
+     "titel": "Eigener B2B-Pfad für Gemeinden",
+     "text": "Moschee, Medrese und Spendenprojekte bekommen jeweils eine eigene Strecke samt Musterkoffer-Anfrage und Preisrechner."
+    },
+    {
+     "titel": "Maschinenlesbare Marke",
+     "text": "Organization, WebSite, WebPage, FAQPage und SearchAction als strukturierte Daten, damit die Marke als Entität erkennbar ist, bevor sie Umsatz hat."
+    }
+   ],
+   "plattform": "Ein 44-seitiger Markenauftritt mit Kollektions-Vorschau, Lookbook, Personalisierung, Pflege-Studio, Journal und einem vollständig getrennten Bereich für Gemeinden — ausgeliefert über das Vercel Edge-Netz.",
+   "ergebnisse": [
+    {
+     "wert": "0,2s",
+     "label": "Server-Antwort (TTFB, Mittel aus drei Läufen)"
+    },
+    {
+     "wert": "128 KB",
+     "label": "Seitengewicht (Startseite, vollständig)"
+    },
+    {
+     "wert": "44",
+     "label": "Indexierbare Seiten (laut eigener Sitemap)"
+    }
+   ],
+   "seiten": [
+    {
+     "name": "Startseite",
+     "url": "https://ay-nur.de",
+     "warum": "Startseite",
+     "gewaehlt": true
+    },
+    {
+     "name": "Kollektionen",
+     "url": "https://ay-nur.de/kollektionen",
+     "warum": "Ansatz 03.1: Kollektionen als Vorschau mit Launch-Zeitraum; Lösung nennt Kollektions-Vorschau",
+     "gewaehlt": true
+    },
+    {
+     "name": "Gemeinden (B2B)",
+     "url": "https://ay-nur.de/gemeinden",
+     "warum": "Ansatz 03.2 Eigener B2B-Pfad für Gemeinden",
+     "gewaehlt": true
+    },
+    {
+     "name": "Preisrechner",
+     "url": "https://ay-nur.de/preisrechner",
+     "warum": "Ansatz 03.2: Preisrechner im B2B-Pfad",
+     "gewaehlt": false
+    }
+   ],
+   "hinweise": "Umfang laut Case Study: 44 Seiten. Hinweis im Abschnitt Ergebnisse: Alle Angaben am 21.09.2026 selbst gemessen und öffentlich nachprüfbar. Bestell- oder Umsatzzahlen nennen wir nicht: die Seite steht vor dem ersten Kollektionsstart, es gibt sie schlicht noch nicht. Case Study zeigt unter Ansichten nur die Smartphone-Startseite.",
+   "farbe": null,
+   "gesperrt": null,
+   "ausgenommen": null
+  },
+  {
+   "slug": "memobaut",
+   "case_study": "https://www.codayweb.de/de/work/memobaut",
+   "kunde": "Memo BauT",
+   "titel": "Memo BauT – Website mit Standortseite",
+   "unterzeile": "Premium Garten- & Landschaftsbau aus Aßlar",
+   "branche": "Garten- & Landschaftsbau",
+   "ort": "Aßlar",
+   "leistung": "Web Development & UI/UX Design",
+   "tech_stack": [
+    "React",
+    "Vite",
+    "Tailwind"
+   ],
+   "live_url": "https://memobaut.de",
+   "live_status": 200,
+   "domain": "memobaut.de",
+   "ansichten": [
+    {
+     "nr": "01.1",
+     "titel": "Startseite auf dem Smartphone",
+     "text": "Dieselbe Startseite in Smartphone-Breite (390 Pixel), aufgenommen von Coday: Die Überschrift „Garten- und Landschaftsbau in Aßlar“ steht auch hier im ersten Bildschirm."
+    }
+   ],
+   "herausforderung": "Das Problem: Memo BauT ist ein Betrieb für Garten- und Landschaftsbau aus Aßlar und baut Gärten und Außenanlagen im gehobenen Segment, von der Gartengestaltung über Pflasterarbeiten bis zur Pflege. Stichpunkte: Keine repräsentative Präsentation der exklusiven Naturstein- & Terrassenprojekte",
+   "ansatz": [
+    {
+     "titel": "Emotionales Visual Storytelling",
+     "text": "Große Bilder auf den Leistungsseiten."
+    },
+    {
+     "titel": "Projektanfrage",
+     "text": "Im Anfrageformular wählen Kunden die gewünschte Leistung, etwa Gartengestaltung, Pflasterarbeiten oder Pflege, und beschreiben ihr Vorhaben."
+    },
+    {
+     "titel": "Local SEO",
+     "text": "Eine Standortseite mit dem Sitz in Aßlar-Werdorf, dem Einsatzgebiet auf der Karte und den Kontaktwegen, für die Sichtbarkeit bei lokalen Suchanfragen."
+    }
+   ],
+   "plattform": "Eine React-Website mit Vite und Tailwind: Leistungsseiten, eine Standortseite, ein Ratgeber und ein Anfrageformular, in dem Kunden die gewünschte Leistung wählen.",
+   "ergebnisse": [
+    {
+     "wert": "Eigene Seite",
+     "label": "Standort (Einsatzgebiet auf der Karte)"
+    },
+    {
+     "wert": "Formular",
+     "label": "Anfrage (Leistung wählen, Vorhaben beschreiben)"
+    },
+    {
+     "wert": "Premium",
+     "label": "Segment (Garten- & Außenanlagen)"
+    }
+   ],
+   "seiten": [
+    {
+     "name": "Startseite",
+     "url": "https://memobaut.de",
+     "warum": "Startseite",
+     "gewaehlt": true
+    },
+    {
+     "name": "Leistung Landschaftsbau",
+     "url": "https://memobaut.de/leistungen/landschaftsbau",
+     "warum": "Ansatz 03.1 große Bilder auf den Leistungsseiten (Plattform: Leistungsseiten)",
+     "gewaehlt": true
+    },
+    {
+     "name": "Standort Aßlar-Werdorf",
+     "url": "https://memobaut.de/standorte",
+     "warum": "Ansatz 03.3 Local SEO: Standortseite mit Einsatzgebiet",
+     "gewaehlt": true
+    },
+    {
+     "name": "Angebot anfragen",
+     "url": "https://memobaut.de/kontakt",
+     "warum": "Ansatz 03.2 Projektanfrage: Formular mit Leistungswahl",
+     "gewaehlt": false
+    }
+   ],
+   "hinweise": "Design laut Case Study: Cinematic Dark. Case Study nennt keinen Ort im Feld Projektdetails (Aßlar nur im Text). Case Study zeigt unter Ansichten nur die Smartphone-Startseite.",
+   "ort_quelle": "Titel der Case Study: „Premium Garten- & Landschaftsbau aus Aßlar“",
+   "farbe": null,
+   "gesperrt": null,
+   "ausgenommen": null
+  }
+ ]
+}
