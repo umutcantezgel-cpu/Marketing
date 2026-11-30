@@ -87,6 +87,10 @@ kostenlosen Metricool-Plans eingestellt: etwa alle 5 Tage ein Post, keine Storie
 
 ## Einrichtung
 
+> **Veraltet** (Desktop-Einrichtung vom 1.11.2026): Die Aufgabe läuft inzwischen als Cloud-Aufgabe, siehe
+> [UEBERGABE.md](UEBERGABE.md) › Geplante Aufgabe. Nicht nach dieser Anleitung eine zweite Aufgabe anlegen, sonst
+> wird doppelt gepostet.
+
 Voraussetzung: In Metricool hat jede Firma eine eigene Marke mit verbundenen Netzwerken (Instagram, Facebook usw.),
 benannt wie `metricool_marke`: „Coday“, „Bad & Energie“ und „Tezgel“. Der kostenlose Metricool-Plan erlaubt nur eine
 Marke, ohne LinkedIn und X; für Bad & Energie und Tezgel braucht es einen bezahlten Plan (Starter: bis zu 5 Marken).
