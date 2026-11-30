@@ -1,7 +1,7 @@
 {
  "start": "2026-11-02",
  "heute": "2026-11-30",
- "lauf": "2026-11-30T20:25:14",
+ "lauf": "2026-11-30T20:27:01",
  "voriger_lauf": "2026-11-29T05:36:10",
  "firmen": {
   "coday": {
@@ -129,7 +129,7 @@
      ],
      "titel": "Server aktuell?",
      "sticker": false,
-     "quelle": "auffueller",
+     "quelle": "log",
      "wartet": []
     },
     {
@@ -143,7 +143,7 @@
      ],
      "titel": "Meme: Plugin-Update",
      "sticker": false,
-     "quelle": "auffueller",
+     "quelle": "log",
      "wartet": []
     },
     {
@@ -157,7 +157,7 @@
      ],
      "titel": "Zahlen: Mobile Performance",
      "sticker": false,
-     "quelle": "auffueller",
+     "quelle": "log",
      "wartet": []
     },
     {
@@ -240,104 +240,6 @@
     {
      "datum": "2026-12-03",
      "art": "feed3",
-     "post": "CD-023",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "CD-023"
-     ],
-     "titel": "Vorher/Nachher (Konzept)",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-04",
-     "art": "feed",
-     "post": "CD-027",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "CD-027"
-     ],
-     "titel": "Behind the Scenes",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-04",
-     "art": "feed2",
-     "post": "CD-022",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "CD-022"
-     ],
-     "titel": "Lokal",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-04",
-     "art": "feed3",
-     "post": "CD-017",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "CD-017"
-     ],
-     "titel": "Handwerk",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-05",
-     "art": "feed",
-     "post": "CD-045",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "CD-045"
-     ],
-     "titel": "Updates aufschieben",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-05",
-     "art": "feed2",
-     "post": "CD-074",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "CD-074"
-     ],
-     "titel": "Humor: kein Menü",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-05",
-     "art": "feed3",
-     "post": "CD-068",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "CD-068"
-     ],
-     "titel": "PHP-Version ≠ WordPress-Version",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-06",
-     "art": "feed",
      "post": "CD-K4",
      "nr": 1,
      "typ": "karussell",
@@ -354,8 +256,92 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-06",
+     "datum": "2026-12-04",
+     "art": "feed",
+     "post": "CD-056",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "CD-056"
+     ],
+     "titel": "Website von 2015?",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-04",
      "art": "feed2",
+     "post": "CD-050",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "CD-050"
+     ],
+     "titel": "Schnelle Shops",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-04",
+     "art": "feed3",
+     "post": "CD-023",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "CD-023"
+     ],
+     "titel": "Vorher/Nachher (Konzept)",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-05",
+     "art": "feed",
+     "post": "CD-027",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "CD-027"
+     ],
+     "titel": "Behind the Scenes",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-05",
+     "art": "feed2",
+     "post": "CD-022",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "CD-022"
+     ],
+     "titel": "Lokal",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-05",
+     "art": "feed3",
+     "post": "CD-045",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "CD-045"
+     ],
+     "titel": "Updates aufschieben",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-06",
+     "art": "feed",
      "post": "CD-071",
      "nr": 1,
      "typ": "bild",
@@ -369,20 +355,80 @@
     },
     {
      "datum": "2026-12-06",
-     "art": "feed3",
-     "post": "CD-050",
+     "art": "feed2",
+     "post": "CD-074",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "CD-050"
+      "CD-074"
      ],
-     "titel": "Schnelle Shops",
+     "titel": "Humor: kein Menü",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-06",
+     "art": "feed3",
+     "post": "CD-017",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "CD-017"
+     ],
+     "titel": "Handwerk",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": []
     },
     {
      "datum": "2026-12-07",
+     "art": "feed",
+     "post": "CD-K5",
+     "nr": 1,
+     "typ": "karussell",
+     "ids": [
+      "CD-093",
+      "CD-094",
+      "CD-095",
+      "CD-096",
+      "CD-097"
+     ],
+     "titel": "Was der Website-Check prüft",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-07",
+     "art": "feed2",
+     "post": "CD-068",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "CD-068"
+     ],
+     "titel": "PHP-Version ≠ WordPress-Version",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-07",
+     "art": "feed3",
+     "post": "CD-051",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "CD-051"
+     ],
+     "titel": "Lokal gefunden werden",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-08",
      "art": "feed",
      "post": "CD-059",
      "nr": 1,
@@ -396,21 +442,21 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-07",
+     "datum": "2026-12-08",
      "art": "feed2",
-     "post": "CD-056",
+     "post": "CD-057",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "CD-056"
+      "CD-057"
      ],
-     "titel": "Website von 2015?",
+     "titel": "Button nicht gefunden",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": []
     },
     {
-     "datum": "2026-12-07",
+     "datum": "2026-12-08",
      "art": "feed3",
      "post": "CD-066",
      "nr": 1,
@@ -424,22 +470,8 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-08",
+     "datum": "2026-12-09",
      "art": "feed",
-     "post": "CD-018",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "CD-018"
-     ],
-     "titel": "Schlüsseldienst",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-08",
-     "art": "feed2",
      "post": "CD-073",
      "nr": 1,
      "typ": "bild",
@@ -447,34 +479,6 @@
       "CD-073"
      ],
      "titel": "Montag, 8 Uhr",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-08",
-     "art": "feed3",
-     "post": "CD-075",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "CD-075"
-     ],
-     "titel": "Humor: statische Seiten",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-09",
-     "art": "feed",
-     "post": "CD-046",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "CD-046"
-     ],
-     "titel": "Backup vor jedem Update",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": []
@@ -496,6 +500,48 @@
     {
      "datum": "2026-12-09",
      "art": "feed3",
+     "post": "CD-046",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "CD-046"
+     ],
+     "titel": "Backup vor jedem Update",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-10",
+     "art": "feed",
+     "post": "CD-018",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "CD-018"
+     ],
+     "titel": "Schlüsseldienst",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-10",
+     "art": "feed2",
+     "post": "CD-075",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "CD-075"
+     ],
+     "titel": "Humor: statische Seiten",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-10",
+     "art": "feed3",
      "post": "CD-069",
      "nr": 1,
      "typ": "bild",
@@ -510,68 +556,8 @@
      ]
     },
     {
-     "datum": "2026-12-10",
-     "art": "feed",
-     "post": "CD-051",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "CD-051"
-     ],
-     "titel": "Lokal gefunden werden",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-10",
-     "art": "feed2",
-     "post": "CD-K5",
-     "nr": 1,
-     "typ": "karussell",
-     "ids": [
-      "CD-093",
-      "CD-094",
-      "CD-095",
-      "CD-096",
-      "CD-097"
-     ],
-     "titel": "Was der Website-Check prüft",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-10",
-     "art": "feed3",
-     "post": "CD-057",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "CD-057"
-     ],
-     "titel": "Button nicht gefunden",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
      "datum": "2026-12-11",
      "art": "feed",
-     "post": "CD-019",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "CD-019"
-     ],
-     "titel": "Friseur",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-11",
-     "art": "feed2",
      "post": "CD-112",
      "nr": 1,
      "typ": "bild",
@@ -585,35 +571,21 @@
     },
     {
      "datum": "2026-12-11",
-     "art": "feed3",
-     "post": "CD-076",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "CD-076"
-     ],
-     "titel": "Humor: PHP 8.2 nach Silvester",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-12",
-     "art": "feed",
-     "post": "CD-107",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "CD-107"
-     ],
-     "titel": "Wem gehört deine Domain?",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-12",
      "art": "feed2",
+     "post": "CD-052",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "CD-052"
+     ],
+     "titel": "Website und Profil im Einklang",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-11",
+     "art": "feed3",
      "post": "CD-047",
      "nr": 1,
      "typ": "bild",
@@ -627,14 +599,42 @@
     },
     {
      "datum": "2026-12-12",
-     "art": "feed3",
-     "post": "CD-052",
+     "art": "feed",
+     "post": "CD-019",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "CD-052"
+      "CD-019"
      ],
-     "titel": "Website und Profil im Einklang",
+     "titel": "Friseur",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-12",
+     "art": "feed2",
+     "post": "CD-076",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "CD-076"
+     ],
+     "titel": "Humor: PHP 8.2 nach Silvester",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-12",
+     "art": "feed3",
+     "post": "CD-107",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "CD-107"
+     ],
+     "titel": "Wem gehört deine Domain?",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": []
@@ -656,6 +656,20 @@
     {
      "datum": "2026-12-13",
      "art": "feed2",
+     "post": "CD-053",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "CD-053"
+     ],
+     "titel": "Jede Seite führt zur Anfrage",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-13",
+     "art": "feed3",
      "post": "CD-020",
      "nr": 1,
      "typ": "bild",
@@ -668,29 +682,15 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-13",
-     "art": "feed3",
-     "post": "CD-108",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "CD-108"
-     ],
-     "titel": "Strukturierte Daten",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
      "datum": "2026-12-14",
      "art": "feed",
-     "post": "CD-021",
+     "post": "CD-098",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "CD-021"
+      "CD-098"
      ],
-     "titel": "Kanzlei/Praxis",
+     "titel": "FAQ für Kunden und KI",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": []
@@ -698,13 +698,13 @@
     {
      "datum": "2026-12-14",
      "art": "feed2",
-     "post": "CD-053",
+     "post": "CD-108",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "CD-053"
+      "CD-108"
      ],
-     "titel": "Jede Seite führt zur Anfrage",
+     "titel": "Strukturierte Daten",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": []
@@ -726,20 +726,6 @@
     {
      "datum": "2026-12-15",
      "art": "feed",
-     "post": "CD-098",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "CD-098"
-     ],
-     "titel": "FAQ für Kunden und KI",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-15",
-     "art": "feed2",
      "post": "CD-109",
      "nr": 1,
      "typ": "bild",
@@ -753,14 +739,28 @@
     },
     {
      "datum": "2026-12-15",
-     "art": "feed3",
-     "post": "CD-061",
+     "art": "feed2",
+     "post": "CD-021",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "CD-061"
+      "CD-021"
      ],
-     "titel": "Branche Handwerk: Konfigurator",
+     "titel": "Kanzlei/Praxis",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-15",
+     "art": "feed3",
+     "post": "CD-099",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "CD-099"
+     ],
+     "titel": "Anfahrt und Parken",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": []
@@ -768,13 +768,13 @@
     {
      "datum": "2026-12-16",
      "art": "feed",
-     "post": "CD-110",
+     "post": "CD-061",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "CD-110"
+      "CD-061"
      ],
-     "titel": "Alt-Text erklärt",
+     "titel": "Branche Handwerk: Konfigurator",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": []
@@ -796,13 +796,13 @@
     {
      "datum": "2026-12-16",
      "art": "feed3",
-     "post": "CD-099",
+     "post": "CD-110",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "CD-099"
+      "CD-110"
      ],
-     "titel": "Anfahrt und Parken",
+     "titel": "Alt-Text erklärt",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": []
@@ -810,20 +810,6 @@
     {
      "datum": "2026-12-17",
      "art": "feed",
-     "post": "CD-083",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "CD-083"
-     ],
-     "titel": "Backup zurückspielen",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-17",
-     "art": "feed2",
      "post": "CD-062",
      "nr": 1,
      "typ": "bild",
@@ -831,6 +817,20 @@
       "CD-062"
      ],
      "titel": "Branche Makler",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-17",
+     "art": "feed2",
+     "post": "CD-083",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "CD-083"
+     ],
+     "titel": "Backup zurückspielen",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": []
@@ -852,20 +852,6 @@
     {
      "datum": "2026-12-18",
      "art": "feed",
-     "post": "CD-084",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "CD-084"
-     ],
-     "titel": "Erreichbarkeits-Monitoring",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-18",
-     "art": "feed2",
      "post": "CD-063",
      "nr": 1,
      "typ": "bild",
@@ -879,14 +865,28 @@
     },
     {
      "datum": "2026-12-18",
-     "art": "feed3",
-     "post": "CD-064",
+     "art": "feed2",
+     "post": "CD-084",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "CD-064"
+      "CD-084"
      ],
-     "titel": "Branche Kanzlei",
+     "titel": "Erreichbarkeits-Monitoring",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-18",
+     "art": "feed3",
+     "post": "CD-085",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "CD-085"
+     ],
+     "titel": "Spam übers Kontaktformular",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": []
@@ -908,13 +908,13 @@
     {
      "datum": "2026-12-19",
      "art": "feed2",
-     "post": "CD-085",
+     "post": "CD-064",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "CD-085"
+      "CD-064"
      ],
-     "titel": "Spam übers Kontaktformular",
+     "titel": "Branche Kanzlei",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": []
@@ -1130,7 +1130,21 @@
      "wartet": []
     },
     {
-     "datum": "2027-03-03",
+     "datum": "2027-03-04",
+     "art": "feed",
+     "post": "CD-050",
+     "nr": 2,
+     "typ": "bild",
+     "ids": [
+      "CD-050"
+     ],
+     "titel": "Schnelle Shops",
+     "sticker": false,
+     "quelle": "wiederholung",
+     "wartet": []
+    },
+    {
+     "datum": "2027-03-04",
      "art": "feed2",
      "post": "CD-023",
      "nr": 2,
@@ -1144,36 +1158,8 @@
      "wartet": []
     },
     {
-     "datum": "2027-03-04",
+     "datum": "2027-03-05",
      "art": "feed",
-     "post": "CD-022",
-     "nr": 2,
-     "typ": "bild",
-     "ids": [
-      "CD-022"
-     ],
-     "titel": "Lokal",
-     "sticker": false,
-     "quelle": "wiederholung",
-     "wartet": []
-    },
-    {
-     "datum": "2027-03-04",
-     "art": "feed2",
-     "post": "CD-017",
-     "nr": 2,
-     "typ": "bild",
-     "ids": [
-      "CD-017"
-     ],
-     "titel": "Handwerk",
-     "sticker": false,
-     "quelle": "wiederholung",
-     "wartet": []
-    },
-    {
-     "datum": "2027-03-04",
-     "art": "feed3",
      "post": "CD-027",
      "nr": 2,
      "typ": "bild",
@@ -1187,21 +1173,21 @@
     },
     {
      "datum": "2027-03-05",
-     "art": "feed",
-     "post": "CD-074",
+     "art": "feed2",
+     "post": "CD-022",
      "nr": 2,
      "typ": "bild",
      "ids": [
-      "CD-074"
+      "CD-022"
      ],
-     "titel": "Humor: kein Menü",
+     "titel": "Lokal",
      "sticker": false,
      "quelle": "wiederholung",
      "wartet": []
     },
     {
      "datum": "2027-03-05",
-     "art": "feed2",
+     "art": "feed3",
      "post": "CD-045",
      "nr": 2,
      "typ": "bild",
@@ -1215,14 +1201,28 @@
     },
     {
      "datum": "2027-03-06",
-     "art": "feed2",
-     "post": "CD-050",
+     "art": "feed",
+     "post": "CD-074",
      "nr": 2,
      "typ": "bild",
      "ids": [
-      "CD-050"
+      "CD-074"
      ],
-     "titel": "Schnelle Shops",
+     "titel": "Humor: kein Menü",
+     "sticker": false,
+     "quelle": "wiederholung",
+     "wartet": []
+    },
+    {
+     "datum": "2027-03-06",
+     "art": "feed2",
+     "post": "CD-017",
+     "nr": 2,
+     "typ": "bild",
+     "ids": [
+      "CD-017"
+     ],
+     "titel": "Handwerk",
      "sticker": false,
      "quelle": "wiederholung",
      "wartet": []
@@ -1230,13 +1230,17 @@
     {
      "datum": "2027-03-07",
      "art": "feed",
-     "post": "CD-066",
+     "post": "CD-K5",
      "nr": 2,
-     "typ": "bild",
+     "typ": "karussell",
      "ids": [
-      "CD-066"
+      "CD-093",
+      "CD-094",
+      "CD-095",
+      "CD-096",
+      "CD-097"
      ],
-     "titel": "Einzugsgebiet",
+     "titel": "Was der Website-Check prüft",
      "sticker": false,
      "quelle": "wiederholung",
      "wartet": []
@@ -1244,6 +1248,20 @@
     {
      "datum": "2027-03-07",
      "art": "feed2",
+     "post": "CD-051",
+     "nr": 2,
+     "typ": "bild",
+     "ids": [
+      "CD-051"
+     ],
+     "titel": "Lokal gefunden werden",
+     "sticker": false,
+     "quelle": "wiederholung",
+     "wartet": []
+    },
+    {
+     "datum": "2027-03-08",
+     "art": "feed",
      "post": "CD-059",
      "nr": 2,
      "typ": "bild",
@@ -1258,13 +1276,27 @@
     {
      "datum": "2027-03-08",
      "art": "feed2",
-     "post": "CD-018",
+     "post": "CD-057",
      "nr": 2,
      "typ": "bild",
      "ids": [
-      "CD-018"
+      "CD-057"
      ],
-     "titel": "Schlüsseldienst",
+     "titel": "Button nicht gefunden",
+     "sticker": false,
+     "quelle": "wiederholung",
+     "wartet": []
+    },
+    {
+     "datum": "2027-03-08",
+     "art": "feed3",
+     "post": "CD-066",
+     "nr": 2,
+     "typ": "bild",
+     "ids": [
+      "CD-066"
+     ],
+     "titel": "Einzugsgebiet",
      "sticker": false,
      "quelle": "wiederholung",
      "wartet": []
@@ -1285,80 +1317,20 @@
     },
     {
      "datum": "2027-03-10",
-     "art": "feed",
-     "post": "CD-057",
-     "nr": 2,
-     "typ": "bild",
-     "ids": [
-      "CD-057"
-     ],
-     "titel": "Button nicht gefunden",
-     "sticker": false,
-     "quelle": "wiederholung",
-     "wartet": []
-    },
-    {
-     "datum": "2027-03-10",
      "art": "feed2",
-     "post": "CD-051",
+     "post": "CD-018",
      "nr": 2,
      "typ": "bild",
      "ids": [
-      "CD-051"
+      "CD-018"
      ],
-     "titel": "Lokal gefunden werden",
-     "sticker": false,
-     "quelle": "wiederholung",
-     "wartet": []
-    },
-    {
-     "datum": "2027-03-10",
-     "art": "feed3",
-     "post": "CD-K5",
-     "nr": 2,
-     "typ": "karussell",
-     "ids": [
-      "CD-093",
-      "CD-094",
-      "CD-095",
-      "CD-096",
-      "CD-097"
-     ],
-     "titel": "Was der Website-Check prüft",
+     "titel": "Schlüsseldienst",
      "sticker": false,
      "quelle": "wiederholung",
      "wartet": []
     },
     {
      "datum": "2027-03-11",
-     "art": "feed",
-     "post": "CD-112",
-     "nr": 2,
-     "typ": "bild",
-     "ids": [
-      "CD-112"
-     ],
-     "titel": "Mobile first",
-     "sticker": false,
-     "quelle": "wiederholung",
-     "wartet": []
-    },
-    {
-     "datum": "2027-03-11",
-     "art": "feed2",
-     "post": "CD-019",
-     "nr": 2,
-     "typ": "bild",
-     "ids": [
-      "CD-019"
-     ],
-     "titel": "Friseur",
-     "sticker": false,
-     "quelle": "wiederholung",
-     "wartet": []
-    },
-    {
-     "datum": "2027-03-12",
      "art": "feed",
      "post": "CD-052",
      "nr": 2,
@@ -1372,7 +1344,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-03-12",
+     "datum": "2027-03-11",
      "art": "feed2",
      "post": "CD-047",
      "nr": 2,
@@ -1386,8 +1358,22 @@
      "wartet": []
     },
     {
-     "datum": "2027-03-12",
+     "datum": "2027-03-11",
      "art": "feed3",
+     "post": "CD-112",
+     "nr": 2,
+     "typ": "bild",
+     "ids": [
+      "CD-112"
+     ],
+     "titel": "Mobile first",
+     "sticker": false,
+     "quelle": "wiederholung",
+     "wartet": []
+    },
+    {
+     "datum": "2027-03-12",
+     "art": "feed",
      "post": "CD-107",
      "nr": 2,
      "typ": "bild",
@@ -1395,6 +1381,20 @@
       "CD-107"
      ],
      "titel": "Wem gehört deine Domain?",
+     "sticker": false,
+     "quelle": "wiederholung",
+     "wartet": []
+    },
+    {
+     "datum": "2027-03-12",
+     "art": "feed2",
+     "post": "CD-019",
+     "nr": 2,
+     "typ": "bild",
+     "ids": [
+      "CD-019"
+     ],
+     "titel": "Friseur",
      "sticker": false,
      "quelle": "wiederholung",
      "wartet": []
@@ -1430,20 +1430,6 @@
     {
      "datum": "2027-03-13",
      "art": "feed3",
-     "post": "CD-108",
-     "nr": 2,
-     "typ": "bild",
-     "ids": [
-      "CD-108"
-     ],
-     "titel": "Strukturierte Daten",
-     "sticker": false,
-     "quelle": "wiederholung",
-     "wartet": []
-    },
-    {
-     "datum": "2027-03-14",
-     "art": "feed",
      "post": "CD-053",
      "nr": 2,
      "typ": "bild",
@@ -1457,34 +1443,6 @@
     },
     {
      "datum": "2027-03-14",
-     "art": "feed2",
-     "post": "CD-021",
-     "nr": 2,
-     "typ": "bild",
-     "ids": [
-      "CD-021"
-     ],
-     "titel": "Kanzlei/Praxis",
-     "sticker": false,
-     "quelle": "wiederholung",
-     "wartet": []
-    },
-    {
-     "datum": "2027-03-14",
-     "art": "feed3",
-     "post": "CD-081",
-     "nr": 2,
-     "typ": "bild",
-     "ids": [
-      "CD-081"
-     ],
-     "titel": "Wer macht die Updates?",
-     "sticker": false,
-     "quelle": "wiederholung",
-     "wartet": []
-    },
-    {
-     "datum": "2027-03-15",
      "art": "feed",
      "post": "CD-098",
      "nr": 2,
@@ -1498,15 +1456,57 @@
      "wartet": []
     },
     {
-     "datum": "2027-03-15",
+     "datum": "2027-03-14",
      "art": "feed2",
-     "post": "CD-061",
+     "post": "CD-081",
      "nr": 2,
      "typ": "bild",
      "ids": [
-      "CD-061"
+      "CD-081"
      ],
-     "titel": "Branche Handwerk: Konfigurator",
+     "titel": "Wer macht die Updates?",
+     "sticker": false,
+     "quelle": "wiederholung",
+     "wartet": []
+    },
+    {
+     "datum": "2027-03-14",
+     "art": "feed3",
+     "post": "CD-108",
+     "nr": 2,
+     "typ": "bild",
+     "ids": [
+      "CD-108"
+     ],
+     "titel": "Strukturierte Daten",
+     "sticker": false,
+     "quelle": "wiederholung",
+     "wartet": []
+    },
+    {
+     "datum": "2027-03-15",
+     "art": "feed",
+     "post": "CD-099",
+     "nr": 2,
+     "typ": "bild",
+     "ids": [
+      "CD-099"
+     ],
+     "titel": "Anfahrt und Parken",
+     "sticker": false,
+     "quelle": "wiederholung",
+     "wartet": []
+    },
+    {
+     "datum": "2027-03-15",
+     "art": "feed2",
+     "post": "CD-021",
+     "nr": 2,
+     "typ": "bild",
+     "ids": [
+      "CD-021"
+     ],
+     "titel": "Kanzlei/Praxis",
      "sticker": false,
      "quelle": "wiederholung",
      "wartet": []
@@ -1542,13 +1542,13 @@
     {
      "datum": "2027-03-16",
      "art": "feed2",
-     "post": "CD-099",
+     "post": "CD-061",
      "nr": 2,
      "typ": "bild",
      "ids": [
-      "CD-099"
+      "CD-061"
      ],
-     "titel": "Anfahrt und Parken",
+     "titel": "Branche Handwerk: Konfigurator",
      "sticker": false,
      "quelle": "wiederholung",
      "wartet": []
@@ -1598,13 +1598,13 @@
     {
      "datum": "2027-03-18",
      "art": "feed",
-     "post": "CD-064",
+     "post": "CD-084",
      "nr": 2,
      "typ": "bild",
      "ids": [
-      "CD-064"
+      "CD-084"
      ],
-     "titel": "Branche Kanzlei",
+     "titel": "Erreichbarkeits-Monitoring",
      "sticker": false,
      "quelle": "wiederholung",
      "wartet": []
@@ -1626,20 +1626,6 @@
     {
      "datum": "2027-03-18",
      "art": "feed3",
-     "post": "CD-084",
-     "nr": 2,
-     "typ": "bild",
-     "ids": [
-      "CD-084"
-     ],
-     "titel": "Erreichbarkeits-Monitoring",
-     "sticker": false,
-     "quelle": "wiederholung",
-     "wartet": []
-    },
-    {
-     "datum": "2027-03-19",
-     "art": "feed2",
      "post": "CD-085",
      "nr": 2,
      "typ": "bild",
@@ -1647,6 +1633,20 @@
       "CD-085"
      ],
      "titel": "Spam übers Kontaktformular",
+     "sticker": false,
+     "quelle": "wiederholung",
+     "wartet": []
+    },
+    {
+     "datum": "2027-03-19",
+     "art": "feed2",
+     "post": "CD-064",
+     "nr": 2,
+     "typ": "bild",
+     "ids": [
+      "CD-064"
+     ],
+     "titel": "Branche Kanzlei",
      "sticker": false,
      "quelle": "wiederholung",
      "wartet": []
@@ -2869,6 +2869,11 @@
     },
     {
      "datum": "2027-03-03",
+     "art": "feed2",
+     "uhrzeit": "12:30"
+    },
+    {
+     "datum": "2027-03-03",
      "art": "feed",
      "uhrzeit": "07:30"
     },
@@ -2878,14 +2883,9 @@
      "uhrzeit": "18:00"
     },
     {
-     "datum": "2027-03-05",
+     "datum": "2027-03-04",
      "art": "feed3",
      "uhrzeit": "18:00"
-    },
-    {
-     "datum": "2027-03-06",
-     "art": "feed",
-     "uhrzeit": "10:00"
     },
     {
      "datum": "2027-03-06",
@@ -2898,16 +2898,6 @@
      "uhrzeit": "18:30"
     },
     {
-     "datum": "2027-03-08",
-     "art": "feed",
-     "uhrzeit": "07:30"
-    },
-    {
-     "datum": "2027-03-08",
-     "art": "feed3",
-     "uhrzeit": "18:00"
-    },
-    {
      "datum": "2027-03-09",
      "art": "feed",
      "uhrzeit": "07:30"
@@ -2918,7 +2908,17 @@
      "uhrzeit": "18:00"
     },
     {
-     "datum": "2027-03-11",
+     "datum": "2027-03-10",
+     "art": "feed",
+     "uhrzeit": "07:30"
+    },
+    {
+     "datum": "2027-03-10",
+     "art": "feed3",
+     "uhrzeit": "18:00"
+    },
+    {
+     "datum": "2027-03-12",
      "art": "feed3",
      "uhrzeit": "18:00"
     },
