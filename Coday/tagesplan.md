@@ -1,15 +1,12 @@
 # Tagesplan Coday
 
-Stand 30.11.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
+Stand 01.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
 
 ⚠️ Wartet auf Freigabe (Gründe unten): Der Termin ist vorläufig. Der Post geht erst raus, wenn seine ID in `posting/geprueft.txt` steht, und rückt bis dahin jeden Tag nach.  
 ✋ Story mit Sticker (Umfrage, Quiz, Link): Metricool erinnert in der App, der Sticker kommt von Hand dazu.
 
 | Datum | Feed-Post | Text | Story |
 | --- | --- | --- | --- |
-| Di 01.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-044.jpg" width="90"><br>[CD-044](prompts.md#cd-044) Server aktuell? | Die PHP-Version zählt mehr als das Theme. Kostenloser Check: Link in Bio. |  |
-| Di 01.12.2026 (2. Post) | <img src="bilder/facebook-linkedin-4x5/CD-026.jpg" width="90"><br>[CD-026](prompts.md#cd-026) Meme: Plugin-Update | Kennst du? 😅 Muss nicht sein. Wartung oder Website ohne Plugin-Zoo: Link in Bio. |  |
-| Di 01.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-070.jpg" width="90"><br>[CD-070](prompts.md#cd-070) Zahlen: Mobile Performance | Der Wert wurde auf codayweb.de gemessen. Kostenloser Check: Link in Bio. |  |
 | Mi 02.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-025.jpg" width="90"><br>[CD-025](prompts.md#cd-025) 3D begehbar | Hallen, Gebäude, Museumsräume als begehbares 3D, ohne App. Aus CAD oder Scan. Demo anfragen: DM. (KI-generiertes Symbolbild) |  |
 | Mi 02.12.2026 (2. Post) | <img src="bilder/facebook-linkedin-4x5/CD-024.jpg" width="90"><br>[CD-024](prompts.md#cd-024) 5 Website-Mythen (Karussell, 6 Bilder) | Welcher Mythos hält sich bei dir am hartnäckigsten? Kommentier die Nummer. |  |
 | Mi 02.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-055.jpg" width="90"><br>[CD-055](prompts.md#cd-055) Auf dem Handy unlesbar? | Ich baue Websites mobile-first. Kostenloser Check: Link in Bio. (KI-generiertes Symbolbild) |  |
@@ -213,7 +210,7 @@ Zum Freigeben die ID in `posting/geprueft.txt` eintragen.
 
 ## Leere Slots
 
-164 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-30 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
+167 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-30 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
 
 ## Nicht eingeplant
 
@@ -252,5 +249,5 @@ Zum Freigeben die ID in `posting/geprueft.txt` eintragen.
 | CD-126 | Story: Ein Ansprechpartner | Stories aus |
 | CD-127 | Story: Gastro | Stories aus |
 | CD-W023 | Talia Boutique: Lookbook | Showcase gesperrt: Lookbook ist eine interaktive Fläche (Drag to explore), als Scroll-Video ungeeignet (Sichtprüfung 30.11.2026) |
-| CD-102 | Blumenladen: Adventskranz vorbestellen | Zeitfenster bis 2026-11-27 verpasst |
 | CD-101 | Kfz-Werkstatt: Reifenwechsel | Zeitfenster bis 2026-11-30 verpasst |
+| CD-102 | Blumenladen: Adventskranz vorbestellen | Zeitfenster bis 2026-11-27 verpasst |
