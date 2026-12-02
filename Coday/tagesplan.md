@@ -1,15 +1,12 @@
 # Tagesplan Coday
 
-Stand 01.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
+Stand 02.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
 
 ⚠️ Wartet auf Freigabe (Gründe unten): Der Termin ist vorläufig. Der Post geht erst raus, wenn seine ID in `posting/geprueft.txt` steht, und rückt bis dahin jeden Tag nach.  
 ✋ Story mit Sticker (Umfrage, Quiz, Link): Metricool erinnert in der App, der Sticker kommt von Hand dazu.
 
 | Datum | Feed-Post | Text | Story |
 | --- | --- | --- | --- |
-| Mi 02.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-025.jpg" width="90"><br>[CD-025](prompts.md#cd-025) 3D begehbar | Hallen, Gebäude, Museumsräume als begehbares 3D, ohne App. Aus CAD oder Scan. Demo anfragen: DM. (KI-generiertes Symbolbild) |  |
-| Mi 02.12.2026 (2. Post) | <img src="bilder/facebook-linkedin-4x5/CD-024.jpg" width="90"><br>[CD-024](prompts.md#cd-024) 5 Website-Mythen (Karussell, 6 Bilder) | Welcher Mythos hält sich bei dir am hartnäckigsten? Kommentier die Nummer. |  |
-| Mi 02.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-055.jpg" width="90"><br>[CD-055](prompts.md#cd-055) Auf dem Handy unlesbar? | Ich baue Websites mobile-first. Kostenloser Check: Link in Bio. (KI-generiertes Symbolbild) |  |
 | Do 03.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-100.jpg" width="90"><br>[CD-100](prompts.md#cd-100) Gastro: Weihnachtsfeier-Anfragen | Firmen planen ihre Weihnachtsfeier früh: Ein Anfrageformular mit Wunschtermin, Personenzahl und Menüwunsch spart dir Telefon-Pingpong mitten im Service (Symbolbild). Kostenloser Check: Link in Bio. |  |
 | Do 03.12.2026 (2. Post) | 🎬 CD-W001 Fliesenverlegung Tezgel: Startseite ([Case Study](https://www.codayweb.de/de/work/fliesen-tezgel), Textvariante 1) | Neue Website für Fliesenverlegung Tezgel aus Aßlar Badsanierung, Böden und Wände, Balkon und Terrasse sowie Reparaturen haben je einen eigenen Bereich, dazu kommen zwölf Musterbäder in drei Stufen. Laut Sitemap sind es 163 Seiten, gebaut mit Next.js. |  |
 | Do 03.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-067.jpg" width="90"><br>[CD-067](prompts.md#cd-067) Core Web Vitals | Core Web Vitals sind drei Messwerte von Google für die Nutzererfahrung: wie schnell der größte Inhalt sichtbar ist (LCP), wie schnell die Seite auf Klicks reagiert (INP) und ob beim Laden etwas verrutscht (CLS). Kostenloser Check: Link in Bio. |  |
@@ -210,7 +207,7 @@ Zum Freigeben die ID in `posting/geprueft.txt` eintragen.
 
 ## Leere Slots
 
-167 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-30 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
+170 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-30 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
 
 ## Nicht eingeplant
 
