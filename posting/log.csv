@@ -152,3 +152,15 @@ zeit;schluessel;datum;status;metricool_id;bemerkung
 2026-12-03T05:42:16;coday|feed2|CD-W007|1|facebook;2026-12-05;geplant;6b1101326393f7b525e34945;
 2026-12-03T05:42:24;coday|feed3|CD-045|1|instagram;2026-12-05;geplant;6b1101395b599d9ceab04b3c;
 2026-12-03T05:42:27;coday|feed3|CD-045|1|facebook;2026-12-05;geplant;6b1101405b599d9ceab04ca4;
+2026-12-04T05:39:37;coday|feed2|CD-W001|1|facebook;2026-12-03;veroeffentlicht;6b0e5c75ea667602cb8e72e8;
+2026-12-04T05:39:37;coday|feed2|CD-W001|1|instagram;2026-12-03;veroeffentlicht;6b0e5c6cea667602cb8e7152;
+2026-12-04T05:39:37;coday|feed3|CD-067|1|facebook;2026-12-03;veroeffentlicht;6b0e5c8110c83b182a94dfe5;
+2026-12-04T05:39:37;coday|feed3|CD-067|1|instagram;2026-12-03;veroeffentlicht;6b0e5c7bcf30ce2bf043444f;
+2026-12-04T05:39:37;coday|feed|CD-100|1|instagram;2026-12-03;veroeffentlicht;442676621;"laut Buffer list_posts (via network, Buffer-ID 6b11bbd08c3a261a5136394d) am 2026-12-03 07:30 veröffentlicht; Metricool nicht erreichbar"
+2026-12-04T05:39:37;coday|feed|CD-100|1|facebook;2026-12-03;veroeffentlicht;442676694;"laut Buffer list_posts (via network, Buffer-ID 6b110ccd2360367d81a760a2) am 2026-12-03 07:30 veröffentlicht; Metricool nicht erreichbar"
+2026-12-04T05:40:00;coday|feed|CD-074|1|instagram;2026-12-06;geplant;6b12522a50a418a6463797f3;
+2026-12-04T05:40:06;coday|feed|CD-074|1|facebook;2026-12-06;geplant;6b125230f33bf60cfdb0c81e;
+2026-12-04T05:40:12;coday|feed2|CD-W010|1|instagram;2026-12-06;geplant;6b125236f33bf60cfdb0d4f5;
+2026-12-04T05:40:18;coday|feed2|CD-W010|1|facebook;2026-12-06;geplant;6b12523c55e39afb9a4bd07b;
+2026-12-04T05:40:23;coday|feed3|CD-071|1|instagram;2026-12-06;geplant;6b12524255e39afb9a4bd3c2;
+2026-12-04T05:40:28;coday|feed3|CD-071|1|facebook;2026-12-06;geplant;6b1252482fdb99400be4336c;

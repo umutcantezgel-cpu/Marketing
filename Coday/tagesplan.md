@@ -1,15 +1,12 @@
 # Tagesplan Coday
 
-Stand 03.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
+Stand 04.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
 
 ⚠️ Wartet auf Freigabe (Gründe unten): Der Termin ist vorläufig. Der Post geht erst raus, wenn seine ID in `posting/geprueft.txt` steht, und rückt bis dahin jeden Tag nach.  
 ✋ Story mit Sticker (Umfrage, Quiz, Link): Metricool erinnert in der App, der Sticker kommt von Hand dazu.
 
 | Datum | Feed-Post | Text | Story |
 | --- | --- | --- | --- |
-| Fr 04.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-023.jpg" width="90"><br>[CD-023](prompts.md#cd-023) Vorher/Nachher (Konzept) | Symbolbild, kein Kundenprojekt. Was du gewinnst: Klarheit, Tempo, einen Weg zur Anfrage auf jeder Seite. |  |
-| Fr 04.12.2026 (2. Post) | 🎬 CD-W004 Rêve Pur: Startseite ([Case Study](https://www.codayweb.de/de/work/reve-pur), Textvariante 1) | Neue Website für Rêve Pur aus Wetzlar-Steindorf Ein Massage-Studio nur für Frauen, mit klaren Wegen: Zwei Fragen im Behandlungsfinder führen zur passenden Behandlung, und jede Behandlungsseite nennt Dauer und Preis. |  |
-| Fr 04.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-022.jpg" width="90"><br>[CD-022](prompts.md#cd-022) Lokal | Wetzlar, Gießen, Marburg, Limburg: Erstgespräch per Telefon, Video oder bei dir vor Ort. |  |
 | Sa 05.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-027.jpg" width="90"><br>[CD-027](prompts.md#cd-027) Behind the Scenes | Kein Page-Builder: Design und Code aus einer Hand, in Wetzlar. (KI-generiertes Symbolbild) |  |
 | Sa 05.12.2026 (2. Post) | 🎬 CD-W007 Bad & Energie: Startseite ([Case Study](https://www.codayweb.de/de/work/bad-energie-karriere), Textvariante 1) | Neue Karriereseite für Bad & Energie aus Wetzlar Für den SHK-Meisterbetrieb habe ich eine Karriereseite gebaut, auf der man sich in 60 Sekunden bewirbt, ohne Lebenslauf und direkt vom Handy. Jede der acht offenen Stellen hat ihre eigene Seite. |  |
 | Sa 05.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-045.jpg" width="90"><br>[CD-045](prompts.md#cd-045) Updates aufschieben | Setz auf planbare Wartung statt auf den Notfall. Kostenloser Check: Link in Bio. |  |
@@ -204,7 +201,7 @@ Zum Freigeben die ID in `posting/geprueft.txt` eintragen.
 
 ## Leere Slots
 
-173 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-30 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
+176 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-30 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
 
 ## Nicht eingeplant
 
