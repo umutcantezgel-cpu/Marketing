@@ -1,15 +1,12 @@
 # Tagesplan Coday
 
-Stand 04.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
+Stand 05.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
 
 ⚠️ Wartet auf Freigabe (Gründe unten): Der Termin ist vorläufig. Der Post geht erst raus, wenn seine ID in `posting/geprueft.txt` steht, und rückt bis dahin jeden Tag nach.  
 ✋ Story mit Sticker (Umfrage, Quiz, Link): Metricool erinnert in der App, der Sticker kommt von Hand dazu.
 
 | Datum | Feed-Post | Text | Story |
 | --- | --- | --- | --- |
-| Sa 05.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-027.jpg" width="90"><br>[CD-027](prompts.md#cd-027) Behind the Scenes | Kein Page-Builder: Design und Code aus einer Hand, in Wetzlar. (KI-generiertes Symbolbild) |  |
-| Sa 05.12.2026 (2. Post) | 🎬 CD-W007 Bad & Energie: Startseite ([Case Study](https://www.codayweb.de/de/work/bad-energie-karriere), Textvariante 1) | Neue Karriereseite für Bad & Energie aus Wetzlar Für den SHK-Meisterbetrieb habe ich eine Karriereseite gebaut, auf der man sich in 60 Sekunden bewirbt, ohne Lebenslauf und direkt vom Handy. Jede der acht offenen Stellen hat ihre eigene Seite. |  |
-| Sa 05.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-045.jpg" width="90"><br>[CD-045](prompts.md#cd-045) Updates aufschieben | Setz auf planbare Wartung statt auf den Notfall. Kostenloser Check: Link in Bio. |  |
 | So 06.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-074.jpg" width="90"><br>[CD-074](prompts.md#cd-074) Humor: kein Menü | Tag jemanden 😄 Kostenloser Check: Link in Bio. |  |
 | So 06.12.2026 (2. Post) | 🎬 CD-W010 AKAN Dienstleistung: Startseite ([Case Study](https://www.codayweb.de/de/work/akan), Textvariante 1) | Neue Website für AKAN Dienstleistung aus Gudensberg Für die inhabergeführte Gebäudereinigung habe ich 27 Seiten gebaut: sechs Leistungsseiten, zwölf Standortseiten von Gudensberg bis Wabern und ein FAQ mit sieben häufigen Fragen. |  |
 | So 06.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-071.jpg" width="90"><br>[CD-071](prompts.md#cd-071) Zahlen: Accessibility und SEO | Die Werte stammen aus einem Lab-Test von codayweb.de mit PageSpeed vom 17.07.2026. Kostenloser Check: Link in Bio. |  |
@@ -201,7 +198,7 @@ Zum Freigeben die ID in `posting/geprueft.txt` eintragen.
 
 ## Leere Slots
 
-176 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-30 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
+179 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-30 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
 
 ## Nicht eingeplant
 

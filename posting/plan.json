@@ -1,8 +1,8 @@
 {
  "start": "2026-11-02",
- "heute": "2026-12-04",
- "lauf": "2026-12-04T05:40:28",
- "voriger_lauf": "2026-12-03T05:42:27",
+ "heute": "2026-12-05",
+ "lauf": "2026-12-05T05:41:08",
+ "voriger_lauf": "2026-12-04T05:40:28",
  "firmen": {
   "coday": {
    "eintraege": [
@@ -394,7 +394,7 @@
      ],
      "titel": "Schnelle Shops",
      "sticker": false,
-     "quelle": "auffueller",
+     "quelle": "log",
      "wartet": []
     },
     {
@@ -408,7 +408,7 @@
      ],
      "titel": "Batherm Haustechnik: Startseite",
      "sticker": false,
-     "quelle": "showcase",
+     "quelle": "log",
      "wartet": [],
      "variante": 1,
      "website": "batherm"
@@ -428,7 +428,7 @@
      ],
      "titel": "Vor den Feiertagen",
      "sticker": false,
-     "quelle": "auffueller",
+     "quelle": "log",
      "wartet": []
     },
     {
@@ -4114,6 +4114,21 @@
      "datum": "2027-04-03",
      "art": "feed3",
      "uhrzeit": "18:30"
+    },
+    {
+     "datum": "2027-04-04",
+     "art": "feed2",
+     "uhrzeit": "14:00"
+    },
+    {
+     "datum": "2027-04-04",
+     "art": "feed",
+     "uhrzeit": "10:00"
+    },
+    {
+     "datum": "2027-04-04",
+     "art": "feed3",
+     "uhrzeit": "18:30"
     }
    ],
    "neuaufnahme": [],
@@ -4159,7 +4174,7 @@
   "bad-energie": {
    "eintraege": [
     {
-     "datum": "2026-12-05",
+     "datum": "2026-12-06",
      "art": "feed",
      "post": "BE-117",
      "nr": 1,
@@ -4173,7 +4188,7 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-05",
+     "datum": "2026-12-06",
      "art": "story",
      "post": "BE-065",
      "nr": 1,
@@ -4187,7 +4202,7 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-06",
+     "datum": "2026-12-07",
      "art": "feed",
      "post": "BE-005",
      "nr": 1,
@@ -4201,7 +4216,7 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-06",
+     "datum": "2026-12-07",
      "art": "story",
      "post": "BE-123",
      "nr": 1,
@@ -4215,7 +4230,7 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-07",
+     "datum": "2026-12-08",
      "art": "feed",
      "post": "BE-007",
      "nr": 1,
@@ -4229,7 +4244,7 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-07",
+     "datum": "2026-12-08",
      "art": "story",
      "post": "BE-124",
      "nr": 1,
@@ -4240,34 +4255,6 @@
      "titel": "Story: Bad aus einer Hand",
      "sticker": false,
      "quelle": "zu BE-007",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-08",
-     "art": "feed",
-     "post": "BE-014",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "BE-014"
-     ],
-     "titel": "Raumklima",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-08",
-     "art": "story",
-     "post": "BE-066",
-     "nr": 1,
-     "typ": "story",
-     "ids": [
-      "BE-066"
-     ],
-     "titel": "Story-Umfrage: Wanne oder Dusche",
-     "sticker": true,
-     "quelle": "auffueller",
      "wartet": []
     },
     {
@@ -4285,7 +4272,35 @@
      "wartet": []
     },
     {
+     "datum": "2026-12-09",
+     "art": "story",
+     "post": "BE-066",
+     "nr": 1,
+     "typ": "story",
+     "ids": [
+      "BE-066"
+     ],
+     "titel": "Story-Umfrage: Wanne oder Dusche",
+     "sticker": true,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
      "datum": "2026-12-10",
+     "art": "feed",
+     "post": "BE-014",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "BE-014"
+     ],
+     "titel": "Raumklima",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-11",
      "art": "feed",
      "post": "BE-049",
      "nr": 1,
@@ -4299,7 +4314,7 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-11",
+     "datum": "2026-12-12",
      "art": "feed",
      "post": "BE-054",
      "nr": 1,
@@ -4313,7 +4328,7 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-11",
+     "datum": "2026-12-12",
      "art": "story",
      "post": "BE-067",
      "nr": 1,
@@ -4327,7 +4342,7 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-12",
+     "datum": "2026-12-13",
      "art": "feed",
      "post": "BE-001",
      "nr": 1,
@@ -4343,7 +4358,7 @@
      ]
     },
     {
-     "datum": "2026-12-12",
+     "datum": "2026-12-13",
      "art": "story",
      "post": "BE-120",
      "nr": 1,
@@ -4356,38 +4371,6 @@
      "quelle": "zu BE-001",
      "wartet": [
       "BE-120"
-     ]
-    },
-    {
-     "datum": "2026-12-13",
-     "art": "feed",
-     "post": "BE-003",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "BE-003"
-     ],
-     "titel": "Heizungsförderung",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": [
-      "BE-003"
-     ]
-    },
-    {
-     "datum": "2026-12-13",
-     "art": "story",
-     "post": "BE-121",
-     "nr": 1,
-     "typ": "story",
-     "ids": [
-      "BE-121"
-     ],
-     "titel": "Story: Heizungsförderung",
-     "sticker": false,
-     "quelle": "zu BE-003",
-     "wartet": [
-      "BE-121"
      ]
     },
     {
@@ -4405,7 +4388,21 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-14",
+     "datum": "2026-12-15",
+     "art": "feed",
+     "post": "BE-118",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "BE-118"
+     ],
+     "titel": "Heizung bei Abwesenheit",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-15",
      "art": "story",
      "post": "BE-068",
      "nr": 1,
@@ -4419,20 +4416,6 @@
      "wartet": [
       "BE-068"
      ]
-    },
-    {
-     "datum": "2026-12-15",
-     "art": "feed",
-     "post": "BE-118",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "BE-118"
-     ],
-     "titel": "Heizung bei Abwesenheit",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
     },
     {
      "datum": "2026-12-16",
@@ -4469,33 +4452,33 @@
     {
      "datum": "2026-12-17",
      "art": "feed",
-     "post": "BE-016",
+     "post": "BE-003",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "BE-016"
+      "BE-003"
      ],
-     "titel": "Ausbildung",
+     "titel": "Heizungsförderung",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": [
-      "BE-016"
+      "BE-003"
      ]
     },
     {
      "datum": "2026-12-17",
      "art": "story",
-     "post": "BE-126",
+     "post": "BE-121",
      "nr": 1,
      "typ": "story",
      "ids": [
-      "BE-126"
+      "BE-121"
      ],
-     "titel": "Story: Ausbildung",
+     "titel": "Story: Heizungsförderung",
      "sticker": false,
-     "quelle": "zu BE-016",
+     "quelle": "zu BE-003",
      "wartet": [
-      "BE-126"
+      "BE-121"
      ]
     },
     {
@@ -4531,6 +4514,38 @@
     {
      "datum": "2026-12-19",
      "art": "feed",
+     "post": "BE-016",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "BE-016"
+     ],
+     "titel": "Ausbildung",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": [
+      "BE-016"
+     ]
+    },
+    {
+     "datum": "2026-12-19",
+     "art": "story",
+     "post": "BE-126",
+     "nr": 1,
+     "typ": "story",
+     "ids": [
+      "BE-126"
+     ],
+     "titel": "Story: Ausbildung",
+     "sticker": false,
+     "quelle": "zu BE-016",
+     "wartet": [
+      "BE-126"
+     ]
+    },
+    {
+     "datum": "2026-12-20",
+     "art": "feed",
      "post": "BE-055",
      "nr": 1,
      "typ": "bild",
@@ -4538,20 +4553,6 @@
       "BE-055"
      ],
      "titel": "Weiches Wasser",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-20",
-     "art": "feed",
-     "post": "BE-058",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "BE-058"
-     ],
-     "titel": "Meisterbetrieb aus Wetzlar",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": []
@@ -4795,13 +4796,13 @@
     {
      "datum": "2027-01-02",
      "art": "feed",
-     "post": "BE-060",
+     "post": "BE-058",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "BE-060"
+      "BE-058"
      ],
-     "titel": "Objekt- und Anlagenbau",
+     "titel": "Meisterbetrieb aus Wetzlar",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": []
@@ -4823,13 +4824,13 @@
     {
      "datum": "2027-01-03",
      "art": "feed",
-     "post": "BE-097",
+     "post": "BE-060",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "BE-097"
+      "BE-060"
      ],
-     "titel": "Vom 70er-Jahre-Bad zum Wohlfühlbad",
+     "titel": "Objekt- und Anlagenbau",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": []
@@ -4853,13 +4854,13 @@
     {
      "datum": "2027-01-05",
      "art": "feed",
-     "post": "BE-110",
+     "post": "BE-097",
      "nr": 1,
      "typ": "bild",
      "ids": [
-      "BE-110"
+      "BE-097"
      ],
-     "titel": "Fachbetrieb in Wetzlar und Umgebung",
+     "titel": "Vom 70er-Jahre-Bad zum Wohlfühlbad",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": []
@@ -4925,6 +4926,20 @@
     {
      "datum": "2027-01-09",
      "art": "feed",
+     "post": "BE-110",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "BE-110"
+     ],
+     "titel": "Fachbetrieb in Wetzlar und Umgebung",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2027-01-10",
+     "art": "feed",
      "post": "BE-004",
      "nr": 1,
      "typ": "bild",
@@ -4939,7 +4954,7 @@
      ]
     },
     {
-     "datum": "2027-01-10",
+     "datum": "2027-01-11",
      "art": "feed",
      "post": "BE-006",
      "nr": 1,
@@ -4953,20 +4968,6 @@
      "wartet": [
       "BE-006"
      ]
-    },
-    {
-     "datum": "2027-01-11",
-     "art": "feed",
-     "post": "BE-008",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "BE-008"
-     ],
-     "titel": "3D-Badplaner",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
     },
     {
      "datum": "2027-01-11",
@@ -4987,6 +4988,20 @@
     {
      "datum": "2027-01-12",
      "art": "feed",
+     "post": "BE-008",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "BE-008"
+     ],
+     "titel": "3D-Badplaner",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2027-01-13",
+     "art": "feed",
      "post": "BE-056",
      "nr": 1,
      "typ": "bild",
@@ -4999,7 +5014,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-01-13",
+     "datum": "2027-01-14",
      "art": "feed",
      "post": "BE-017",
      "nr": 1,
@@ -5015,7 +5030,7 @@
      ]
     },
     {
-     "datum": "2027-01-14",
+     "datum": "2027-01-15",
      "art": "feed",
      "post": "BE-086",
      "nr": 1,
@@ -5024,20 +5039,6 @@
       "BE-086"
      ],
      "titel": "Laub weg, Wärmepumpe frei",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2027-01-15",
-     "art": "feed",
-     "post": "BE-101",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "BE-101"
-     ],
-     "titel": "Photovoltaik auf dem eigenen Dach",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": []
@@ -5077,6 +5078,20 @@
     {
      "datum": "2027-01-18",
      "art": "feed",
+     "post": "BE-101",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "BE-101"
+     ],
+     "titel": "Photovoltaik auf dem eigenen Dach",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2027-01-19",
+     "art": "feed",
      "post": "BE-059",
      "nr": 1,
      "typ": "bild",
@@ -5089,7 +5104,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-01-19",
+     "datum": "2027-01-20",
      "art": "feed",
      "post": "BE-106",
      "nr": 1,
@@ -5103,7 +5118,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-01-20",
+     "datum": "2027-01-21",
      "art": "feed",
      "post": "BE-K2",
      "nr": 1,
@@ -5128,22 +5143,6 @@
       "BE-032",
       "BE-033",
       "BE-034"
-     ]
-    },
-    {
-     "datum": "2027-01-21",
-     "art": "feed",
-     "post": "BE-010",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "BE-010"
-     ],
-     "titel": "Zuschuss der Pflegekasse",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": [
-      "BE-010"
      ]
     },
     {
@@ -5177,6 +5176,22 @@
     {
      "datum": "2027-01-23",
      "art": "feed",
+     "post": "BE-010",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "BE-010"
+     ],
+     "titel": "Zuschuss der Pflegekasse",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": [
+      "BE-010"
+     ]
+    },
+    {
+     "datum": "2027-01-24",
+     "art": "feed",
      "post": "BE-012",
      "nr": 1,
      "typ": "bild",
@@ -5189,7 +5204,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-01-24",
+     "datum": "2027-01-25",
      "art": "feed",
      "post": "BE-009",
      "nr": 1,
@@ -5203,7 +5218,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-01-24",
+     "datum": "2027-01-25",
      "art": "story",
      "post": "BE-125",
      "nr": 1,
@@ -5217,7 +5232,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-01-25",
+     "datum": "2027-01-26",
      "art": "feed",
      "post": "BE-102",
      "nr": 1,
@@ -5231,7 +5246,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-01-26",
+     "datum": "2027-01-27",
      "art": "feed",
      "post": "BE-112",
      "nr": 1,
@@ -5247,7 +5262,7 @@
      ]
     },
     {
-     "datum": "2027-01-27",
+     "datum": "2027-01-28",
      "art": "feed",
      "post": "BE-087",
      "nr": 1,
@@ -5261,7 +5276,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-01-28",
+     "datum": "2027-01-29",
      "art": "feed",
      "post": "BE-103",
      "nr": 1,
@@ -5275,7 +5290,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-01-29",
+     "datum": "2027-01-30",
      "art": "feed",
      "post": "BE-113",
      "nr": 1,
@@ -5289,7 +5304,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-01-30",
+     "datum": "2027-01-31",
      "art": "feed",
      "post": "BE-115",
      "nr": 1,
@@ -5303,7 +5318,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-01-31",
+     "datum": "2027-02-01",
      "art": "feed",
      "post": "BE-K3",
      "nr": 1,
@@ -5331,7 +5346,7 @@
      ]
     },
     {
-     "datum": "2027-02-01",
+     "datum": "2027-02-02",
      "art": "feed",
      "post": "BE-042",
      "nr": 1,
@@ -5345,7 +5360,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-02-02",
+     "datum": "2027-02-03",
      "art": "feed",
      "post": "BE-011",
      "nr": 1,
@@ -5359,7 +5374,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-02-03",
+     "datum": "2027-02-04",
      "art": "feed",
      "post": "BE-088",
      "nr": 1,
@@ -5373,7 +5388,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-02-04",
+     "datum": "2027-02-05",
      "art": "feed",
      "post": "BE-K4",
      "nr": 1,
@@ -5393,7 +5408,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-02-05",
+     "datum": "2027-02-06",
      "art": "feed",
      "post": "BE-044",
      "nr": 1,
@@ -5407,7 +5422,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-02-06",
+     "datum": "2027-02-07",
      "art": "feed",
      "post": "BE-050",
      "nr": 1,
@@ -5421,7 +5436,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-02-07",
+     "datum": "2027-02-08",
      "art": "feed",
      "post": "BE-098",
      "nr": 1,
@@ -5435,7 +5450,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-02-08",
+     "datum": "2027-02-09",
      "art": "feed",
      "post": "BE-045",
      "nr": 1,
@@ -5449,7 +5464,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-02-09",
+     "datum": "2027-02-10",
      "art": "feed",
      "post": "BE-051",
      "nr": 1,
@@ -5463,7 +5478,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-02-10",
+     "datum": "2027-02-11",
      "art": "feed",
      "post": "BE-046",
      "nr": 1,
@@ -5477,7 +5492,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-02-11",
+     "datum": "2027-02-12",
      "art": "feed",
      "post": "BE-052",
      "nr": 1,
@@ -5491,7 +5506,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-02-12",
+     "datum": "2027-02-13",
      "art": "feed",
      "post": "BE-047",
      "nr": 1,
@@ -5505,7 +5520,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-02-13",
+     "datum": "2027-02-14",
      "art": "feed",
      "post": "BE-053",
      "nr": 1,
@@ -5519,7 +5534,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-02-14",
+     "datum": "2027-02-15",
      "art": "feed",
      "post": "BE-057",
      "nr": 1,
@@ -5533,7 +5548,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-02-15",
+     "datum": "2027-02-16",
      "art": "feed",
      "post": "BE-085",
      "nr": 1,
@@ -5547,7 +5562,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-02-16",
+     "datum": "2027-02-17",
      "art": "feed",
      "post": "BE-092",
      "nr": 1,
@@ -5561,7 +5576,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-02-17",
+     "datum": "2027-02-18",
      "art": "feed",
      "post": "BE-091",
      "nr": 1,
@@ -5570,20 +5585,6 @@
       "BE-091"
      ],
      "titel": "Heizkurve einstellen",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2027-02-18",
-     "art": "feed",
-     "post": "BE-093",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "BE-093"
-     ],
-     "titel": "Bad für jede Lebensphase",
      "sticker": false,
      "quelle": "auffueller",
      "wartet": []
@@ -5605,6 +5606,20 @@
     {
      "datum": "2027-02-20",
      "art": "feed",
+     "post": "BE-093",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "BE-093"
+     ],
+     "titel": "Bad für jede Lebensphase",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2027-02-21",
+     "art": "feed",
      "post": "BE-095",
      "nr": 1,
      "typ": "bild",
@@ -5617,7 +5632,7 @@
      "wartet": []
     },
     {
-     "datum": "2027-02-21",
+     "datum": "2027-02-22",
      "art": "feed",
      "post": "BE-096",
      "nr": 1,
@@ -5645,7 +5660,7 @@
   "tezgel": {
    "eintraege": [
     {
-     "datum": "2026-12-05",
+     "datum": "2026-12-06",
      "art": "feed",
      "post": "TZ-005",
      "nr": 1,
@@ -5659,7 +5674,7 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-05",
+     "datum": "2026-12-06",
      "art": "story",
      "post": "TZ-065",
      "nr": 1,
@@ -5673,7 +5688,7 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-06",
+     "datum": "2026-12-07",
      "art": "feed",
      "post": "TZ-007",
      "nr": 1,
@@ -5687,7 +5702,7 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-07",
+     "datum": "2026-12-08",
      "art": "feed",
      "post": "TZ-045",
      "nr": 1,
@@ -5697,34 +5712,6 @@
      ],
      "titel": "Treppe innen",
      "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-08",
-     "art": "feed",
-     "post": "TZ-047",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "TZ-047"
-     ],
-     "titel": "Flur und Diele",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-08",
-     "art": "story",
-     "post": "TZ-113",
-     "nr": 1,
-     "typ": "story",
-     "ids": [
-      "TZ-113"
-     ],
-     "titel": "Frage: Was stört Sie am Bad",
-     "sticker": true,
      "quelle": "auffueller",
      "wartet": []
     },
@@ -5743,7 +5730,35 @@
      "wartet": []
     },
     {
+     "datum": "2026-12-09",
+     "art": "story",
+     "post": "TZ-113",
+     "nr": 1,
+     "typ": "story",
+     "ids": [
+      "TZ-113"
+     ],
+     "titel": "Frage: Was stört Sie am Bad",
+     "sticker": true,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
      "datum": "2026-12-10",
+     "art": "feed",
+     "post": "TZ-047",
+     "nr": 1,
+     "typ": "bild",
+     "ids": [
+      "TZ-047"
+     ],
+     "titel": "Flur und Diele",
+     "sticker": false,
+     "quelle": "auffueller",
+     "wartet": []
+    },
+    {
+     "datum": "2026-12-11",
      "art": "feed",
      "post": "TZ-053",
      "nr": 1,
@@ -5757,7 +5772,7 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-11",
+     "datum": "2026-12-12",
      "art": "feed",
      "post": "TZ-062",
      "nr": 1,
@@ -5771,7 +5786,7 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-11",
+     "datum": "2026-12-12",
      "art": "story",
      "post": "TZ-114",
      "nr": 1,
@@ -5783,22 +5798,6 @@
      "sticker": true,
      "quelle": "auffueller",
      "wartet": []
-    },
-    {
-     "datum": "2026-12-12",
-     "art": "feed",
-     "post": "TZ-018",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "TZ-018"
-     ],
-     "titel": "Handwerkerbonus 2026",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": [
-      "TZ-018"
-     ]
     },
     {
      "datum": "2026-12-13",
@@ -5847,22 +5846,6 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-14",
-     "art": "story",
-     "post": "TZ-066",
-     "nr": 1,
-     "typ": "story",
-     "ids": [
-      "TZ-066"
-     ],
-     "titel": "Umfrage: Fugenfarbe",
-     "sticker": true,
-     "quelle": "auffueller",
-     "wartet": [
-      "TZ-066"
-     ]
-    },
-    {
      "datum": "2026-12-15",
      "art": "feed",
      "post": "TZ-002",
@@ -5907,6 +5890,22 @@
      "sticker": false,
      "quelle": "plan",
      "wartet": []
+    },
+    {
+     "datum": "2026-12-16",
+     "art": "story",
+     "post": "TZ-066",
+     "nr": 1,
+     "typ": "story",
+     "ids": [
+      "TZ-066"
+     ],
+     "titel": "Umfrage: Fugenfarbe",
+     "sticker": true,
+     "quelle": "auffueller",
+     "wartet": [
+      "TZ-066"
+     ]
     },
     {
      "datum": "2026-12-17",
@@ -5955,22 +5954,6 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-18",
-     "art": "story",
-     "post": "TZ-067",
-     "nr": 1,
-     "typ": "story",
-     "ids": [
-      "TZ-067"
-     ],
-     "titel": "Termin vor Ort (Story)",
-     "sticker": true,
-     "quelle": "auffueller",
-     "wartet": [
-      "TZ-067"
-     ]
-    },
-    {
      "datum": "2026-12-19",
      "art": "feed",
      "post": "TZ-006",
@@ -5984,6 +5967,22 @@
      "quelle": "auffueller",
      "wartet": [
       "TZ-006"
+     ]
+    },
+    {
+     "datum": "2026-12-19",
+     "art": "story",
+     "post": "TZ-067",
+     "nr": 1,
+     "typ": "story",
+     "ids": [
+      "TZ-067"
+     ],
+     "titel": "Termin vor Ort (Story)",
+     "sticker": true,
+     "quelle": "auffueller",
+     "wartet": [
+      "TZ-067"
      ]
     },
     {
@@ -7121,6 +7120,14 @@
    ],
    "monatslimit": {},
    "wartet_ohne_termin": [
+    {
+     "post": "TZ-018",
+     "titel": "Handwerkerbonus 2026",
+     "ids": [
+      "TZ-018"
+     ],
+     "bis": "2026-12-12"
+    },
     {
      "post": "TZ-119",
      "titel": "Handwerkerbonus: Zahlungszeitpunkt",
