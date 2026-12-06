@@ -1,15 +1,12 @@
 # Tagesplan Coday
 
-Stand 05.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
+Stand 06.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
 
 ⚠️ Wartet auf Freigabe (Gründe unten): Der Termin ist vorläufig. Der Post geht erst raus, wenn seine ID in `posting/geprueft.txt` steht, und rückt bis dahin jeden Tag nach.  
 ✋ Story mit Sticker (Umfrage, Quiz, Link): Metricool erinnert in der App, der Sticker kommt von Hand dazu.
 
 | Datum | Feed-Post | Text | Story |
 | --- | --- | --- | --- |
-| So 06.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-074.jpg" width="90"><br>[CD-074](prompts.md#cd-074) Humor: kein Menü | Tag jemanden 😄 Kostenloser Check: Link in Bio. |  |
-| So 06.12.2026 (2. Post) | 🎬 CD-W010 AKAN Dienstleistung: Startseite ([Case Study](https://www.codayweb.de/de/work/akan), Textvariante 1) | Neue Website für AKAN Dienstleistung aus Gudensberg Für die inhabergeführte Gebäudereinigung habe ich 27 Seiten gebaut: sechs Leistungsseiten, zwölf Standortseiten von Gudensberg bis Wabern und ein FAQ mit sieben häufigen Fragen. |  |
-| So 06.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-071.jpg" width="90"><br>[CD-071](prompts.md#cd-071) Zahlen: Accessibility und SEO | Die Werte stammen aus einem Lab-Test von codayweb.de mit PageSpeed vom 17.07.2026. Kostenloser Check: Link in Bio. |  |
 | Mo 07.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-050.jpg" width="90"><br>[CD-050](prompts.md#cd-050) Schnelle Shops | Ich baue E-Commerce ohne Plugin-Ballast. Kostenloser Check: Link in Bio. |  |
 | Mo 07.12.2026 (2. Post) | 🎬 CD-W013 Batherm Haustechnik: Startseite ([Case Study](https://www.codayweb.de/de/work/batherm), Textvariante 1) | Neue Website für Batherm Haustechnik aus Wetzlar Die alte Website war eine Visitenkarte ohne Funktion. Jetzt buchen Kunden ihre kostenlose Fachberatung online in einem eingebundenen Kalender, und für Notfälle gibt es eine eigene Seite. |  |
 | Mo 07.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-088.jpg" width="90"><br>[CD-088](prompts.md#cd-088) Vor den Feiertagen (Karussell, 5 Bilder) | Speichern für die Woche vor dem Urlaub: drei kurze Punkte, damit deine Website ruhig durch die Feiertage kommt. Wenn du lieber prüfen lässt: Schreib CHECK per DM. |  |
@@ -198,7 +195,7 @@ Zum Freigeben die ID in `posting/geprueft.txt` eintragen.
 
 ## Leere Slots
 
-179 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-30 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
+182 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-30 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
 
 ## Nicht eingeplant
 
