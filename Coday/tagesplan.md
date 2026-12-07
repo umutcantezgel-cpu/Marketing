@@ -1,15 +1,12 @@
 # Tagesplan Coday
 
-Stand 06.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
+Stand 07.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
 
 ⚠️ Wartet auf Freigabe (Gründe unten): Der Termin ist vorläufig. Der Post geht erst raus, wenn seine ID in `posting/geprueft.txt` steht, und rückt bis dahin jeden Tag nach.  
 ✋ Story mit Sticker (Umfrage, Quiz, Link): Metricool erinnert in der App, der Sticker kommt von Hand dazu.
 
 | Datum | Feed-Post | Text | Story |
 | --- | --- | --- | --- |
-| Mo 07.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-050.jpg" width="90"><br>[CD-050](prompts.md#cd-050) Schnelle Shops | Ich baue E-Commerce ohne Plugin-Ballast. Kostenloser Check: Link in Bio. |  |
-| Mo 07.12.2026 (2. Post) | 🎬 CD-W013 Batherm Haustechnik: Startseite ([Case Study](https://www.codayweb.de/de/work/batherm), Textvariante 1) | Neue Website für Batherm Haustechnik aus Wetzlar Die alte Website war eine Visitenkarte ohne Funktion. Jetzt buchen Kunden ihre kostenlose Fachberatung online in einem eingebundenen Kalender, und für Notfälle gibt es eine eigene Seite. |  |
-| Mo 07.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-088.jpg" width="90"><br>[CD-088](prompts.md#cd-088) Vor den Feiertagen (Karussell, 5 Bilder) | Speichern für die Woche vor dem Urlaub: drei kurze Punkte, damit deine Website ruhig durch die Feiertage kommt. Wenn du lieber prüfen lässt: Schreib CHECK per DM. |  |
 | Di 08.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-056.jpg" width="90"><br>[CD-056](prompts.md#cd-056) Website von 2015? | Ich mache deinen Relaunch zum Festpreis. Kostenloser Check: Link in Bio. (KI-generiertes Symbolbild) |  |
 | Di 08.12.2026 (2. Post) | 🎬 CD-W016 Schlüssel Schmiede Wetzlar: Startseite ([Case Study](https://www.codayweb.de/de/work/schluesseldienst-wetzlar), Textvariante 1) | Neue Website für die Schlüssel Schmiede Wetzlar Ein Schlüsseldienst muss sofort Vertrauen aufbauen. Deshalb stehen Festpreise ab 99 € prominent auf der Seite, dazu echte Fotos vom Ladengeschäft und vom Einsatzfahrzeug. |  |
 | Di 08.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-017.jpg" width="90"><br>[CD-017](prompts.md#cd-017) Handwerk | Termin für Aufmaß oder Beratung direkt online buchen, so wie bei Batherm in Wetzlar. (KI-generiertes Symbolbild) |  |
@@ -195,7 +192,7 @@ Zum Freigeben die ID in `posting/geprueft.txt` eintragen.
 
 ## Leere Slots
 
-182 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-30 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
+185 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-30 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
 
 ## Nicht eingeplant
 
@@ -217,6 +214,7 @@ Zum Freigeben die ID in `posting/geprueft.txt` eintragen.
 | CD-016 | Gastro | Arena-Bild: ohne schriftliche Freigabe von Arena nicht für Werbung nutzen |
 | CD-K1 | PHP-Version prüfen | Arena-Bild: ohne schriftliche Freigabe von Arena nicht für Werbung nutzen |
 | CD-K2 | GEO in 5 Slides | Arena-Bild: ohne schriftliche Freigabe von Arena nicht für Werbung nutzen |
+| CD-074 | Humor: kein Menü | auf gmb nicht veröffentlicht, auf facebook, instagram schon: nicht neu eingeplant |
 | CD-077 | Story: PHP-Update | Stories aus |
 | CD-079 | Story: Wie schnell? | Stories aus |
 | CD-080 | Story: ChatGPT-Frage (Umfrage) | Stories aus |
