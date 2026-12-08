@@ -200,3 +200,15 @@ zeit;schluessel;datum;status;metricool_id;bemerkung
 2026-12-07T05:41:14;coday|feed2|CD-W019|1|facebook;2026-12-09;geplant;6b1646f5171fd13e2f6a9013;
 2026-12-07T05:41:22;coday|feed3|CD-068|1|instagram;2026-12-09;geplant;6b1646fa171fd13e2f6a947a;
 2026-12-07T05:41:26;coday|feed3|CD-068|1|facebook;2026-12-09;geplant;6b164702a5bed0ae3e3e4ca7;
+2026-12-08T05:39:26;coday|feed|CD-050|1|facebook;2026-12-07;veroeffentlicht;6b13a3c4440ea31429645256;
+2026-12-08T05:39:26;coday|feed|CD-050|1|instagram;2026-12-07;veroeffentlicht;6b13a3be7dfe7571aa308617;
+2026-12-08T05:39:26;coday|feed2|CD-W013|1|facebook;2026-12-07;veroeffentlicht;6b13a3daa9e9f3efc00567d9;
+2026-12-08T05:39:26;coday|feed2|CD-W013|1|instagram;2026-12-07;veroeffentlicht;6b13a3d1eaa13026b641c58c;
+2026-12-08T05:39:26;coday|feed3|CD-K4|1|facebook;2026-12-07;veroeffentlicht;6b13a3ef791eaf0af255a338;
+2026-12-08T05:39:26;coday|feed3|CD-K4|1|instagram;2026-12-07;veroeffentlicht;6b13a3e4553e4aa09cf00a9c;
+2026-12-08T05:39:45;coday|feed|CD-059|1|instagram;2026-12-10;geplant;6b17981fee2d0d488213dd97;
+2026-12-08T05:39:55;coday|feed|CD-059|1|facebook;2026-12-10;geplant;6b179826e9a01f6c1ca1db2e;
+2026-12-08T05:40:02;coday|feed2|CD-W022|1|instagram;2026-12-10;geplant;6b17982ce9a01f6c1ca1def0;
+2026-12-08T05:40:09;coday|feed2|CD-W022|1|facebook;2026-12-10;geplant;6b17983294f7f1d40f7277e0;
+2026-12-08T05:40:14;coday|feed3|CD-066|1|instagram;2026-12-10;geplant;6b1798397206e7ff62088766;
+2026-12-08T05:40:18;coday|feed3|CD-066|1|facebook;2026-12-10;geplant;6b17983e7206e7ff62088b3f;
