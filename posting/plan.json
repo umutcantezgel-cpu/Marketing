@@ -1,7 +1,7 @@
 {
  "start": "2026-11-02",
  "heute": "2026-12-08",
- "lauf": "2026-12-08T05:40:18",
+ "lauf": "2026-12-08T07:32:03",
  "voriger_lauf": "2026-12-07T05:41:26",
  "firmen": {
   "coday": {
@@ -580,18 +580,18 @@
     {
      "datum": "2026-12-11",
      "art": "feed2",
-     "post": "CD-W025",
+     "post": "CD-W028",
      "nr": 1,
      "typ": "video",
      "ids": [
-      "CD-W025"
+      "CD-W028"
      ],
-     "titel": "Nur – Islamic Lifestyle Manufaktur: Startseite",
+     "titel": "Memo BauT: Startseite",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "ay-nur"
+     "website": "memobaut"
     },
     {
      "datum": "2026-12-11",
@@ -624,18 +624,18 @@
     {
      "datum": "2026-12-12",
      "art": "feed2",
-     "post": "CD-W028",
+     "post": "CD-W002",
      "nr": 1,
      "typ": "video",
      "ids": [
-      "CD-W028"
+      "CD-W002"
      ],
-     "titel": "Memo BauT: Startseite",
+     "titel": "Fliesenverlegung Tezgel: Termin vereinbaren",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "memobaut"
+     "website": "fliesen-tezgel"
     },
     {
      "datum": "2026-12-12",
@@ -672,18 +672,18 @@
     {
      "datum": "2026-12-13",
      "art": "feed2",
-     "post": "CD-W002",
+     "post": "CD-W005",
      "nr": 1,
      "typ": "video",
      "ids": [
-      "CD-W002"
+      "CD-W005"
      ],
-     "titel": "Fliesenverlegung Tezgel: Termin vereinbaren",
+     "titel": "Rêve Pur: Terminanfrage",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "fliesen-tezgel"
+     "website": "reve-pur"
     },
     {
      "datum": "2026-12-13",
@@ -716,18 +716,18 @@
     {
      "datum": "2026-12-14",
      "art": "feed2",
-     "post": "CD-W005",
+     "post": "CD-W008",
      "nr": 1,
      "typ": "video",
      "ids": [
-      "CD-W005"
+      "CD-W008"
      ],
-     "titel": "Rêve Pur: Terminanfrage",
+     "titel": "Bad & Energie: Wärmepumpen-Jobs",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "reve-pur"
+     "website": "bad-energie-karriere"
     },
     {
      "datum": "2026-12-14",
@@ -760,18 +760,18 @@
     {
      "datum": "2026-12-15",
      "art": "feed2",
-     "post": "CD-W008",
+     "post": "CD-W011",
      "nr": 1,
      "typ": "video",
      "ids": [
-      "CD-W008"
+      "CD-W011"
      ],
-     "titel": "Bad & Energie: Wärmepumpen-Jobs",
+     "titel": "AKAN Dienstleistung: Leistungen",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "bad-energie-karriere"
+     "website": "akan"
     },
     {
      "datum": "2026-12-15",
@@ -804,18 +804,18 @@
     {
      "datum": "2026-12-16",
      "art": "feed2",
-     "post": "CD-W011",
+     "post": "CD-W014",
      "nr": 1,
      "typ": "video",
      "ids": [
-      "CD-W011"
+      "CD-W014"
      ],
-     "titel": "AKAN Dienstleistung: Leistungen",
+     "titel": "Batherm Haustechnik: Kostenlose Erstberatung",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "akan"
+     "website": "batherm"
     },
     {
      "datum": "2026-12-16",
@@ -848,18 +848,18 @@
     {
      "datum": "2026-12-17",
      "art": "feed2",
-     "post": "CD-W014",
+     "post": "CD-W017",
      "nr": 1,
      "typ": "video",
      "ids": [
-      "CD-W014"
+      "CD-W017"
      ],
-     "titel": "Batherm Haustechnik: Kostenlose Erstberatung",
+     "titel": "Schlüssel Schmiede Wetzlar: Notdienst",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "batherm"
+     "website": "schluesseldienst-wetzlar"
     },
     {
      "datum": "2026-12-17",
@@ -892,18 +892,18 @@
     {
      "datum": "2026-12-18",
      "art": "feed2",
-     "post": "CD-W017",
+     "post": "CD-W020",
      "nr": 1,
      "typ": "video",
      "ids": [
-      "CD-W017"
+      "CD-W020"
      ],
-     "titel": "Schlüssel Schmiede Wetzlar: Notdienst",
+     "titel": "Lindener Ratsstuben: Speisekarte",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "schluesseldienst-wetzlar"
+     "website": "lindener-ratsstuben"
     },
     {
      "datum": "2026-12-18",
@@ -936,18 +936,18 @@
     {
      "datum": "2026-12-19",
      "art": "feed2",
-     "post": "CD-W020",
+     "post": "CD-W024",
      "nr": 1,
      "typ": "video",
      "ids": [
-      "CD-W020"
+      "CD-W024"
      ],
-     "titel": "Lindener Ratsstuben: Speisekarte",
+     "titel": "Talia Boutique: Journal",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "lindener-ratsstuben"
+     "website": "talia-boutique"
     },
     {
      "datum": "2026-12-19",
@@ -980,18 +980,18 @@
     {
      "datum": "2026-12-20",
      "art": "feed2",
-     "post": "CD-W024",
+     "post": "CD-W029",
      "nr": 1,
      "typ": "video",
      "ids": [
-      "CD-W024"
+      "CD-W029"
      ],
-     "titel": "Talia Boutique: Journal",
+     "titel": "Memo BauT: Leistung Landschaftsbau",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "talia-boutique"
+     "website": "memobaut"
     },
     {
      "datum": "2026-12-20",
@@ -1024,18 +1024,18 @@
     {
      "datum": "2026-12-21",
      "art": "feed2",
-     "post": "CD-W026",
+     "post": "CD-W003",
      "nr": 1,
      "typ": "video",
      "ids": [
-      "CD-W026"
+      "CD-W003"
      ],
-     "titel": "Nur – Islamic Lifestyle Manufaktur: Kollektionen",
+     "titel": "Fliesenverlegung Tezgel: Fliesen-Konfigurator",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "ay-nur"
+     "website": "fliesen-tezgel"
     },
     {
      "datum": "2026-12-21",
@@ -1068,18 +1068,18 @@
     {
      "datum": "2026-12-22",
      "art": "feed2",
-     "post": "CD-W029",
+     "post": "CD-W006",
      "nr": 1,
      "typ": "video",
      "ids": [
-      "CD-W029"
+      "CD-W006"
      ],
-     "titel": "Memo BauT: Leistung Landschaftsbau",
+     "titel": "Rêve Pur: Preise und Zeiten",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "memobaut"
+     "website": "reve-pur"
     },
     {
      "datum": "2026-12-22",
@@ -1112,18 +1112,18 @@
     {
      "datum": "2026-12-23",
      "art": "feed2",
-     "post": "CD-W003",
+     "post": "CD-W009",
      "nr": 1,
      "typ": "video",
      "ids": [
-      "CD-W003"
+      "CD-W009"
      ],
-     "titel": "Fliesenverlegung Tezgel: Fliesen-Konfigurator",
+     "titel": "Bad & Energie: Bewerbung",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "fliesen-tezgel"
+     "website": "bad-energie-karriere"
     },
     {
      "datum": "2026-12-23",
@@ -1156,18 +1156,18 @@
     {
      "datum": "2026-12-24",
      "art": "feed2",
-     "post": "CD-W006",
+     "post": "CD-W012",
      "nr": 1,
      "typ": "video",
      "ids": [
-      "CD-W006"
+      "CD-W012"
      ],
-     "titel": "Rêve Pur: Preise und Zeiten",
+     "titel": "AKAN Dienstleistung: Referenzen (Vorher/Nachher)",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "reve-pur"
+     "website": "akan"
     },
     {
      "datum": "2026-12-24",
@@ -1200,18 +1200,18 @@
     {
      "datum": "2026-12-25",
      "art": "feed2",
-     "post": "CD-W009",
+     "post": "CD-W015",
      "nr": 1,
      "typ": "video",
      "ids": [
-      "CD-W009"
+      "CD-W015"
      ],
-     "titel": "Bad & Energie: Bewerbung",
+     "titel": "Batherm Haustechnik: Notdienst",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "bad-energie-karriere"
+     "website": "batherm"
     },
     {
      "datum": "2026-12-25",
@@ -1244,18 +1244,18 @@
     {
      "datum": "2026-12-26",
      "art": "feed2",
-     "post": "CD-W012",
+     "post": "CD-W018",
      "nr": 1,
      "typ": "video",
      "ids": [
-      "CD-W012"
+      "CD-W018"
      ],
-     "titel": "AKAN Dienstleistung: Referenzen (Vorher/Nachher)",
+     "titel": "Schlüssel Schmiede Wetzlar: Stadtteilseite Altstadt",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "akan"
+     "website": "schluesseldienst-wetzlar"
     },
     {
      "datum": "2026-12-26",
@@ -1288,18 +1288,18 @@
     {
      "datum": "2026-12-27",
      "art": "feed2",
-     "post": "CD-W015",
+     "post": "CD-W021",
      "nr": 1,
      "typ": "video",
      "ids": [
-      "CD-W015"
+      "CD-W021"
      ],
-     "titel": "Batherm Haustechnik: Notdienst",
+     "titel": "Lindener Ratsstuben: Tisch reservieren",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "batherm"
+     "website": "lindener-ratsstuben"
     },
     {
      "datum": "2026-12-27",
@@ -1332,18 +1332,18 @@
     {
      "datum": "2026-12-28",
      "art": "feed2",
-     "post": "CD-W018",
+     "post": "CD-W030",
      "nr": 1,
      "typ": "video",
      "ids": [
-      "CD-W018"
+      "CD-W030"
      ],
-     "titel": "Schlüssel Schmiede Wetzlar: Stadtteilseite Altstadt",
+     "titel": "Memo BauT: Standort Aßlar-Werdorf",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "schluesseldienst-wetzlar"
+     "website": "memobaut"
     },
     {
      "datum": "2026-12-28",
@@ -1362,36 +1362,6 @@
     {
      "datum": "2026-12-29",
      "art": "feed",
-     "post": "CD-104",
-     "nr": 1,
-     "typ": "bild",
-     "ids": [
-      "CD-104"
-     ],
-     "titel": "Praxis: gut lesbar für alle",
-     "sticker": false,
-     "quelle": "auffueller",
-     "wartet": []
-    },
-    {
-     "datum": "2026-12-29",
-     "art": "feed2",
-     "post": "CD-W021",
-     "nr": 1,
-     "typ": "video",
-     "ids": [
-      "CD-W021"
-     ],
-     "titel": "Lindener Ratsstuben: Tisch reservieren",
-     "sticker": false,
-     "quelle": "showcase",
-     "wartet": [],
-     "variante": 1,
-     "website": "lindener-ratsstuben"
-    },
-    {
-     "datum": "2026-12-29",
-     "art": "feed3",
      "post": "CD-106",
      "nr": 1,
      "typ": "bild",
@@ -1404,36 +1374,18 @@
      "wartet": []
     },
     {
-     "datum": "2026-12-30",
-     "art": "feed",
-     "post": "CD-W030",
-     "nr": 1,
-     "typ": "video",
-     "ids": [
-      "CD-W030"
-     ],
-     "titel": "Memo BauT: Standort Aßlar-Werdorf",
-     "sticker": false,
-     "quelle": "showcase",
-     "wartet": [],
-     "variante": 1,
-     "website": "memobaut"
-    },
-    {
-     "datum": "2026-12-30",
+     "datum": "2026-12-29",
      "art": "feed2",
-     "post": "CD-W027",
+     "post": "CD-104",
      "nr": 1,
-     "typ": "video",
+     "typ": "bild",
      "ids": [
-      "CD-W027"
+      "CD-104"
      ],
-     "titel": "Nur – Islamic Lifestyle Manufaktur: Gemeinden (B2B)",
+     "titel": "Praxis: gut lesbar für alle",
      "sticker": false,
-     "quelle": "showcase",
-     "wartet": [],
-     "variante": 1,
-     "website": "ay-nur"
+     "quelle": "auffueller",
+     "wartet": []
     },
     {
      "datum": "2027-01-01",
@@ -1594,22 +1546,6 @@
     {
      "datum": "2027-01-22",
      "art": "feed2",
-     "post": "CD-W025",
-     "nr": 2,
-     "typ": "video",
-     "ids": [
-      "CD-W025"
-     ],
-     "titel": "Nur – Islamic Lifestyle Manufaktur: Startseite",
-     "sticker": false,
-     "quelle": "showcase",
-     "wartet": [],
-     "variante": 2,
-     "website": "ay-nur"
-    },
-    {
-     "datum": "2027-01-23",
-     "art": "feed2",
      "post": "CD-W028",
      "nr": 2,
      "typ": "video",
@@ -1624,7 +1560,7 @@
      "website": "memobaut"
     },
     {
-     "datum": "2027-01-24",
+     "datum": "2027-01-23",
      "art": "feed2",
      "post": "CD-W002",
      "nr": 2,
@@ -1640,7 +1576,7 @@
      "website": "fliesen-tezgel"
     },
     {
-     "datum": "2027-01-25",
+     "datum": "2027-01-24",
      "art": "feed2",
      "post": "CD-W005",
      "nr": 2,
@@ -1656,7 +1592,7 @@
      "website": "reve-pur"
     },
     {
-     "datum": "2027-01-26",
+     "datum": "2027-01-25",
      "art": "feed2",
      "post": "CD-W008",
      "nr": 2,
@@ -1672,7 +1608,7 @@
      "website": "bad-energie-karriere"
     },
     {
-     "datum": "2027-01-27",
+     "datum": "2027-01-26",
      "art": "feed2",
      "post": "CD-W011",
      "nr": 2,
@@ -1688,7 +1624,7 @@
      "website": "akan"
     },
     {
-     "datum": "2027-01-28",
+     "datum": "2027-01-27",
      "art": "feed2",
      "post": "CD-W014",
      "nr": 2,
@@ -1704,7 +1640,7 @@
      "website": "batherm"
     },
     {
-     "datum": "2027-01-29",
+     "datum": "2027-01-28",
      "art": "feed2",
      "post": "CD-W017",
      "nr": 2,
@@ -1720,7 +1656,7 @@
      "website": "schluesseldienst-wetzlar"
     },
     {
-     "datum": "2027-01-30",
+     "datum": "2027-01-29",
      "art": "feed2",
      "post": "CD-W020",
      "nr": 2,
@@ -1734,6 +1670,22 @@
      "wartet": [],
      "variante": 2,
      "website": "lindener-ratsstuben"
+    },
+    {
+     "datum": "2027-01-30",
+     "art": "feed2",
+     "post": "CD-W024",
+     "nr": 2,
+     "typ": "video",
+     "ids": [
+      "CD-W024"
+     ],
+     "titel": "Talia Boutique: Journal",
+     "sticker": false,
+     "quelle": "showcase",
+     "wartet": [],
+     "variante": 2,
+     "website": "talia-boutique"
     },
     {
      "datum": "2027-01-31",
@@ -1752,18 +1704,18 @@
     {
      "datum": "2027-01-31",
      "art": "feed2",
-     "post": "CD-W024",
+     "post": "CD-W029",
      "nr": 2,
      "typ": "video",
      "ids": [
-      "CD-W024"
+      "CD-W029"
      ],
-     "titel": "Talia Boutique: Journal",
+     "titel": "Memo BauT: Leistung Landschaftsbau",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 2,
-     "website": "talia-boutique"
+     "website": "memobaut"
     },
     {
      "datum": "2027-02-01",
@@ -1782,18 +1734,18 @@
     {
      "datum": "2027-02-01",
      "art": "feed2",
-     "post": "CD-W026",
+     "post": "CD-W003",
      "nr": 2,
      "typ": "video",
      "ids": [
-      "CD-W026"
+      "CD-W003"
      ],
-     "titel": "Nur – Islamic Lifestyle Manufaktur: Kollektionen",
+     "titel": "Fliesenverlegung Tezgel: Fliesen-Konfigurator",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 2,
-     "website": "ay-nur"
+     "website": "fliesen-tezgel"
     },
     {
      "datum": "2027-02-02",
@@ -1812,18 +1764,18 @@
     {
      "datum": "2027-02-02",
      "art": "feed2",
-     "post": "CD-W029",
+     "post": "CD-W006",
      "nr": 2,
      "typ": "video",
      "ids": [
-      "CD-W029"
+      "CD-W006"
      ],
-     "titel": "Memo BauT: Leistung Landschaftsbau",
+     "titel": "Rêve Pur: Preise und Zeiten",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 2,
-     "website": "memobaut"
+     "website": "reve-pur"
     },
     {
      "datum": "2027-02-03",
@@ -1842,18 +1794,18 @@
     {
      "datum": "2027-02-03",
      "art": "feed2",
-     "post": "CD-W003",
+     "post": "CD-W009",
      "nr": 2,
      "typ": "video",
      "ids": [
-      "CD-W003"
+      "CD-W009"
      ],
-     "titel": "Fliesenverlegung Tezgel: Fliesen-Konfigurator",
+     "titel": "Bad & Energie: Bewerbung",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 2,
-     "website": "fliesen-tezgel"
+     "website": "bad-energie-karriere"
     },
     {
      "datum": "2027-02-04",
@@ -1872,18 +1824,18 @@
     {
      "datum": "2027-02-04",
      "art": "feed2",
-     "post": "CD-W006",
+     "post": "CD-W012",
      "nr": 2,
      "typ": "video",
      "ids": [
-      "CD-W006"
+      "CD-W012"
      ],
-     "titel": "Rêve Pur: Preise und Zeiten",
+     "titel": "AKAN Dienstleistung: Referenzen (Vorher/Nachher)",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 2,
-     "website": "reve-pur"
+     "website": "akan"
     },
     {
      "datum": "2027-02-05",
@@ -1902,38 +1854,6 @@
     {
      "datum": "2027-02-05",
      "art": "feed2",
-     "post": "CD-W009",
-     "nr": 2,
-     "typ": "video",
-     "ids": [
-      "CD-W009"
-     ],
-     "titel": "Bad & Energie: Bewerbung",
-     "sticker": false,
-     "quelle": "showcase",
-     "wartet": [],
-     "variante": 2,
-     "website": "bad-energie-karriere"
-    },
-    {
-     "datum": "2027-02-06",
-     "art": "feed2",
-     "post": "CD-W012",
-     "nr": 2,
-     "typ": "video",
-     "ids": [
-      "CD-W012"
-     ],
-     "titel": "AKAN Dienstleistung: Referenzen (Vorher/Nachher)",
-     "sticker": false,
-     "quelle": "showcase",
-     "wartet": [],
-     "variante": 2,
-     "website": "akan"
-    },
-    {
-     "datum": "2027-02-07",
-     "art": "feed2",
      "post": "CD-W015",
      "nr": 2,
      "typ": "video",
@@ -1948,7 +1868,7 @@
      "website": "batherm"
     },
     {
-     "datum": "2027-02-08",
+     "datum": "2027-02-06",
      "art": "feed2",
      "post": "CD-W018",
      "nr": 2,
@@ -1964,7 +1884,7 @@
      "website": "schluesseldienst-wetzlar"
     },
     {
-     "datum": "2027-02-09",
+     "datum": "2027-02-07",
      "art": "feed2",
      "post": "CD-W021",
      "nr": 2,
@@ -1980,8 +1900,8 @@
      "website": "lindener-ratsstuben"
     },
     {
-     "datum": "2027-02-10",
-     "art": "feed",
+     "datum": "2027-02-08",
+     "art": "feed2",
      "post": "CD-W030",
      "nr": 2,
      "typ": "video",
@@ -1994,22 +1914,6 @@
      "wartet": [],
      "variante": 2,
      "website": "memobaut"
-    },
-    {
-     "datum": "2027-02-10",
-     "art": "feed2",
-     "post": "CD-W027",
-     "nr": 2,
-     "typ": "video",
-     "ids": [
-      "CD-W027"
-     ],
-     "titel": "Nur – Islamic Lifestyle Manufaktur: Gemeinden (B2B)",
-     "sticker": false,
-     "quelle": "showcase",
-     "wartet": [],
-     "variante": 2,
-     "website": "ay-nur"
     },
     {
      "datum": "2027-02-25",
@@ -2226,18 +2130,18 @@
     {
      "datum": "2027-03-05",
      "art": "feed2",
-     "post": "CD-W025",
+     "post": "CD-W028",
      "nr": 3,
      "typ": "video",
      "ids": [
-      "CD-W025"
+      "CD-W028"
      ],
-     "titel": "Nur – Islamic Lifestyle Manufaktur: Startseite",
+     "titel": "Memo BauT: Startseite",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "ay-nur"
+     "website": "memobaut"
     },
     {
      "datum": "2027-03-05",
@@ -2270,18 +2174,18 @@
     {
      "datum": "2027-03-06",
      "art": "feed2",
-     "post": "CD-W028",
+     "post": "CD-W002",
      "nr": 3,
      "typ": "video",
      "ids": [
-      "CD-W028"
+      "CD-W002"
      ],
-     "titel": "Memo BauT: Startseite",
+     "titel": "Fliesenverlegung Tezgel: Termin vereinbaren",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "memobaut"
+     "website": "fliesen-tezgel"
     },
     {
      "datum": "2027-03-07",
@@ -2300,18 +2204,18 @@
     {
      "datum": "2027-03-07",
      "art": "feed2",
-     "post": "CD-W002",
+     "post": "CD-W005",
      "nr": 3,
      "typ": "video",
      "ids": [
-      "CD-W002"
+      "CD-W005"
      ],
-     "titel": "Fliesenverlegung Tezgel: Termin vereinbaren",
+     "titel": "Rêve Pur: Terminanfrage",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "fliesen-tezgel"
+     "website": "reve-pur"
     },
     {
      "datum": "2027-03-08",
@@ -2330,22 +2234,6 @@
     {
      "datum": "2027-03-08",
      "art": "feed2",
-     "post": "CD-W005",
-     "nr": 3,
-     "typ": "video",
-     "ids": [
-      "CD-W005"
-     ],
-     "titel": "Rêve Pur: Terminanfrage",
-     "sticker": false,
-     "quelle": "showcase",
-     "wartet": [],
-     "variante": 1,
-     "website": "reve-pur"
-    },
-    {
-     "datum": "2027-03-09",
-     "art": "feed2",
      "post": "CD-W008",
      "nr": 3,
      "typ": "video",
@@ -2358,6 +2246,22 @@
      "wartet": [],
      "variante": 1,
      "website": "bad-energie-karriere"
+    },
+    {
+     "datum": "2027-03-09",
+     "art": "feed2",
+     "post": "CD-W011",
+     "nr": 3,
+     "typ": "video",
+     "ids": [
+      "CD-W011"
+     ],
+     "titel": "AKAN Dienstleistung: Leistungen",
+     "sticker": false,
+     "quelle": "showcase",
+     "wartet": [],
+     "variante": 1,
+     "website": "akan"
     },
     {
      "datum": "2027-03-10",
@@ -2376,18 +2280,18 @@
     {
      "datum": "2027-03-10",
      "art": "feed2",
-     "post": "CD-W011",
+     "post": "CD-W014",
      "nr": 3,
      "typ": "video",
      "ids": [
-      "CD-W011"
+      "CD-W014"
      ],
-     "titel": "AKAN Dienstleistung: Leistungen",
+     "titel": "Batherm Haustechnik: Kostenlose Erstberatung",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "akan"
+     "website": "batherm"
     },
     {
      "datum": "2027-03-10",
@@ -2420,18 +2324,18 @@
     {
      "datum": "2027-03-11",
      "art": "feed2",
-     "post": "CD-W014",
+     "post": "CD-W017",
      "nr": 3,
      "typ": "video",
      "ids": [
-      "CD-W014"
+      "CD-W017"
      ],
-     "titel": "Batherm Haustechnik: Kostenlose Erstberatung",
+     "titel": "Schlüssel Schmiede Wetzlar: Notdienst",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "batherm"
+     "website": "schluesseldienst-wetzlar"
     },
     {
      "datum": "2027-03-12",
@@ -2450,18 +2354,18 @@
     {
      "datum": "2027-03-12",
      "art": "feed2",
-     "post": "CD-W017",
+     "post": "CD-W020",
      "nr": 3,
      "typ": "video",
      "ids": [
-      "CD-W017"
+      "CD-W020"
      ],
-     "titel": "Schlüssel Schmiede Wetzlar: Notdienst",
+     "titel": "Lindener Ratsstuben: Speisekarte",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "schluesseldienst-wetzlar"
+     "website": "lindener-ratsstuben"
     },
     {
      "datum": "2027-03-13",
@@ -2480,18 +2384,18 @@
     {
      "datum": "2027-03-13",
      "art": "feed2",
-     "post": "CD-W020",
+     "post": "CD-W024",
      "nr": 3,
      "typ": "video",
      "ids": [
-      "CD-W020"
+      "CD-W024"
      ],
-     "titel": "Lindener Ratsstuben: Speisekarte",
+     "titel": "Talia Boutique: Journal",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "lindener-ratsstuben"
+     "website": "talia-boutique"
     },
     {
      "datum": "2027-03-13",
@@ -2528,18 +2432,18 @@
     {
      "datum": "2027-03-14",
      "art": "feed2",
-     "post": "CD-W024",
+     "post": "CD-W029",
      "nr": 3,
      "typ": "video",
      "ids": [
-      "CD-W024"
+      "CD-W029"
      ],
-     "titel": "Talia Boutique: Journal",
+     "titel": "Memo BauT: Leistung Landschaftsbau",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "talia-boutique"
+     "website": "memobaut"
     },
     {
      "datum": "2027-03-15",
@@ -2558,18 +2462,18 @@
     {
      "datum": "2027-03-15",
      "art": "feed2",
-     "post": "CD-W026",
+     "post": "CD-W003",
      "nr": 3,
      "typ": "video",
      "ids": [
-      "CD-W026"
+      "CD-W003"
      ],
-     "titel": "Nur – Islamic Lifestyle Manufaktur: Kollektionen",
+     "titel": "Fliesenverlegung Tezgel: Fliesen-Konfigurator",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "ay-nur"
+     "website": "fliesen-tezgel"
     },
     {
      "datum": "2027-03-15",
@@ -2602,18 +2506,18 @@
     {
      "datum": "2027-03-16",
      "art": "feed2",
-     "post": "CD-W029",
+     "post": "CD-W006",
      "nr": 3,
      "typ": "video",
      "ids": [
-      "CD-W029"
+      "CD-W006"
      ],
-     "titel": "Memo BauT: Leistung Landschaftsbau",
+     "titel": "Rêve Pur: Preise und Zeiten",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "memobaut"
+     "website": "reve-pur"
     },
     {
      "datum": "2027-03-17",
@@ -2632,18 +2536,18 @@
     {
      "datum": "2027-03-17",
      "art": "feed2",
-     "post": "CD-W003",
+     "post": "CD-W009",
      "nr": 3,
      "typ": "video",
      "ids": [
-      "CD-W003"
+      "CD-W009"
      ],
-     "titel": "Fliesenverlegung Tezgel: Fliesen-Konfigurator",
+     "titel": "Bad & Energie: Bewerbung",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "fliesen-tezgel"
+     "website": "bad-energie-karriere"
     },
     {
      "datum": "2027-03-17",
@@ -2676,18 +2580,18 @@
     {
      "datum": "2027-03-18",
      "art": "feed2",
-     "post": "CD-W006",
+     "post": "CD-W012",
      "nr": 3,
      "typ": "video",
      "ids": [
-      "CD-W006"
+      "CD-W012"
      ],
-     "titel": "Rêve Pur: Preise und Zeiten",
+     "titel": "AKAN Dienstleistung: Referenzen (Vorher/Nachher)",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "reve-pur"
+     "website": "akan"
     },
     {
      "datum": "2027-03-18",
@@ -2720,18 +2624,18 @@
     {
      "datum": "2027-03-19",
      "art": "feed2",
-     "post": "CD-W009",
+     "post": "CD-W015",
      "nr": 3,
      "typ": "video",
      "ids": [
-      "CD-W009"
+      "CD-W015"
      ],
-     "titel": "Bad & Energie: Bewerbung",
+     "titel": "Batherm Haustechnik: Notdienst",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "bad-energie-karriere"
+     "website": "batherm"
     },
     {
      "datum": "2027-03-19",
@@ -2764,18 +2668,18 @@
     {
      "datum": "2027-03-20",
      "art": "feed2",
-     "post": "CD-W012",
+     "post": "CD-W018",
      "nr": 3,
      "typ": "video",
      "ids": [
-      "CD-W012"
+      "CD-W018"
      ],
-     "titel": "AKAN Dienstleistung: Referenzen (Vorher/Nachher)",
+     "titel": "Schlüssel Schmiede Wetzlar: Stadtteilseite Altstadt",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "akan"
+     "website": "schluesseldienst-wetzlar"
     },
     {
      "datum": "2027-03-20",
@@ -2808,18 +2712,18 @@
     {
      "datum": "2027-03-21",
      "art": "feed2",
-     "post": "CD-W015",
+     "post": "CD-W021",
      "nr": 3,
      "typ": "video",
      "ids": [
-      "CD-W015"
+      "CD-W021"
      ],
-     "titel": "Batherm Haustechnik: Notdienst",
+     "titel": "Lindener Ratsstuben: Tisch reservieren",
      "sticker": false,
      "quelle": "showcase",
      "wartet": [],
      "variante": 1,
-     "website": "batherm"
+     "website": "lindener-ratsstuben"
     },
     {
      "datum": "2027-03-21",
@@ -2852,96 +2756,6 @@
     {
      "datum": "2027-03-22",
      "art": "feed2",
-     "post": "CD-W018",
-     "nr": 3,
-     "typ": "video",
-     "ids": [
-      "CD-W018"
-     ],
-     "titel": "Schlüssel Schmiede Wetzlar: Stadtteilseite Altstadt",
-     "sticker": false,
-     "quelle": "showcase",
-     "wartet": [],
-     "variante": 1,
-     "website": "schluesseldienst-wetzlar"
-    },
-    {
-     "datum": "2027-03-23",
-     "art": "feed",
-     "post": "CD-061",
-     "nr": 2,
-     "typ": "bild",
-     "ids": [
-      "CD-061"
-     ],
-     "titel": "Branche Handwerk: Konfigurator",
-     "sticker": false,
-     "quelle": "wiederholung",
-     "wartet": []
-    },
-    {
-     "datum": "2027-03-23",
-     "art": "feed2",
-     "post": "CD-W021",
-     "nr": 3,
-     "typ": "video",
-     "ids": [
-      "CD-W021"
-     ],
-     "titel": "Lindener Ratsstuben: Tisch reservieren",
-     "sticker": false,
-     "quelle": "showcase",
-     "wartet": [],
-     "variante": 1,
-     "website": "lindener-ratsstuben"
-    },
-    {
-     "datum": "2027-03-23",
-     "art": "feed3",
-     "post": "CD-110",
-     "nr": 2,
-     "typ": "bild",
-     "ids": [
-      "CD-110"
-     ],
-     "titel": "Alt-Text erklärt",
-     "sticker": false,
-     "quelle": "wiederholung",
-     "wartet": []
-    },
-    {
-     "datum": "2027-03-24",
-     "art": "feed",
-     "post": "CD-083",
-     "nr": 2,
-     "typ": "bild",
-     "ids": [
-      "CD-083"
-     ],
-     "titel": "Backup zurückspielen",
-     "sticker": false,
-     "quelle": "wiederholung",
-     "wartet": []
-    },
-    {
-     "datum": "2027-03-24",
-     "art": "feed2",
-     "post": "CD-W027",
-     "nr": 3,
-     "typ": "video",
-     "ids": [
-      "CD-W027"
-     ],
-     "titel": "Nur – Islamic Lifestyle Manufaktur: Gemeinden (B2B)",
-     "sticker": false,
-     "quelle": "showcase",
-     "wartet": [],
-     "variante": 1,
-     "website": "ay-nur"
-    },
-    {
-     "datum": "2027-03-24",
-     "art": "feed3",
      "post": "CD-W030",
      "nr": 3,
      "typ": "video",
@@ -2954,6 +2768,48 @@
      "wartet": [],
      "variante": 1,
      "website": "memobaut"
+    },
+    {
+     "datum": "2027-03-23",
+     "art": "feed",
+     "post": "CD-110",
+     "nr": 2,
+     "typ": "bild",
+     "ids": [
+      "CD-110"
+     ],
+     "titel": "Alt-Text erklärt",
+     "sticker": false,
+     "quelle": "wiederholung",
+     "wartet": []
+    },
+    {
+     "datum": "2027-03-23",
+     "art": "feed2",
+     "post": "CD-061",
+     "nr": 2,
+     "typ": "bild",
+     "ids": [
+      "CD-061"
+     ],
+     "titel": "Branche Handwerk: Konfigurator",
+     "sticker": false,
+     "quelle": "wiederholung",
+     "wartet": []
+    },
+    {
+     "datum": "2027-03-24",
+     "art": "feed2",
+     "post": "CD-083",
+     "nr": 2,
+     "typ": "bild",
+     "ids": [
+      "CD-083"
+     ],
+     "titel": "Backup zurückspielen",
+     "sticker": false,
+     "quelle": "wiederholung",
+     "wartet": []
     },
     {
      "datum": "2027-03-25",
@@ -3231,6 +3087,21 @@
      "grund": "Showcase gesperrt: Lookbook ist eine interaktive Fläche (Drag to explore), als Scroll-Video ungeeignet (Sichtprüfung 30.11.2026)"
     },
     {
+     "post": "CD-W025",
+     "titel": "Nur – Islamic Lifestyle Manufaktur: Startseite",
+     "grund": "Showcase gesperrt: Auf Wunsch von Umut nicht einbinden (08.12.2026)"
+    },
+    {
+     "post": "CD-W026",
+     "titel": "Nur – Islamic Lifestyle Manufaktur: Kollektionen",
+     "grund": "Showcase gesperrt: Auf Wunsch von Umut nicht einbinden (08.12.2026)"
+    },
+    {
+     "post": "CD-W027",
+     "titel": "Nur – Islamic Lifestyle Manufaktur: Gemeinden (B2B)",
+     "grund": "Showcase gesperrt: Auf Wunsch von Umut nicht einbinden (08.12.2026)"
+    },
+    {
      "post": "CD-101",
      "titel": "Kfz-Werkstatt: Reifenwechsel",
      "grund": "Zeitfenster bis 2026-11-30 verpasst"
@@ -3245,6 +3116,21 @@
    "wartet_ohne_termin": [],
    "nach_frist": [],
    "leere_slots": [
+    {
+     "datum": "2026-12-29",
+     "art": "feed3",
+     "uhrzeit": "18:00"
+    },
+    {
+     "datum": "2026-12-30",
+     "art": "feed2",
+     "uhrzeit": "12:30"
+    },
+    {
+     "datum": "2026-12-30",
+     "art": "feed",
+     "uhrzeit": "07:30"
+    },
     {
      "datum": "2026-12-30",
      "art": "feed3",
@@ -3682,6 +3568,11 @@
     },
     {
      "datum": "2027-02-09",
+     "art": "feed2",
+     "uhrzeit": "12:30"
+    },
+    {
+     "datum": "2027-02-09",
      "art": "feed",
      "uhrzeit": "07:30"
     },
@@ -3689,6 +3580,16 @@
      "datum": "2027-02-09",
      "art": "feed3",
      "uhrzeit": "18:00"
+    },
+    {
+     "datum": "2027-02-10",
+     "art": "feed2",
+     "uhrzeit": "12:30"
+    },
+    {
+     "datum": "2027-02-10",
+     "art": "feed",
+     "uhrzeit": "07:30"
     },
     {
      "datum": "2027-02-10",
@@ -4011,6 +3912,21 @@
      "uhrzeit": "18:00"
     },
     {
+     "datum": "2027-03-23",
+     "art": "feed3",
+     "uhrzeit": "18:00"
+    },
+    {
+     "datum": "2027-03-24",
+     "art": "feed",
+     "uhrzeit": "07:30"
+    },
+    {
+     "datum": "2027-03-24",
+     "art": "feed3",
+     "uhrzeit": "18:00"
+    },
+    {
      "datum": "2027-03-25",
      "art": "feed3",
      "uhrzeit": "18:00"
@@ -4212,9 +4128,6 @@
      "CD-W021",
      "CD-W022",
      "CD-W024",
-     "CD-W025",
-     "CD-W026",
-     "CD-W027",
      "CD-W028",
      "CD-W029",
      "CD-W030"
@@ -4222,7 +4135,10 @@
     "wartet": [],
     "nicht_aufgenommen": [],
     "gesperrt": {
-     "CD-W023": "Lookbook ist eine interaktive Fläche (Drag to explore), als Scroll-Video ungeeignet (Sichtprüfung 30.11.2026)"
+     "CD-W023": "Lookbook ist eine interaktive Fläche (Drag to explore), als Scroll-Video ungeeignet (Sichtprüfung 30.11.2026)",
+     "CD-W025": "Auf Wunsch von Umut nicht einbinden (08.12.2026)",
+     "CD-W026": "Auf Wunsch von Umut nicht einbinden (08.12.2026)",
+     "CD-W027": "Auf Wunsch von Umut nicht einbinden (08.12.2026)"
     }
    }
   },
