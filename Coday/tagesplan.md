@@ -1,15 +1,12 @@
 # Tagesplan Coday
 
-Stand 08.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
+Stand 09.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
 
 ⚠️ Wartet auf Freigabe (Gründe unten): Der Termin ist vorläufig. Der Post geht erst raus, wenn seine ID in `posting/geprueft.txt` steht, und rückt bis dahin jeden Tag nach.  
 ✋ Story mit Sticker (Umfrage, Quiz, Link): Metricool erinnert in der App, der Sticker kommt von Hand dazu.
 
 | Datum | Feed-Post | Text | Story |
 | --- | --- | --- | --- |
-| Mi 09.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-105.jpg" width="90"><br>[CD-105](prompts.md#cd-105) Pension: direkt buchen | Wenn Zimmer, Anreise und Verfügbarkeit klar auf deiner eigenen Website stehen, können Gäste direkt bei dir anfragen statt nur über Portale (KI-generiertes Symbolbild). Kostenloser Check: Link in Bio. |  |
-| Mi 09.12.2026 (2. Post) | 🎬 CD-W019 Lindener Ratsstuben: Startseite ([Case Study](https://www.codayweb.de/de/work/lindener-ratsstuben), Textvariante 1) | Neue Website für die Lindener Ratsstuben aus Linden (Landkreis Gießen) Vorher gab es das Gasthaus online praktisch nicht: keine Speisekarte, keine Reservierung. Jetzt steht die Speisekarte mit Preisen und Allergenen direkt auf der Seite, und von der Startseite geht es mit einem Klick zur Tischreservierung. |  |
-| Mi 09.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-068.jpg" width="90"><br>[CD-068](prompts.md#cd-068) PHP-Version ≠ WordPress-Version | Beides zu verwechseln ist ein häufiger Irrtum. Kostenloser Check: Link in Bio. |  |
 | Do 10.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-059.jpg" width="90"><br>[CD-059](prompts.md#cd-059) 30 Plugins zu 0 | Das ist ein Symbolbild, kein Kundenprojekt; die Zahlen sind ein Beispiel. Kostenloser Check: Link in Bio. |  |
 | Do 10.12.2026 (2. Post) | 🎬 CD-W022 Talia Boutique: Startseite ([Case Study](https://www.codayweb.de/de/work/talia-boutique), Textvariante 1) | Neue Website für die Talia Boutique aus Wetzlar Große Bilder, ruhige Schrift: Die Startseite beginnt mit einer typografischen Überschrift und der Schaltfläche „Kollektion entdecken“, passend zum exklusiven Charakter der Boutique. |  |
 | Do 10.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-066.jpg" width="90"><br>[CD-066](prompts.md#cd-066) Einzugsgebiet | Das ist mein Einzugsgebiet. Kostenloser Check: Link in Bio. |  |
@@ -170,6 +167,7 @@ Stand 08.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochene
 | Sa 27.03.2027 | <img src="bilder/facebook-linkedin-4x5/CD-085.jpg" width="90"><br>[CD-085](prompts.md#cd-085) Spam übers Kontaktformular (Wiederholung) | Ständiger Spam über dein Kontaktformular kostet Zeit und verdeckt echte Anfragen. Unauffällige Schutzfunktionen filtern viel davon heraus, ohne deine Kundschaft mit Rätseln zu nerven. Kostenloser Check: Link in Bio. |  |
 | Sa 27.03.2027 (2. Post) | <img src="bilder/facebook-linkedin-4x5/CD-064.jpg" width="90"><br>[CD-064](prompts.md#cd-064) Branche Kanzlei (Wiederholung) | Ich baue Websites für Kanzleien. Kostenloser Check: Link in Bio. |  |
 | Mo 29.03.2027 | <img src="bilder/facebook-linkedin-4x5/CD-104.jpg" width="90"><br>[CD-104](prompts.md#cd-104) Praxis: gut lesbar für alle (Wiederholung) | Große Schrift, klare Kontraste und einfache Wege helfen allen, die deine Praxis-Website besuchen, nicht nur Älteren (KI-generiertes Symbolbild). Kostenloser Check: Link in Bio. |  |
+| Do 08.04.2027 | 🎬 CD-W001 Fliesenverlegung Tezgel: Startseite ([Case Study](https://www.codayweb.de/de/work/fliesen-tezgel), Textvariante 2) (Wiederholung) | Neue Website für Fliesenverlegung Tezgel aus Aßlar Auf dem Handy stehen Anruf, WhatsApp und Terminanfrage als eigene Knöpfe bereit. Den kostenfreien Besuch vor Ort wählt man direkt auf der Seite, den Materialbedarf rechnet vorher der Fliesen-Konfigurator aus. |  |
 
 ## Wartet auf Freigabe
 
@@ -180,7 +178,7 @@ Zum Freigeben die ID in `posting/geprueft.txt` eintragen.
 
 ## Leere Slots
 
-197 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-29 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
+199 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-29 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
 
 ## Nicht eingeplant
 
