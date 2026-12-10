@@ -25,8 +25,8 @@
   "firmen": {
     "coday": {
       "weg": "buffer",
-      "buffer_kanaele": {"instagram": "6b0dc6638541f09ecbfaa84c", "facebook": "6b0dc7dd8541f09ecbfad28d"},
-      "buffer_ausgeschlossen": {"6b0dc8048541f09ecbfadc75": "persönliches LinkedIn-Profil, nicht die Seite Coday: wartet auf OK von Umut"},
+      "buffer_kanaele": {"instagram": "6b0dc6638541f09ecbfaa84c", "facebook": "6b0dc7dd8541f09ecbfad28d", "linkedin": "6b0dc8048541f09ecbfadc75"},
+      "buffer_ausgeschlossen": {},
       "metricool_marke": "codayweb",
       "blogId": "7535708",
       "modus": "direkt",

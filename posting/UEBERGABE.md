@@ -11,8 +11,8 @@ deshalb stehen hier keine E-Mail-Adressen oder Schlüssel.
   (gratis nur 20 Veröffentlichungen im Monat). Diese alte Aufgabe soll gelöscht sein; die neue ANLEITUNG hält sie an,
   falls sie doch noch läuft (Kennwort „Buffer-Lauf“ im Prompt).
 - **Kanäle in Buffer** (Stand 30.11.): Instagram `codayweb` (Business) und die Facebook-Seite Coday sind übernommen.
-  Das LinkedIn-Profil „Umutcan Emre Tezgel“ ist verbunden, aber ausgeschlossen, bis Umut es freigibt (gewünscht war die
-  Seite „Coday“). Das Google-Unternehmensprofil fehlt; gratis sind nur 3 Kanäle.
+  Das LinkedIn-Profil „Umutcan Emre Tezgel“ ist seit 09.12.2026 auf Umuts Wunsch übernommen (gleicher Takt wie IG/FB).
+  Das Google-Unternehmensprofil fehlt; gratis sind nur 3 Kanäle.
 - **Vorrat:** Bei 3 Posts pro Tag reichen die Bild-Posts, die noch nie draußen waren, bis etwa 19.12.2026. Danach
   kommen nur Wiederholungen nach 90 Tagen und Showcase-Posts. Zahlen und Optionen siehe „Offene Punkte“.
 
@@ -33,7 +33,7 @@ deshalb stehen hier keine E-Mail-Adressen oder Schlüssel.
 
 - Organisation „My organization“, ID `6b0dc0348f42c4e1f7a7164d`, Zeitzone Europe/Berlin.
 - Kanäle (aus `list_channels`, 30.11.): Instagram `6b0dc6638541f09ecbfaa84c`, Facebook-Seite `6b0dc7dd8541f09ecbfad28d`,
-  LinkedIn-Profil `6b0dc8048541f09ecbfadc75` (ausgeschlossen, siehe `buffer_ausgeschlossen`).
+  LinkedIn-Profil `6b0dc8048541f09ecbfadc75` (seit 09.12.2026 aktiv).
 - Gratis-Plan laut buffer.com/pricing (30.11.): 3 Kanäle, 10 geplante Posts **pro Kanal**, API 1000 Anfragen pro Kanal und
   Monat, höchstens 3000. `get_account` meldet `scheduledPosts: 10` auf Ebene der Organisation, gemeint ist pro Kanal.
   `rateLimit` in jeder Antwort: 150 pro 15 Minuten, 600 pro Tag, 3000 pro 30 Tage.
@@ -115,7 +115,7 @@ Konto ist laut Umut gelöscht (30.11.).
 - **CD-067, CD-069:** erledigt. Die Captions sind über `caption_ersatz` in `einstellungen.json` ergänzt (Umuts OK vom
   30.11.), beide wieder in `geprueft.txt`.
 - **CD-082:** am 30.11. mit codayweb.de/de/wordpress-wartung (Stand 03.11.2026) abgeglichen: passt.
-- **LinkedIn:** Profil freigeben (aus `buffer_ausgeschlossen` streichen) oder die Seite Coday verbinden.
+- **LinkedIn:** Profil seit 09.12.2026 aktiv. Offen: auf 1 Post pro Tag drosseln, falls Umut das will.
 - **Google-Unternehmensprofil:** braucht einen vierten Kanal (Essentials) oder den Tausch gegen einen anderen Kanal.
 - **Showcase:** Ablage der Videos im Repo Marketing-Bilder (fehlt noch); bis dahin im Arbeitsbranch.
 - **Bad & Energie, Tezgel:** keine Kanäle; 30 bzw. 34 Posts warten auf eine Faktencheck-Freigabe.
