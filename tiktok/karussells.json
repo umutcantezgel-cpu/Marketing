@@ -1,0 +1,491 @@
+{
+  "hinweis": "TikTok-Foto-Karussells für Coday. Reihenfolge = Sendereihenfolge. Nur freigegebene Motive (laufen schon über Buffer) und freigegebene Showcase-Seiten. tools/tiktok.py bauen erzeugt die Slides, plan verteilt die Termine.",
+  "start": "2026-12-15",
+  "zeiten": {
+    "werktags": "19:15",
+    "wochenende": "11:45"
+  },
+  "feiertage": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-31",
+    "2027-01-01"
+  ],
+  "hashtags_basis": "#webdesign #website #wetzlar #mittelhessen",
+  "cta": {
+    "zeile1": "Wie wirkt deine Website auf dem Handy?",
+    "zeile2": "Kostenloser Website-Check",
+    "zeile3": "codayweb.de",
+    "frage": "Welche Branche soll ich als Nächstes zeigen?"
+  },
+  "karussells": [
+    {
+      "id": "TT-T01",
+      "typ": "bilder",
+      "titel": "4 Website-Fehler, die Kunden kosten",
+      "hook": [
+        "4 Fehler auf deiner Website,",
+        "die du selbst nie bemerkst."
+      ],
+      "hook_akzent": 1,
+      "unterzeile": "Deine Kunden aber sofort.",
+      "slides": [
+        {
+          "bild": "CD-054",
+          "text": "Formular kaputt: Anfragen kommen einfach nicht an."
+        },
+        {
+          "bild": "CD-055",
+          "text": "Am Handy zu klein: Wer zoomen muss, ist weg."
+        },
+        {
+          "bild": "CD-056",
+          "text": "Design von 2015: wirkt, als gäbe es dich nicht mehr."
+        },
+        {
+          "bild": "CD-057",
+          "text": "Kunden finden den Knopf nicht und gehen wieder."
+        }
+      ],
+      "caption": "4 Fehler, die du auf deiner eigenen Website kaum bemerkst. Deine Kunden aber sofort. Welcher davon ist dir schon passiert? 👇",
+      "hashtags": "#selbstständig #kleinunternehmen #handwerk",
+      "aigc": true
+    },
+    {
+      "id": "TT-S01",
+      "typ": "showcase",
+      "titel": "Gasthaus: vorher nur Telefon",
+      "hook": [
+        "Gasthaus in Linden:",
+        "Reservieren ging nur per Telefon."
+      ],
+      "hook_akzent": 1,
+      "unterzeile": "So sieht die neue Website aus.",
+      "seiten": [
+        "CD-W019",
+        "CD-W020",
+        "CD-W021"
+      ],
+      "fakten": [
+        "Speisekarte direkt auf der Seite, mit Preisen und Allergenen. Kein PDF.",
+        "Von der Startseite mit einem Klick zur Tischreservierung.",
+        "Lesbar auf jedem Handy."
+      ],
+      "caption": "Vorher gab es die Lindener Ratsstuben online praktisch nicht: keine Speisekarte, Reservierung nur am Telefon. Jetzt geht beides direkt auf der Website. Würdest du lieber anrufen oder online reservieren? 👇",
+      "hashtags": "#restaurant #gastronomie #linden #giessen",
+      "aigc": false
+    },
+    {
+      "id": "TT-T03",
+      "typ": "bilder",
+      "titel": "Website-Alltag 😅",
+      "hook": [
+        "Website-Alltag,",
+        "den jeder Selbstständige kennt."
+      ],
+      "hook_akzent": 1,
+      "unterzeile": "Ehrlich: Welcher bist du?",
+      "slides": [
+        {
+          "bild": "CD-026",
+          "text": "Freitag, kurz vor Feierabend."
+        },
+        {
+          "bild": "CD-074",
+          "text": "Wenn das Menü einfach fehlt."
+        },
+        {
+          "bild": "CD-075",
+          "text": "Statische Seiten schlafen ruhiger."
+        }
+      ],
+      "caption": "Freitag, 17:58, 14 Plugin-Updates. Kennst du? 😅 Schreib mir, welcher Website-Moment dich am meisten nervt.",
+      "hashtags": "#wordpress #selbstständig #bürohumor",
+      "aigc": true
+    },
+    {
+      "id": "TT-S02",
+      "typ": "showcase",
+      "titel": "Fliesenleger-Website mit 163 Seiten",
+      "hook": [
+        "Diese Fliesenleger-Website",
+        "hat 163 Seiten."
+      ],
+      "hook_akzent": 1,
+      "unterzeile": "Warum so viele? Wisch mal.",
+      "seiten": [
+        "CD-W001",
+        "CD-W002",
+        "CD-W003"
+      ],
+      "fakten": [
+        "Badsanierung, Böden, Balkon und Reparaturen: jeder Bereich mit eigener Seite.",
+        "Termin fürs Aufmaß: freies Zeitfenster direkt auf der Seite wählen.",
+        "Fliesen-Konfigurator rechnet Materialbedarf und Verschnitt aus."
+      ],
+      "caption": "163 Seiten laut Sitemap, für einen Fliesenleger aus Aßlar. Jede Leistung hat ihre eigene Seite, dazu Terminwahl und Fliesen-Konfigurator. Zu viel oder genau richtig? 👇",
+      "hashtags": "#fliesenleger #badsanierung #handwerk #asslar",
+      "aigc": false
+    },
+    {
+      "id": "TT-T04",
+      "typ": "bilder",
+      "titel": "Vorher / Nachher",
+      "hook": [
+        "Vorher / Nachher:",
+        "Was eine neue Website ändert."
+      ],
+      "hook_akzent": 0,
+      "unterzeile": "Drei typische Fälle, als Symbolbilder.",
+      "slides": [
+        {
+          "bild": "CD-023",
+          "text": "Baukasten oder Maßarbeit?"
+        },
+        {
+          "bild": "CD-058",
+          "text": "Vorher: warten. Nachher: sofort da."
+        },
+        {
+          "bild": "CD-059",
+          "text": "Beispiel: 30 Plugins vorher, 0 nachher."
+        }
+      ],
+      "caption": "Vorher, nachher: drei typische Fälle (Symbolbilder, keine Kundenprojekte). Was davon würdest du zuerst ändern? 👇",
+      "hashtags": "#vorhernachher #webdesigner #kleinunternehmen",
+      "aigc": true
+    },
+    {
+      "id": "TT-S04",
+      "typ": "showcase",
+      "titel": "Bewerben in 60 Sekunden",
+      "hook": [
+        "Bewerben in 60 Sekunden.",
+        "Ohne Lebenslauf."
+      ],
+      "hook_akzent": 1,
+      "unterzeile": "Karriereseite für einen SHK-Meisterbetrieb.",
+      "seiten": [
+        "CD-W007",
+        "CD-W008",
+        "CD-W009"
+      ],
+      "fakten": [
+        "Bewerbung in vier kurzen Schritten, direkt vom Handy.",
+        "Jede offene Stelle hat ihre eigene Seite.",
+        "Bewerber sehen vorab, mit welcher Technik sie arbeiten."
+      ],
+      "caption": "Handwerk sucht Leute, und die Bewerbung scheitert am Lebenslauf? Bei Bad & Energie aus Wetzlar bewirbt man sich in 60 Sekunden vom Handy. Wie habt ihr euch zuletzt beworben? 👇",
+      "hashtags": "#handwerk #shk #karriere #fachkräftemangel",
+      "aigc": false
+    },
+    {
+      "id": "TT-T07",
+      "typ": "bilder",
+      "titel": "Welche Website braucht dein Betrieb?",
+      "hook": [
+        "Welche Website",
+        "braucht dein Betrieb?"
+      ],
+      "hook_akzent": 1,
+      "unterzeile": "Jede Branche braucht etwas anderes.",
+      "slides": [
+        {
+          "bild": "CD-017",
+          "text": "Handwerk: Termin fürs Aufmaß direkt online buchen."
+        },
+        {
+          "bild": "CD-060",
+          "text": "Café: gut sichtbar auf der Karte."
+        },
+        {
+          "bild": "CD-105",
+          "text": "Pension: direkt buchen statt über Portale."
+        },
+        {
+          "bild": "CD-061",
+          "text": "Handwerk: Konfigurator statt Rückrufschleife."
+        }
+      ],
+      "caption": "Ein Café braucht etwas anderes als ein Handwerksbetrieb. Welche Branche bist du? Schreib's in die Kommentare 👇",
+      "hashtags": "#handwerk #gastronomie #kleinunternehmen",
+      "aigc": true
+    },
+    {
+      "id": "TT-S03",
+      "typ": "showcase",
+      "titel": "Von der Visitenkarte zur Terminbuchung",
+      "hook": [
+        "Vorher: eine Website",
+        "ohne Funktion."
+      ],
+      "hook_akzent": 1,
+      "unterzeile": "Jetzt buchen Kunden hier ihre Beratung.",
+      "seiten": [
+        "CD-W013",
+        "CD-W014",
+        "CD-W015"
+      ],
+      "fakten": [
+        "Kostenlose Fachberatung online buchen, im eingebundenen Kalender.",
+        "Notfälle haben eine eigene Seite, getrennt von der Terminbuchung.",
+        "Weniger Handarbeit bei der Terminvereinbarung."
+      ],
+      "caption": "Die alte Website von Batherm Haustechnik war eine Visitenkarte. Jetzt buchen Kunden die Fachberatung direkt online, und Notfälle haben einen eigenen Weg. Wie macht ihr eure Termine? 👇",
+      "hashtags": "#shk #haustechnik #handwerk",
+      "aigc": false
+    },
+    {
+      "id": "TT-T05",
+      "typ": "bilder",
+      "titel": "Lokal gefunden werden",
+      "hook": [
+        "Wer dich in deiner Stadt sucht,",
+        "soll dich auch finden."
+      ],
+      "hook_akzent": 1,
+      "unterzeile": "So klappt es mit der lokalen Suche.",
+      "slides": [
+        {
+          "bild": "CD-051",
+          "text": "Gefunden werden, wenn jemand in deiner Nähe sucht."
+        },
+        {
+          "bild": "CD-052",
+          "text": "Website und Google-Profil mit denselben Daten."
+        },
+        {
+          "bild": "CD-066",
+          "text": "Wetzlar, Gießen, Marburg, Limburg."
+        },
+        {
+          "bild": "CD-065",
+          "text": "Aus dem Lahntal, vor Ort erreichbar."
+        }
+      ],
+      "caption": "Wer in Wetzlar, Gießen oder im Lahntal nach dir sucht, sollte dich finden. Suchst du dich selbst manchmal bei Google? 👇",
+      "hashtags": "#localseo #google #giessen #lahndill",
+      "aigc": true
+    },
+    {
+      "id": "TT-S09",
+      "typ": "showcase",
+      "titel": "Boutique-Website",
+      "hook": [
+        "Eine Boutique-Website",
+        "darf ruhig ruhig sein."
+      ],
+      "hook_akzent": 1,
+      "unterzeile": "Große Bilder, klare Schrift.",
+      "seiten": [
+        "CD-W022",
+        "CD-W024"
+      ],
+      "fakten": [
+        "Startseite mit typografischer Überschrift und „Kollektion entdecken“.",
+        "Eigenes Journal für Beiträge direkt aus der Boutique.",
+        "Gebaut für die Bedienung am Smartphone."
+      ],
+      "caption": "Für die Talia Boutique in Wetzlar: große Bilder, ruhige Schrift, ein eigenes Journal. Minimalistisch oder lieber bunt? 👇",
+      "hashtags": "#boutique #mode #einzelhandel",
+      "aigc": false
+    },
+    {
+      "id": "TT-T06",
+      "typ": "bilder",
+      "titel": "So entsteht eine Website",
+      "hook": [
+        "So entsteht bei mir",
+        "eine Website."
+      ],
+      "hook_akzent": 1,
+      "unterzeile": "Ein Blick hinter die Kulissen.",
+      "slides": [
+        {
+          "bild": "CD-072",
+          "text": "Erst Skizze, dann Code."
+        },
+        {
+          "bild": "CD-027",
+          "text": "Kein Page-Builder: Design und Code aus einer Hand."
+        },
+        {
+          "bild": "CD-112",
+          "text": "Zuerst fürs Handy gedacht, dann für den Desktop."
+        },
+        {
+          "bild": "CD-073",
+          "text": "Montag, 8 Uhr, Wetzlar. Die Woche beginnt."
+        }
+      ],
+      "caption": "Behind the Scenes: vom ersten Strich bis zur fertigen Seite. Was willst du als Nächstes sehen? 👇",
+      "hashtags": "#behindthescenes #webdesigner #selbstständig",
+      "aigc": true
+    },
+    {
+      "id": "TT-S06",
+      "typ": "showcase",
+      "titel": "Zwei Fragen bis zur passenden Massage",
+      "hook": [
+        "Zwei Fragen,",
+        "dann weißt du, was passt."
+      ],
+      "hook_akzent": 1,
+      "unterzeile": "Website für ein Massage-Studio in Wetzlar.",
+      "seiten": [
+        "CD-W004",
+        "CD-W005",
+        "CD-W006"
+      ],
+      "fakten": [
+        "Der Behandlungsfinder führt mit zwei Fragen zur passenden Behandlung.",
+        "Jede Behandlung mit Dauer und Preis, bevor man anfragt.",
+        "Terminanfrage in drei Schritten."
+      ],
+      "caption": "Für Rêve Pur aus Wetzlar-Steindorf: zwei Fragen im Behandlungsfinder, dann ist klar, welche Behandlung passt, mit Dauer und Preis. Würdest du so etwas nutzen? 👇",
+      "hashtags": "#massage #beauty #wellness",
+      "aigc": false
+    },
+    {
+      "id": "TT-T08",
+      "typ": "bilder",
+      "titel": "Was moderne Websites können",
+      "hook": [
+        "Was eine moderne Website",
+        "heute können sollte."
+      ],
+      "hook_akzent": 1,
+      "unterzeile": "Vier Beispiele.",
+      "slides": [
+        {
+          "bild": "CD-049",
+          "text": "Headless CMS: Inhalte getrennt von der Website pflegen."
+        },
+        {
+          "bild": "CD-050",
+          "text": "Shops ohne Plugin-Ballast, die schnell laden."
+        },
+        {
+          "bild": "CD-025",
+          "text": "Räume als begehbares 3D, direkt im Browser, ohne App."
+        },
+        {
+          "bild": "CD-069",
+          "text": "Next.js: vorbereitet ausgeliefert, kein PHP auf dem Server."
+        }
+      ],
+      "caption": "Was davon fehlt deiner Website noch? 👇",
+      "hashtags": "#nextjs #webentwicklung #onlineshop",
+      "aigc": true
+    },
+    {
+      "id": "TT-S05",
+      "typ": "showcase",
+      "titel": "Sauberkeit zeigen statt beschreiben",
+      "hook": [
+        "Sauberkeit zeigen",
+        "statt beschreiben."
+      ],
+      "hook_akzent": 0,
+      "unterzeile": "Vorher/Nachher per Schieberegler.",
+      "seiten": [
+        "CD-W010",
+        "CD-W011",
+        "CD-W012"
+      ],
+      "fakten": [
+        "Ein Schieberegler legt Vorher und Nachher übereinander.",
+        "Sechs Leistungen, jede mit eigener Seite.",
+        "Zwölf Standortseiten von Gudensberg bis Wabern."
+      ],
+      "caption": "Für AKAN Dienstleistung aus Gudensberg: Statt „wir reinigen gründlich“ zeigt die Website Vorher und Nachher per Schieberegler. Überzeugt dich das mehr als Text? 👇",
+      "hashtags": "#gebäudereinigung #reinigung #nordhessen",
+      "aigc": false
+    },
+    {
+      "id": "TT-T02",
+      "typ": "bilder",
+      "titel": "PHP 8.2: Ab 1. Januar ohne Sicherheitsupdates",
+      "hook": [
+        "PHP 8.2:",
+        "ab 1. Januar keine Sicherheitsupdates mehr."
+      ],
+      "hook_akzent": 1,
+      "unterzeile": "Läuft deine WordPress-Seite noch darauf?",
+      "slides": [
+        {
+          "bild": "CD-068",
+          "text": "PHP-Version ist nicht WordPress-Version. Beides prüfen."
+        },
+        {
+          "bild": "CD-044",
+          "text": "Die PHP-Version auf dem Server zählt mehr als das Theme."
+        },
+        {
+          "bild": "CD-046",
+          "text": "Vor jedem Update: erst ein Backup."
+        },
+        {
+          "bild": "CD-045",
+          "text": "Updates aufschieben kostet später mehr."
+        },
+        {
+          "bild": "CD-047",
+          "text": "Und wenn doch etwas passiert: Ruhe bewahren."
+        }
+      ],
+      "caption": "Laut php.net endet der Sicherheits-Support für PHP 8.2 am 31.12.2026. Die PHP-Version siehst du im Hosting-Kundenbereich oder in WordPress unter Werkzeuge → Website-Zustand. Weißt du, welche Version deine Seite nutzt? 👇",
+      "hashtags": "#wordpress #php #websicherheit",
+      "aigc": true
+    },
+    {
+      "id": "TT-S07",
+      "typ": "showcase",
+      "titel": "Eine Seite pro Stadtteil",
+      "hook": [
+        "Eine eigene Seite",
+        "für jeden Stadtteil."
+      ],
+      "hook_akzent": 1,
+      "unterzeile": "Warum? Wisch mal.",
+      "seiten": [
+        "CD-W016",
+        "CD-W017",
+        "CD-W018"
+      ],
+      "fakten": [
+        "Jeder Wetzlarer Bezirk hat eine eigene Landingpage.",
+        "Gebaut für Notfallkunden mit dem Handy in der Hand.",
+        "Anruf mit einem Tipp."
+      ],
+      "caption": "Wer vor der verschlossenen Tür steht, sucht nach dem eigenen Stadtteil. Deshalb hat jeder Wetzlarer Bezirk bei der Schlüssel Schmiede eine eigene Seite. Clever oder übertrieben? 👇",
+      "hashtags": "#localseo #notdienst #google",
+      "aigc": false
+    },
+    {
+      "id": "TT-S08",
+      "typ": "showcase",
+      "titel": "Gehobener Gartenbau braucht große Bilder",
+      "hook": [
+        "Neues Jahr,",
+        "neue Website?"
+      ],
+      "hook_akzent": 1,
+      "unterzeile": "Zum Beispiel so: Garten- und Landschaftsbau aus Aßlar.",
+      "seiten": [
+        "CD-W028",
+        "CD-W029",
+        "CD-W030"
+      ],
+      "fakten": [
+        "Große Bilder auf den Leistungsseiten.",
+        "Ratgeber und Anfrageformular.",
+        "Standortseite mit Einsatzgebiet auf der Karte."
+      ],
+      "caption": "Exklusive Gärten brauchen eine Bühne: Für Memo BauT aus Aßlar setzen die Leistungsseiten auf große Bilder. Steht eine neue Website bei dir 2027 auf der Liste? 👇 Guten Rutsch!",
+      "hashtags": "#gartenbau #galabau #asslar #handwerk",
+      "aigc": false
+    }
+  ]
+}

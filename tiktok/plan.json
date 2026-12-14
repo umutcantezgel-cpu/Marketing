@@ -1,0 +1,141 @@
+{
+ "stand": "2026-12-15T00:36+01:00",
+ "eintraege": [
+  {
+   "id": "TT-T01",
+   "datum": "2026-12-15",
+   "status": "offen",
+   "zeit": "19:15",
+   "titel": "4 Website-Fehler, die Kunden kosten",
+   "slides": 6
+  },
+  {
+   "id": "TT-S01",
+   "datum": "2026-12-16",
+   "status": "offen",
+   "zeit": "19:15",
+   "titel": "Gasthaus: vorher nur Telefon",
+   "slides": 7
+  },
+  {
+   "id": "TT-T03",
+   "datum": "2026-12-17",
+   "status": "offen",
+   "zeit": "19:15",
+   "titel": "Website-Alltag 😅",
+   "slides": 5
+  },
+  {
+   "id": "TT-S02",
+   "datum": "2026-12-18",
+   "status": "offen",
+   "zeit": "19:15",
+   "titel": "Fliesenleger-Website mit 163 Seiten",
+   "slides": 7
+  },
+  {
+   "id": "TT-T04",
+   "datum": "2026-12-19",
+   "status": "offen",
+   "zeit": "11:45",
+   "titel": "Vorher / Nachher",
+   "slides": 5
+  },
+  {
+   "id": "TT-S04",
+   "datum": "2026-12-20",
+   "status": "offen",
+   "zeit": "11:45",
+   "titel": "Bewerben in 60 Sekunden",
+   "slides": 7
+  },
+  {
+   "id": "TT-T07",
+   "datum": "2026-12-21",
+   "status": "offen",
+   "zeit": "19:15",
+   "titel": "Welche Website braucht dein Betrieb?",
+   "slides": 6
+  },
+  {
+   "id": "TT-S03",
+   "datum": "2026-12-22",
+   "status": "offen",
+   "zeit": "19:15",
+   "titel": "Von der Visitenkarte zur Terminbuchung",
+   "slides": 7
+  },
+  {
+   "id": "TT-T05",
+   "datum": "2026-12-23",
+   "status": "offen",
+   "zeit": "19:15",
+   "titel": "Lokal gefunden werden",
+   "slides": 6
+  },
+  {
+   "id": "TT-S09",
+   "datum": "2026-12-24",
+   "status": "offen",
+   "zeit": "11:45",
+   "titel": "Boutique-Website",
+   "slides": 6
+  },
+  {
+   "id": "TT-T06",
+   "datum": "2026-12-25",
+   "status": "offen",
+   "zeit": "11:45",
+   "titel": "So entsteht eine Website",
+   "slides": 6
+  },
+  {
+   "id": "TT-S06",
+   "datum": "2026-12-26",
+   "status": "offen",
+   "zeit": "11:45",
+   "titel": "Zwei Fragen bis zur passenden Massage",
+   "slides": 7
+  },
+  {
+   "id": "TT-T08",
+   "datum": "2026-12-27",
+   "status": "offen",
+   "zeit": "11:45",
+   "titel": "Was moderne Websites können",
+   "slides": 6
+  },
+  {
+   "id": "TT-S05",
+   "datum": "2026-12-28",
+   "status": "offen",
+   "zeit": "19:15",
+   "titel": "Sauberkeit zeigen statt beschreiben",
+   "slides": 7
+  },
+  {
+   "id": "TT-T02",
+   "datum": "2026-12-29",
+   "status": "offen",
+   "zeit": "19:15",
+   "titel": "PHP 8.2: Ab 1. Januar ohne Sicherheitsupdates",
+   "slides": 7
+  },
+  {
+   "id": "TT-S07",
+   "datum": "2026-12-30",
+   "status": "offen",
+   "zeit": "19:15",
+   "titel": "Eine Seite pro Stadtteil",
+   "slides": 7
+  },
+  {
+   "id": "TT-S08",
+   "datum": "2026-12-31",
+   "status": "offen",
+   "zeit": "11:45",
+   "titel": "Gehobener Gartenbau braucht große Bilder",
+   "slides": 7
+  }
+ ]
+}

@@ -20,6 +20,9 @@ Modell: GPT Image 2.5, Variante Sunburst.
 **Tägliches Posten:** Claude Code plant über Metricool jeden Tag einen Post pro Firma ein, eine Woche im Voraus.
 Tagesplan, Einstellungen und Einrichtung: [posting/README.md](posting/README.md).
 
+**TikTok:** 17 Foto-Karussells für Coday (15.–31.12.), eingeplant über Metricool mit Musik von TikTok, dazu Antworten auf
+Kommentare in TikTok und Instagram: [tiktok/README.md](tiktok/README.md).
+
 ## So entsteht ein Bild
 
 1. Prompt aus `<Firma>/prompts.md` kopieren. Jeder Prompt ist komplett: Brand-Block mit Farben und Format, Szene, Text im Bild.
