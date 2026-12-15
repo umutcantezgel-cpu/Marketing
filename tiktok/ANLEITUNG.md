@@ -4,10 +4,11 @@ Die geplante Aufgabe „TikTok und Community: Coday“ arbeitet diese Anleitung 
 Ziel: TikTok hat jeden Tag bis 31.12.2026 ein Karussell eingeplant (`vorlauf_tage` im Voraus), und jeder echte
 Kommentar auf TikTok und Instagram bekommt spätestens im nächsten Lauf eine Antwort.
 
-Weg und Planungsart stehen in [einstellungen.json](einstellungen.json): Weg `buffer` (TikTok-Kanal in derselben
-Buffer-Organisation wie Instagram, Facebook und LinkedIn) oder `metricool`. Die Feed-Posts auf Instagram, Facebook
-und LinkedIn plant weiter die Aufgabe im Branch `claude/social-media-posting-setup-b4ochg`; diese Aufgabe legt in
-Buffer nur TikTok-Posts an.
+Weg und Planungsart stehen in [einstellungen.json](einstellungen.json): Weg `buffer` oder `metricool`. Seit 15.12.2026
+liegt TikTok in einem eigenen Buffer-Konto (Organisation `buffer_organisation` in `einstellungen.json`); dort sind auch
+die LinkedIn-Unternehmensseite und X verbunden, die diese Aufgabe nicht anfasst. Die Feed-Posts auf Instagram, Facebook
+und dem LinkedIn-Profil plant weiter die Aufgabe im Branch `claude/social-media-posting-setup-b4ochg` im alten
+Buffer-Konto; diese Aufgabe legt in Buffer nur TikTok-Posts an.
 
 ## Regeln
 
@@ -16,7 +17,7 @@ Buffer nur TikTok-Posts an.
     Branch `claude/amazing-goldberg-pf9v11`
   - Buffer (Weg `buffer` in `tiktok/einstellungen.json`): `list_channels`, `list_posts`, `get_post`, `list_assets`,
     `upload_asset` (nur die Links aus `faellig`) und `create_post` (nur mit `create_post` aus `faellig`, unverändert,
-    plus `assets`). Immer Organisation `6b0dc0348f42c4e1f7a7164d`, immer nur der TikTok-Kanal aus `einstellungen.json`.
+    plus `assets`). Immer die Organisation `buffer_organisation` und nur der TikTok-Kanal `buffer_kanal` aus `einstellungen.json`.
   - Metricool (nur bei Weg `metricool`): `getBrandSettings`, `getScheduledPosts`, `createScheduledPost` (nur mit
     `blogId`, `date` und `info` aus `faellig`, unverändert)
   - Windsor: `get_connectors`, `get_fields`, `get_data` (instagram, tiktok_organic), `instagram_reply_to_comment`,

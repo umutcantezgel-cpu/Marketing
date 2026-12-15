@@ -1,8 +1,9 @@
 {
   "weg": "buffer",
-  "buffer_organisation": "6b0dc0348f42c4e1f7a7164d",
-  "buffer_kanal": null,
+  "buffer_organisation": "6b2079e41f0a2f7701d1e033",
+  "buffer_kanal": "6b207a4ab77058c040c5f456",
   "planung": "automatic",
   "vorlauf_tage": 3,
-  "hinweis": "weg: buffer oder metricool. planung (nur Buffer): automatic = Buffer veröffentlicht selbst, ohne Musik; notification = Buffer erinnert Umut zur Sendezeit, er wählt in der TikTok-App einen Sound und postet. buffer_kanal trägt tools/tiktok.py kanal aus list_channels ein."
+  "hinweis": "weg: buffer oder metricool. planung (nur Buffer): automatic = Buffer veröffentlicht selbst, ohne Musik; notification = Buffer erinnert Umut zur Sendezeit, er wählt in der TikTok-App einen Sound und postet. buffer_kanal trägt tools/tiktok.py kanal aus list_channels ein.",
+  "buffer_konto": "umut@codayweb.com (seit 15.12.2026; Instagram, Facebook und LinkedIn-Profil liegen im alten Konto der Buffer-Aufgabe)"
 }

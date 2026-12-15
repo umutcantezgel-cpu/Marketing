@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-15T08:13+01:00",
+ "stand": "2026-12-15T16:05+01:00",
  "eintraege": [
   {
    "id": "TT-T01",
    "datum": "2026-12-15",
-   "status": "offen",
+   "status": "geplant",
    "zeit": "19:15",
    "titel": "4 Website-Fehler, die Kunden kosten",
    "slides": 6
@@ -12,7 +12,7 @@
   {
    "id": "TT-S01",
    "datum": "2026-12-16",
-   "status": "offen",
+   "status": "geplant",
    "zeit": "19:15",
    "titel": "Gasthaus: vorher nur Telefon",
    "slides": 7
@@ -20,7 +20,7 @@
   {
    "id": "TT-T03",
    "datum": "2026-12-17",
-   "status": "offen",
+   "status": "geplant",
    "zeit": "19:15",
    "titel": "Website-Alltag 😅",
    "slides": 5
@@ -28,7 +28,7 @@
   {
    "id": "TT-S02",
    "datum": "2026-12-18",
-   "status": "offen",
+   "status": "geplant",
    "zeit": "19:15",
    "titel": "Fliesenleger-Website mit 163 Seiten",
    "slides": 7

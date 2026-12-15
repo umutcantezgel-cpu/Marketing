@@ -24,10 +24,10 @@ im Posting-Branch.
 
 | Datum | Zeit | ID | Thema | Slides | Status |
 | --- | --- | --- | --- | --- | --- |
-| Di 15.12. | 19:15 | [TT-T01](slides/TT-T01/) | 4 Website-Fehler, die Kunden kosten | 6 | offen |
-| Mi 16.12. | 19:15 | [TT-S01](slides/TT-S01/) | Gasthaus: vorher nur Telefon | 7 | offen |
-| Do 17.12. | 19:15 | [TT-T03](slides/TT-T03/) | Website-Alltag 😅 | 5 | offen |
-| Fr 18.12. | 19:15 | [TT-S02](slides/TT-S02/) | Fliesenleger-Website mit 163 Seiten | 7 | offen |
+| Di 15.12. | 19:15 | [TT-T01](slides/TT-T01/) | 4 Website-Fehler, die Kunden kosten | 6 | geplant |
+| Mi 16.12. | 19:15 | [TT-S01](slides/TT-S01/) | Gasthaus: vorher nur Telefon | 7 | geplant |
+| Do 17.12. | 19:15 | [TT-T03](slides/TT-T03/) | Website-Alltag 😅 | 5 | geplant |
+| Fr 18.12. | 19:15 | [TT-S02](slides/TT-S02/) | Fliesenleger-Website mit 163 Seiten | 7 | geplant |
 | Sa 19.12. | 11:45 | [TT-T04](slides/TT-T04/) | Vorher / Nachher | 5 | offen |
 | So 20.12. | 11:45 | [TT-S04](slides/TT-S04/) | Bewerben in 60 Sekunden | 7 | offen |
 | Mo 21.12. | 19:15 | [TT-T07](slides/TT-T07/) | Welche Website braucht dein Betrieb? | 6 | offen |
