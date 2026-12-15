@@ -24,7 +24,7 @@ im Posting-Branch.
 
 | Datum | Zeit | ID | Thema | Slides | Status |
 | --- | --- | --- | --- | --- | --- |
-| Di 15.12. | 19:15 | [TT-T01](slides/TT-T01/) | 4 Website-Fehler, die Kunden kosten | 6 | geplant |
+| Di 15.12. | 19:15 | [TT-T01](slides/TT-T01/) | 4 Website-Fehler, die Kunden kosten | 6 | veroeffentlicht |
 | Mi 16.12. | 19:15 | [TT-S01](slides/TT-S01/) | Gasthaus: vorher nur Telefon | 7 | geplant |
 | Do 17.12. | 19:15 | [TT-T03](slides/TT-T03/) | Website-Alltag 😅 | 5 | geplant |
 | Fr 18.12. | 19:15 | [TT-S02](slides/TT-S02/) | Fliesenleger-Website mit 163 Seiten | 7 | geplant |
