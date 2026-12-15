@@ -1,11 +1,13 @@
 # TikTok: Coday
 
-Foto-Karussells für TikTok, eingeplant über Metricool (Marke codayweb, Netzwerk TikTok). TikTok legt über
-`autoAddMusic` selbst passende, lizenzierte Musik darunter. Die tägliche Aufgabe plant 3 Tage im Voraus und
-beantwortet Kommentare auf TikTok und Instagram. Ablauf und Regeln: [ANLEITUNG.md](ANLEITUNG.md).
+Foto-Karussells für TikTok, eingeplant über Buffer (TikTok-Kanal in der Organisation von Instagram, Facebook und
+LinkedIn). Mit `planung` `automatic` veröffentlicht Buffer selbst, ohne Musik; mit `notification` erinnert Buffer zur
+Sendezeit, und der Sound kommt in der TikTok-App dazu ([einstellungen.json](einstellungen.json)). Die tägliche Aufgabe
+plant 3 Tage im Voraus und beantwortet Kommentare auf TikTok und Instagram. Ablauf und Regeln: [ANLEITUNG.md](ANLEITUNG.md).
 
 | Datei | Inhalt |
 | --- | --- |
+| [einstellungen.json](einstellungen.json) | Weg (Buffer oder Metricool), TikTok-Kanal, Planungsart, Vorlauf |
 | [karussells.json](karussells.json) | Inhalte: Hook, Slides, Fakten, Caption, Hashtags, KI-Kennzeichnung |
 | [slides/](slides/) | fertige Slides, 1080 × 1920, je Karussell ein Ordner |
 | [plan.json](plan.json) | Termine (verteilt von `tools/tiktok.py plan`) |

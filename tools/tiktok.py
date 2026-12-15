@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
-"""TikTok für Coday: Foto-Karussells bauen, Termine verteilen, Metricool-Aufträge liefern, Log führen.
+"""TikTok für Coday: Foto-Karussells bauen, Termine verteilen, Aufträge für Buffer (oder Metricool) liefern, Log.
 
-TikTok-Foto-Posts gehen über Metricool (Netzwerk "tiktok" der Marke codayweb). Metricool lädt die Slides per Link
-aus diesem öffentlichen Repo und plant sie zur Uhrzeit ein. autoAddMusic lässt TikTok passende, lizenzierte Musik
-unter das Karussell legen (TikTok-API, nur bei Foto-Posts). Ablauf der täglichen Aufgabe: tiktok/ANLEITUNG.md.
+Weg und Planungsart stehen in tiktok/einstellungen.json. Buffer: Slides per upload_asset aus diesem öffentlichen Repo
+laden, dann create_post auf dem TikTok-Kanal. Mit planung "automatic" veröffentlicht Buffer selbst (ohne Musik, die
+Buffer-API kennt keine TikTok-Sounds); mit "notification" erinnert Buffer zur Sendezeit, und der Sound kommt in der
+TikTok-App dazu. Metricool: createScheduledPost mit autoAddMusic. Ablauf der täglichen Aufgabe: tiktok/ANLEITUNG.md.
 
 Aufruf:
   python3 tools/tiktok.py bauen [--showcase-medien DIR] [--nur ID]   Slides nach tiktok/slides/<ID>/NN.jpg
   python3 tools/tiktok.py plan                                       Termine verteilen: tiktok/plan.json, README-Tabelle
-  python3 tools/tiktok.py faellig [--tage 3]                         fertige createScheduledPost-Aufträge (JSON)
-  python3 tools/tiktok.py eintragen 'ID;STATUS;METRICOOL_ID;BEMERKUNG' ...   ("-" liest Zeilen von stdin)
+  python3 tools/tiktok.py kanal -                                    Antwort von list_channels: TikTok-Kanal eintragen
+  python3 tools/tiktok.py faellig [--tage N]                         fertige Aufträge (JSON)
+  python3 tools/tiktok.py eintragen 'ID;STATUS;POST_ID;BEMERKUNG' ...   ("-" liest Zeilen von stdin)
   python3 tools/tiktok.py status                                     Übersicht
 """
 
@@ -29,6 +31,7 @@ ROOT = Path(__file__).resolve().parent.parent
 TT = ROOT / "tiktok"
 DEF = TT / "karussells.json"
 PLAN = TT / "plan.json"
+SETTINGS = TT / "einstellungen.json"
 LOG = TT / "log.csv"
 SLIDES = TT / "slides"
 FONTS = ROOT / "tools" / "fonts"
@@ -36,7 +39,7 @@ TZ = ZoneInfo("Europe/Berlin")
 BLOG_ID = "7535708"
 BRANCH = "claude/amazing-goldberg-pf9v11"
 URL = f"https://raw.githubusercontent.com/umutcantezgel-cpu/Marketing/{BRANCH}/tiktok/slides/{{id}}/{{datei}}"
-LOG_FIELDS = ["zeit", "id", "datum", "status", "metricool_id", "bemerkung"]
+LOG_FIELDS = ["zeit", "id", "datum", "status", "post_id", "bemerkung"]
 DONE = {"geplant", "veroeffentlicht"}
 MIN_VORLAUF = dt.timedelta(minutes=45)
 
@@ -248,7 +251,21 @@ def caption(defs, k):
     return f"{k['caption']}\n\n{' '.join(seen[:6])}"
 
 
+def alt_texts(k, files):
+    """Alternativtext je Slide (Buffer verlangt ihn bei Bildern)."""
+    texts = [" ".join(k["hook"]) + " " + k["unterzeile"]]
+    if k["typ"] == "bilder":
+        texts += [s["text"] for s in k["slides"]]
+    else:
+        frames = len(files) - 3
+        texts += [f"Screenshot der Website, Referenz von Coday ({k['titel']})"] * frames
+        texts.append("Was die Website kann: " + " ".join(k["fakten"]))
+    texts.append("Kostenloser Website-Check auf codayweb.de")
+    return texts[:len(files)] + [k["titel"]] * max(0, len(files) - len(texts))
+
+
 def jobs(defs, days):
+    cfg = settings()
     now = dt.datetime.now(TZ)
     limit = now.date() + dt.timedelta(days=days)
     out = []
@@ -261,13 +278,39 @@ def jobs(defs, days):
             out.append({"id": k["id"], "fehler": "keine Slides gebaut"})
             continue
         when = post_time(defs, dt.date.fromisoformat(e["datum"]))
+        urls = [URL.format(id=k["id"], datei=f) for f in files]
+        if cfg["weg"] == "buffer":
+            if not cfg.get("buffer_kanal"):
+                out.append({"id": k["id"], "fehler": "kein TikTok-Kanal in Buffer (tools/tiktok.py kanal)"})
+                continue
+            utc = when.astimezone(dt.timezone.utc)
+            out.append({
+                "id": k["id"], "datum": e["datum"], "zeit": when.strftime("%H:%M"),
+                "zeit_utc": utc.strftime("%Y-%m-%dT%H:%M:%S.000Z"),
+                "list_posts": {"organizationId": cfg["buffer_organisation"], "channelIds": [cfg["buffer_kanal"]],
+                               "dueAt": {"start": f"{e['datum']}T00:00:00+01:00", "end": f"{e['datum']}T23:59:59+01:00"}},
+                "upload_asset": [{"organizationId": cfg["buffer_organisation"], "url": u, "name": f"{k['id']}-{f}"}
+                                 for u, f in zip(urls, files)],
+                "alt_texte": alt_texts(k, files),
+                "create_post": {
+                    "channelId": cfg["buffer_kanal"],
+                    "schedulingType": cfg.get("planung", "automatic"),
+                    "mode": "customScheduled",
+                    "dueAt": when.isoformat(),
+                    "text": caption(defs, k),
+                    "metadata": {"tiktok": {"title": k["titel"][:90], "isAiGenerated": bool(k["aigc"]),
+                                            "isBrandOrganic": True}},
+                    "assets": "IN DER REIHENFOLGE VON upload_asset: {\"image\": {\"id\": ASSET_ID, \"metadata\": {\"altText\": alt_texte[i]}}}",
+                },
+            })
+            continue
         info = {
             "autoPublish": True,
             "draft": False,
             "descendants": [],
             "firstCommentText": "",
             "hasNotReadNotes": False,
-            "media": [URL.format(id=k["id"], datei=f) for f in files],
+            "media": urls,
             "mediaAltText": [],
             "providers": [{"network": "tiktok"}],
             "publicationDate": {"dateTime": when.strftime("%Y-%m-%dT%H:%M:%S"), "timezone": "Europe/Berlin"},
@@ -289,6 +332,31 @@ def jobs(defs, days):
         out.append({"id": k["id"], "datum": e["datum"], "blogId": BLOG_ID, "date": when.isoformat(),
                     "info": json.dumps(info, ensure_ascii=False)})
     return out
+
+
+def settings():
+    return json.loads(SETTINGS.read_text(encoding="utf-8"))
+
+
+def set_channel(source):
+    """TikTok-Kanal aus der Antwort von list_channels übernehmen (genau einer, verbunden, nicht gesperrt)."""
+    body = source.strip()
+    start = min([i for i in (body.find("["), body.find("{")) if i >= 0] or [0])
+    data = json.JSONDecoder().raw_decode(body[start:])[0]
+    channels = data if isinstance(data, list) else data.get("channels", [])
+    tiktok = [c for c in channels if isinstance(c, dict) and c.get("service") == "tiktok"]
+    ok = [c for c in tiktok if not c.get("isDisconnected") and not c.get("isLocked")]
+    cfg = settings()
+    if len(ok) != 1:
+        print(json.dumps({"kanal": cfg.get("buffer_kanal"), "melden":
+                          "kein verbundener TikTok-Kanal in Buffer" if not ok else "mehrere TikTok-Kanäle, keiner übernommen"},
+                         ensure_ascii=False))
+        return
+    if cfg.get("buffer_kanal") != ok[0]["id"]:
+        cfg["buffer_kanal"] = ok[0]["id"]
+        SETTINGS.write_text(json.dumps(cfg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps({"kanal": ok[0]["id"], "name": ok[0].get("displayName") or ok[0].get("name"),
+                      "planung": cfg.get("planung")}, ensure_ascii=False))
 
 
 def add_log(lines):
@@ -320,8 +388,10 @@ def main():
     b.add_argument("--showcase-medien")
     b.add_argument("--nur")
     sub.add_parser("plan")
+    kn = sub.add_parser("kanal")
+    kn.add_argument("quelle", help="Antwort von list_channels als JSON, - für stdin")
     f = sub.add_parser("faellig")
-    f.add_argument("--tage", type=int, default=3)
+    f.add_argument("--tage", type=int, default=None)
     e = sub.add_parser("eintragen")
     e.add_argument("zeilen", nargs="+")
     sub.add_parser("status")
@@ -335,8 +405,13 @@ def main():
     elif a.cmd == "plan":
         for e in write_plan(defs):
             print(f"{e['datum']} {e['zeit']} {e['id']} {e['status']:<15} {e['titel']}")
+    elif a.cmd == "kanal":
+        set_channel(sys.stdin.read() if a.quelle == "-" else Path(a.quelle).read_text(encoding="utf-8"))
     elif a.cmd == "faellig":
-        print(json.dumps({"auftraege": jobs(defs, a.tage)}, ensure_ascii=False, indent=1))
+        cfg = settings()
+        days = a.tage if a.tage is not None else cfg.get("vorlauf_tage", 3)
+        print(json.dumps({"weg": cfg["weg"], "planung": cfg.get("planung"), "auftraege": jobs(defs, days)},
+                         ensure_ascii=False, indent=1))
     elif a.cmd == "eintragen":
         add_log(sys.stdin.read().splitlines() if a.zeilen == ["-"] else a.zeilen)
         write_plan(defs)
