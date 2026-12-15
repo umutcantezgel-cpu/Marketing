@@ -20,8 +20,7 @@ Modell: GPT Image 2.5, Variante Sunburst.
 **Tägliches Posten:** Claude Code plant über Metricool jeden Tag einen Post pro Firma ein, eine Woche im Voraus.
 Tagesplan, Einstellungen und Einrichtung: [posting/README.md](posting/README.md).
 
-**TikTok:** 17 Foto-Karussells für Coday (15.–31.12.), eingeplant über Buffer, dazu Antworten auf
-Kommentare in TikTok und Instagram: [tiktok/README.md](tiktok/README.md).
+**TikTok, X und LinkedIn-Unternehmensseite** (eigenes Buffer-Konto): täglich ein Foto-Karussell auf TikTok ([tiktok/README.md](tiktok/README.md)) und alle freigegebenen Coday-Posts im hohen Takt auf X, der LinkedIn-Seite und TikTok bis Anfang Januar ([kanaele/README.md](kanaele/README.md)). Ablauf der täglichen Läufe: [tiktok/ANLEITUNG.md](tiktok/ANLEITUNG.md).
 
 ## So entsteht ein Bild
 

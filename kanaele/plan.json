@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T16:27+01:00",
+ "stand": "2026-12-15T16:30+01:00",
  "kanaele": {
   "linkedin": {
    "eintraege": [
@@ -18,14 +18,14 @@
     {
      "post": "CD-017",
      "zeit": "2026-12-16T10:30+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b215ca024982d0428d8216d"
     },
     {
      "post": "CD-W001",
      "zeit": "2026-12-16T14:30+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b215cfe23a0fa7a0c573663"
     },
     {
      "post": "CD-044",
@@ -588,8 +588,8 @@
     {
      "post": "CD-W001",
      "zeit": "2026-12-16T10:15+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b215cf524982d0428d835e6"
     },
     {
      "post": "CD-044",

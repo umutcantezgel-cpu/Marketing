@@ -17,16 +17,16 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 
 | Kanal | Posts | erster Termin | letzter Termin | eingeplant oder veröffentlicht |
 | --- | --- | --- | --- | --- |
-| linkedin | 93 | 2026-12-15 18:00 | 2027-01-07 10:30 | 2 |
-| twitter | 93 | 2026-12-15 17:45 | 2027-01-02 08:30 | 3 |
+| linkedin | 93 | 2026-12-15 18:00 | 2027-01-07 10:30 | 4 |
+| twitter | 93 | 2026-12-15 17:45 | 2027-01-02 08:30 | 4 |
 | tiktok | 77 | 2026-12-15 21:30 | 2027-01-03 20:30 | 0 |
 
 | Termin | Kanal | Post | Titel | Status |
 | --- | --- | --- | --- | --- |
 | 2026-12-15 18:00 | linkedin | CD-K4 | Vor den Feiertagen | geplant |
 | 2026-12-16 08:00 | linkedin | CD-105 | Pension: direkt buchen | geplant |
-| 2026-12-16 10:30 | linkedin | CD-017 | Handwerk | offen |
-| 2026-12-16 14:30 | linkedin | CD-W001 | Fliesenverlegung Tezgel: Startseite | offen |
+| 2026-12-16 10:30 | linkedin | CD-017 | Handwerk | geplant |
+| 2026-12-16 14:30 | linkedin | CD-W001 | Fliesenverlegung Tezgel: Startseite | geplant |
 | 2026-12-16 16:15 | linkedin | CD-044 | Server aktuell? | offen |
 | 2026-12-16 18:00 | linkedin | CD-025 | 3D begehbar | offen |
 | 2026-12-17 08:00 | linkedin | CD-067 | Core Web Vitals | offen |
@@ -119,7 +119,7 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 | 2026-12-15 17:45 | twitter | CD-K4 | Vor den Feiertagen | geplant |
 | 2026-12-15 20:15 | twitter | CD-105 | Pension: direkt buchen | geplant |
 | 2026-12-16 08:30 | twitter | CD-017 | Handwerk | geplant |
-| 2026-12-16 10:15 | twitter | CD-W001 | Fliesenverlegung Tezgel: Startseite | offen |
+| 2026-12-16 10:15 | twitter | CD-W001 | Fliesenverlegung Tezgel: Startseite | geplant |
 | 2026-12-16 13:30 | twitter | CD-044 | Server aktuell? | offen |
 | 2026-12-16 15:15 | twitter | CD-025 | 3D begehbar | offen |
 | 2026-12-16 17:45 | twitter | CD-067 | Core Web Vitals | offen |
