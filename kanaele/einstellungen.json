@@ -8,14 +8,14 @@
         "werktags": [
           "08:00",
           "10:30",
-          "12:30",
-          "15:00",
-          "17:30"
+          "14:30",
+          "16:15",
+          "18:00"
         ],
         "wochenende": [
           "10:00",
-          "13:30",
-          "17:00"
+          "15:00",
+          "17:30"
         ]
       }
     },
@@ -24,17 +24,17 @@
       "name": "X Codayweb",
       "zeiten": {
         "werktags": [
-          "07:45",
+          "08:30",
           "10:15",
-          "12:45",
+          "13:30",
           "15:15",
           "17:45",
           "20:15"
         ],
         "wochenende": [
-          "07:45",
+          "08:30",
           "10:15",
-          "12:45",
+          "13:30",
           "15:15",
           "17:45",
           "20:15"
@@ -60,5 +60,5 @@
       }
     }
   },
-  "hinweis": "Wochenende gilt auch an den Feiertagen aus tiktok/karussells.json. Die TikTok-Karussells (tools/tiktok.py) laufen werktags 19:15, am Wochenende 11:45."
+  "hinweis": "Wochenende gilt auch an den Feiertagen aus tiktok/karussells.json. Die TikTok-Karussells (tools/tiktok.py) laufen werktags 19:15, am Wochenende 11:45. Eigene Posts auf X (07:45, 12:15) und LinkedIn (12:15, 13:00) laufen außerhalb von Buffer; die Zeiten hier weichen ihnen aus."
 }
