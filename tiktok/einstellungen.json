@@ -5,5 +5,5 @@
   "planung": "automatic",
   "vorlauf_tage": 3,
   "hinweis": "weg: buffer oder metricool. planung (nur Buffer): automatic = Buffer veröffentlicht selbst, ohne Musik; notification = Buffer erinnert Umut zur Sendezeit, er wählt in der TikTok-App einen Sound und postet. buffer_kanal trägt tools/tiktok.py kanal aus list_channels ein.",
-  "buffer_konto": "umut@codayweb.com (seit 15.12.2026; Instagram, Facebook und LinkedIn-Profil liegen im alten Konto der Buffer-Aufgabe)"
+  "buffer_konto": "neues Buffer-Konto seit 15.12.2026 (TikTok, X, LinkedIn-Unternehmensseite); Instagram, Facebook und LinkedIn-Profil liegen im alten Konto der Posting-Aufgabe"
 }

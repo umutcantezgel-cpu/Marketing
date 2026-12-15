@@ -1,0 +1,64 @@
+{
+  "buffer_organisation": "6b2079e41f0a2f7701d1e033",
+  "kanaele": {
+    "linkedin": {
+      "id": "6b207a61b77058c040c5f8c0",
+      "name": "LinkedIn-Unternehmensseite Coday",
+      "zeiten": {
+        "werktags": [
+          "08:00",
+          "10:30",
+          "12:30",
+          "15:00",
+          "17:30"
+        ],
+        "wochenende": [
+          "10:00",
+          "13:30",
+          "17:00"
+        ]
+      }
+    },
+    "twitter": {
+      "id": "6b207a80b77058c040c5fa64",
+      "name": "X Codayweb",
+      "zeiten": {
+        "werktags": [
+          "07:45",
+          "10:15",
+          "12:45",
+          "15:15",
+          "17:45",
+          "20:15"
+        ],
+        "wochenende": [
+          "07:45",
+          "10:15",
+          "12:45",
+          "15:15",
+          "17:45",
+          "20:15"
+        ]
+      }
+    },
+    "tiktok": {
+      "id": "6b207a4ab77058c040c5f456",
+      "name": "TikTok codayweb (zusätzlich zu den Karussells)",
+      "zeiten": {
+        "werktags": [
+          "08:15",
+          "12:30",
+          "16:30",
+          "21:30"
+        ],
+        "wochenende": [
+          "09:00",
+          "14:30",
+          "17:30",
+          "20:30"
+        ]
+      }
+    }
+  },
+  "hinweis": "Wochenende gilt auch an den Feiertagen aus tiktok/karussells.json. Die TikTok-Karussells (tools/tiktok.py) laufen werktags 19:15, am Wochenende 11:45."
+}
