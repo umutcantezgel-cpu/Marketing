@@ -1,15 +1,12 @@
 # Tagesplan Coday
 
-Stand 15.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
+Stand 16.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
 
 ⚠️ Wartet auf Freigabe (Gründe unten): Der Termin ist vorläufig. Der Post geht erst raus, wenn seine ID in `posting/geprueft.txt` steht, und rückt bis dahin jeden Tag nach.  
 ✋ Story mit Sticker (Umfrage, Quiz, Link): Metricool erinnert in der App, der Sticker kommt von Hand dazu.
 
 | Datum | Feed-Post | Text | Story |
 | --- | --- | --- | --- |
-| Mi 16.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-076.jpg" width="90"><br>[CD-076](prompts.md#cd-076) Humor: PHP 8.2 nach Silvester | Plan dein PHP-Update rechtzeitig. Kostenloser Check: Link in Bio. |  |
-| Mi 16.12.2026 (2. Post) | 🎬 CD-W014 Batherm Haustechnik: Kostenlose Erstberatung ([Case Study](https://www.codayweb.de/de/work/batherm), Textvariante 1) | Erstberatung für Batherm: die kostenlose Fachberatung online buchen Kunden buchen ihre kostenlose Fachberatung direkt in einem eingebundenen Kalender (Calendly). Vorher kostete die Terminvereinbarung viel Handarbeit. |  |
-| Mi 16.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-052.jpg" width="90"><br>[CD-052](prompts.md#cd-052) Website und Profil im Einklang | Sorg für einheitliche Daten überall, auf der Website und im Unternehmensprofil. Kostenloser Check: Link in Bio. |  |
 | Do 17.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-019.jpg" width="90"><br>[CD-019](prompts.md#cd-019) Friseur | Deine Kundinnen buchen, wenn sie Zeit haben, nicht nur während der Öffnungszeiten. (KI-generiertes Symbolbild) |  |
 | Do 17.12.2026 (2. Post) | 🎬 CD-W017 Schlüssel Schmiede Wetzlar: Notdienst ([Case Study](https://www.codayweb.de/de/work/schluesseldienst-wetzlar), Textvariante 1) | Notdienst-Seite für die Schlüssel Schmiede Wetzlar: Anruf mit einem Tipp Wer vor der verschlossenen Tür steht, hat das Handy in der Hand. Die Website ist für mobile Notfallkunden gebaut, mit Click-to-Call-Buttons und Festpreisen ab 99 €. |  |
 | Do 17.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-107.jpg" width="90"><br>[CD-107](prompts.md#cd-107) Wem gehört deine Domain? | Ist deine Domain auf eine frühere Agentur oder einen Bekannten eingetragen, können Umzug und Änderungen schnell kompliziert werden. Prüf, wer als Inhaber eingetragen ist, oder lass es mich im kostenlosen Check ansehen: Link in Bio. |  |
@@ -156,6 +153,7 @@ Stand 15.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochene
 | Mo 12.04.2027 | 🎬 CD-W013 Batherm Haustechnik: Startseite ([Case Study](https://www.codayweb.de/de/work/batherm), Textvariante 2) (Wiederholung) | Neue Website für Batherm Haustechnik aus Wetzlar Kein Redesign, sondern eine Neupositionierung: Ich habe Batherm als Premium-Dienstleister inszeniert, mit einer Next.js-Website, die auf schnelles Laden ausgelegt ist. |  |
 | Di 13.04.2027 | 🎬 CD-W016 Schlüssel Schmiede Wetzlar: Startseite ([Case Study](https://www.codayweb.de/de/work/schluesseldienst-wetzlar), Textvariante 2) (Wiederholung) | Neue Website für die Schlüssel Schmiede Wetzlar Gebaut für Notfallkunden am Handy: Anruf mit einem Tipp, eine Echtzeit-Verfügbarkeitsanzeige und für jeden Wetzlarer Stadtteil eine eigene Seite. |  |
 | Mi 14.04.2027 | 🎬 CD-W019 Lindener Ratsstuben: Startseite ([Case Study](https://www.codayweb.de/de/work/lindener-ratsstuben), Textvariante 2) (Wiederholung) | Neue Website für die Lindener Ratsstuben aus Linden (Landkreis Gießen) Warme Farben, große Bilder und eine Speisekarte, die auf jedem Handy lesbar ist. Dazu habe ich das Google-Unternehmensprofil optimiert und die Seite als Restaurant ausgezeichnet, damit Google das Gasthaus richtig einordnet. |  |
+| Do 15.04.2027 | 🎬 CD-W022 Talia Boutique: Startseite ([Case Study](https://www.codayweb.de/de/work/talia-boutique), Textvariante 2) (Wiederholung) | Neue Website für die Talia Boutique aus Wetzlar Die Boutique in der Bahnhofstraße zeigt online Lookbook, Journal und Kundenstimmen, dazu gibt es eine Anmeldung für Neuigkeiten zu Kollektionen. Mobile First, gebaut mit Next.js. |  |
 
 ## Wartet auf Freigabe
 
@@ -166,7 +164,7 @@ Zum Freigeben die ID in `posting/geprueft.txt` eintragen.
 
 ## Leere Slots
 
-211 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-29 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
+213 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-29 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
 
 ## Nicht eingeplant
 
