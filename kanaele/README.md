@@ -17,24 +17,24 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 
 | Kanal | Posts | erster Termin | letzter Termin | eingeplant oder veröffentlicht |
 | --- | --- | --- | --- | --- |
-| linkedin | 93 | 2026-12-15 18:00 | 2027-01-07 10:30 | 11 |
-| twitter | 93 | 2026-12-15 17:45 | 2027-01-02 08:30 | 14 |
-| tiktok | 77 | 2026-12-15 21:30 | 2027-01-03 20:30 | 6 |
+| linkedin | 93 | 2026-12-15 18:00 | 2027-01-07 10:30 | 12 |
+| twitter | 93 | 2026-12-15 17:45 | 2027-01-02 08:30 | 15 |
+| tiktok | 77 | 2026-12-15 21:30 | 2027-01-03 20:30 | 9 |
 
 | Termin | Kanal | Post | Titel | Status |
 | --- | --- | --- | --- | --- |
 | 2026-12-15 18:00 | linkedin | CD-K4 | Vor den Feiertagen | veroeffentlicht |
 | 2026-12-16 08:00 | linkedin | CD-105 | Pension: direkt buchen | veroeffentlicht |
 | 2026-12-16 10:30 | linkedin | CD-017 | Handwerk | veroeffentlicht |
-| 2026-12-16 14:30 | linkedin | CD-W001 | Fliesenverlegung Tezgel: Startseite | geplant |
-| 2026-12-16 16:15 | linkedin | CD-044 | Server aktuell? | geplant |
-| 2026-12-16 18:00 | linkedin | CD-025 | 3D begehbar | geplant |
+| 2026-12-16 14:30 | linkedin | CD-W001 | Fliesenverlegung Tezgel: Startseite | veroeffentlicht |
+| 2026-12-16 16:15 | linkedin | CD-044 | Server aktuell? | veroeffentlicht |
+| 2026-12-16 18:00 | linkedin | CD-025 | 3D begehbar | veroeffentlicht |
 | 2026-12-17 08:00 | linkedin | CD-067 | Core Web Vitals | geplant |
 | 2026-12-17 10:30 | linkedin | CD-W004 | Rêve Pur: Startseite | geplant |
 | 2026-12-17 14:30 | linkedin | CD-026 | Meme: Plugin-Update | geplant |
 | 2026-12-17 16:15 | linkedin | CD-027 | Behind the Scenes | geplant |
 | 2026-12-17 18:00 | linkedin | CD-W007 | Bad & Energie: Startseite | geplant |
-| 2026-12-18 08:00 | linkedin | CD-054 | Kontaktformular kaputt? | offen |
+| 2026-12-18 08:00 | linkedin | CD-054 | Kontaktformular kaputt? | geplant |
 | 2026-12-18 10:30 | linkedin | CD-022 | Lokal | offen |
 | 2026-12-18 14:30 | linkedin | CD-023 | Vorher/Nachher (Konzept) | offen |
 | 2026-12-18 16:15 | linkedin | CD-W010 | AKAN Dienstleistung: Startseite | offen |
@@ -120,17 +120,17 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 | 2026-12-15 20:15 | twitter | CD-105 | Pension: direkt buchen | veroeffentlicht |
 | 2026-12-16 08:30 | twitter | CD-017 | Handwerk | veroeffentlicht |
 | 2026-12-16 10:15 | twitter | CD-W001 | Fliesenverlegung Tezgel: Startseite | veroeffentlicht |
-| 2026-12-16 13:30 | twitter | CD-044 | Server aktuell? | geplant |
-| 2026-12-16 15:15 | twitter | CD-025 | 3D begehbar | geplant |
-| 2026-12-16 17:45 | twitter | CD-067 | Core Web Vitals | geplant |
-| 2026-12-16 20:15 | twitter | CD-W004 | Rêve Pur: Startseite | geplant |
+| 2026-12-16 13:30 | twitter | CD-044 | Server aktuell? | veroeffentlicht |
+| 2026-12-16 15:15 | twitter | CD-025 | 3D begehbar | veroeffentlicht |
+| 2026-12-16 17:45 | twitter | CD-067 | Core Web Vitals | veroeffentlicht |
+| 2026-12-16 20:15 | twitter | CD-W004 | Rêve Pur: Startseite | veroeffentlicht |
 | 2026-12-17 08:30 | twitter | CD-026 | Meme: Plugin-Update | geplant |
 | 2026-12-17 10:15 | twitter | CD-027 | Behind the Scenes | geplant |
 | 2026-12-17 13:30 | twitter | CD-W007 | Bad & Energie: Startseite | geplant |
 | 2026-12-17 15:15 | twitter | CD-054 | Kontaktformular kaputt? | geplant |
 | 2026-12-17 17:45 | twitter | CD-022 | Lokal | geplant |
 | 2026-12-17 20:15 | twitter | CD-023 | Vorher/Nachher (Konzept) | geplant |
-| 2026-12-18 08:30 | twitter | CD-W010 | AKAN Dienstleistung: Startseite | offen |
+| 2026-12-18 08:30 | twitter | CD-W010 | AKAN Dienstleistung: Startseite | geplant |
 | 2026-12-18 10:15 | twitter | CD-K3 | 5 Website-Mythen | offen |
 | 2026-12-18 13:30 | twitter | CD-070 | Zahlen: Mobile Performance | offen |
 | 2026-12-18 15:15 | twitter | CD-W013 | Batherm Haustechnik: Startseite | offen |
@@ -211,13 +211,13 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 | 2027-01-02 08:30 | twitter | CD-114 | Footer im neuen Jahr | offen |
 | 2026-12-15 21:30 | tiktok | CD-K4 | Vor den Feiertagen | veroeffentlicht |
 | 2026-12-16 08:15 | tiktok | CD-067 | Core Web Vitals | veroeffentlicht |
-| 2026-12-16 12:30 | tiktok | CD-W001 | Fliesenverlegung Tezgel: Startseite | geplant |
-| 2026-12-16 16:30 | tiktok | CD-028 | Story: Website-Check | geplant |
+| 2026-12-16 12:30 | tiktok | CD-W001 | Fliesenverlegung Tezgel: Startseite | veroeffentlicht |
+| 2026-12-16 16:30 | tiktok | CD-028 | Story: Website-Check | veroeffentlicht |
 | 2026-12-16 21:30 | tiktok | CD-022 | Lokal | geplant |
 | 2026-12-17 08:15 | tiktok | CD-W004 | Rêve Pur: Startseite | geplant |
-| 2026-12-17 12:30 | tiktok | CD-K3 | 5 Website-Mythen | offen |
-| 2026-12-17 16:30 | tiktok | CD-W007 | Bad & Energie: Startseite | offen |
-| 2026-12-17 21:30 | tiktok | CD-070 | Zahlen: Mobile Performance | offen |
+| 2026-12-17 12:30 | tiktok | CD-K3 | 5 Website-Mythen | geplant |
+| 2026-12-17 16:30 | tiktok | CD-W007 | Bad & Energie: Startseite | geplant |
+| 2026-12-17 21:30 | tiktok | CD-070 | Zahlen: Mobile Performance | geplant |
 | 2026-12-18 08:15 | tiktok | CD-077 | Story: PHP-Update | offen |
 | 2026-12-18 12:30 | tiktok | CD-W010 | AKAN Dienstleistung: Startseite | offen |
 | 2026-12-18 16:30 | tiktok | CD-018 | Schlüsseldienst | offen |
