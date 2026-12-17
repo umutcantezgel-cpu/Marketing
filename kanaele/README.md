@@ -18,8 +18,8 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 | Kanal | Posts | erster Termin | letzter Termin | eingeplant oder veröffentlicht |
 | --- | --- | --- | --- | --- |
 | linkedin | 93 | 2026-12-15 18:00 | 2027-01-07 10:30 | 16 |
-| twitter | 93 | 2026-12-15 17:45 | 2027-01-02 08:30 | 20 |
-| tiktok | 77 | 2026-12-15 21:30 | 2027-01-03 20:30 | 10 |
+| twitter | 93 | 2026-12-15 17:45 | 2027-01-02 08:30 | 21 |
+| tiktok | 77 | 2026-12-15 21:30 | 2027-01-03 20:30 | 13 |
 
 | Termin | Kanal | Post | Titel | Status |
 | --- | --- | --- | --- | --- |
@@ -31,9 +31,9 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 | 2026-12-16 18:00 | linkedin | CD-025 | 3D begehbar | veroeffentlicht |
 | 2026-12-17 08:00 | linkedin | CD-067 | Core Web Vitals | veroeffentlicht |
 | 2026-12-17 10:30 | linkedin | CD-W004 | Rêve Pur: Startseite | veroeffentlicht |
-| 2026-12-17 14:30 | linkedin | CD-026 | Meme: Plugin-Update | geplant |
-| 2026-12-17 16:15 | linkedin | CD-027 | Behind the Scenes | geplant |
-| 2026-12-17 18:00 | linkedin | CD-W007 | Bad & Energie: Startseite | geplant |
+| 2026-12-17 14:30 | linkedin | CD-026 | Meme: Plugin-Update | veroeffentlicht |
+| 2026-12-17 16:15 | linkedin | CD-027 | Behind the Scenes | veroeffentlicht |
+| 2026-12-17 18:00 | linkedin | CD-W007 | Bad & Energie: Startseite | veroeffentlicht |
 | 2026-12-18 08:00 | linkedin | CD-054 | Kontaktformular kaputt? | geplant |
 | 2026-12-18 10:30 | linkedin | CD-022 | Lokal | geplant |
 | 2026-12-18 14:30 | linkedin | CD-023 | Vorher/Nachher (Konzept) | geplant |
@@ -126,17 +126,17 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 | 2026-12-16 20:15 | twitter | CD-W004 | Rêve Pur: Startseite | veroeffentlicht |
 | 2026-12-17 08:30 | twitter | CD-026 | Meme: Plugin-Update | veroeffentlicht |
 | 2026-12-17 10:15 | twitter | CD-027 | Behind the Scenes | veroeffentlicht |
-| 2026-12-17 13:30 | twitter | CD-W007 | Bad & Energie: Startseite | geplant |
-| 2026-12-17 15:15 | twitter | CD-054 | Kontaktformular kaputt? | geplant |
-| 2026-12-17 17:45 | twitter | CD-022 | Lokal | geplant |
-| 2026-12-17 20:15 | twitter | CD-023 | Vorher/Nachher (Konzept) | geplant |
+| 2026-12-17 13:30 | twitter | CD-W007 | Bad & Energie: Startseite | veroeffentlicht |
+| 2026-12-17 15:15 | twitter | CD-054 | Kontaktformular kaputt? | veroeffentlicht |
+| 2026-12-17 17:45 | twitter | CD-022 | Lokal | veroeffentlicht |
+| 2026-12-17 20:15 | twitter | CD-023 | Vorher/Nachher (Konzept) | veroeffentlicht |
 | 2026-12-18 08:30 | twitter | CD-W010 | AKAN Dienstleistung: Startseite | geplant |
 | 2026-12-18 10:15 | twitter | CD-K3 | 5 Website-Mythen | geplant |
 | 2026-12-18 13:30 | twitter | CD-070 | Zahlen: Mobile Performance | geplant |
 | 2026-12-18 15:15 | twitter | CD-W013 | Batherm Haustechnik: Startseite | geplant |
 | 2026-12-18 17:45 | twitter | CD-018 | Schlüsseldienst | geplant |
 | 2026-12-18 20:15 | twitter | CD-045 | Updates aufschieben | geplant |
-| 2026-12-19 08:30 | twitter | CD-W016 | Schlüssel Schmiede Wetzlar: Startseite | offen |
+| 2026-12-19 08:30 | twitter | CD-W016 | Schlüssel Schmiede Wetzlar: Startseite | geplant |
 | 2026-12-19 10:15 | twitter | CD-049 | Headless CMS | offen |
 | 2026-12-19 13:30 | twitter | CD-068 | PHP-Version ≠ WordPress-Version | offen |
 | 2026-12-19 15:15 | twitter | CD-074 | Humor: kein Menü | offen |
@@ -215,13 +215,13 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 | 2026-12-16 16:30 | tiktok | CD-028 | Story: Website-Check | veroeffentlicht |
 | 2026-12-16 21:30 | tiktok | CD-022 | Lokal | veroeffentlicht |
 | 2026-12-17 08:15 | tiktok | CD-W004 | Rêve Pur: Startseite | veroeffentlicht |
-| 2026-12-17 12:30 | tiktok | CD-K3 | 5 Website-Mythen | geplant |
-| 2026-12-17 16:30 | tiktok | CD-W007 | Bad & Energie: Startseite | geplant |
+| 2026-12-17 12:30 | tiktok | CD-K3 | 5 Website-Mythen | veroeffentlicht |
+| 2026-12-17 16:30 | tiktok | CD-W007 | Bad & Energie: Startseite | veroeffentlicht |
 | 2026-12-17 21:30 | tiktok | CD-070 | Zahlen: Mobile Performance | geplant |
 | 2026-12-18 08:15 | tiktok | CD-077 | Story: PHP-Update | geplant |
-| 2026-12-18 12:30 | tiktok | CD-W010 | AKAN Dienstleistung: Startseite | offen |
-| 2026-12-18 16:30 | tiktok | CD-018 | Schlüsseldienst | offen |
-| 2026-12-18 21:30 | tiktok | CD-078 | Story: PHP-Version (Umfrage) | offen |
+| 2026-12-18 12:30 | tiktok | CD-W010 | AKAN Dienstleistung: Startseite | geplant |
+| 2026-12-18 16:30 | tiktok | CD-018 | Schlüsseldienst | geplant |
+| 2026-12-18 21:30 | tiktok | CD-078 | Story: PHP-Version (Umfrage) | geplant |
 | 2026-12-19 09:00 | tiktok | CD-W013 | Batherm Haustechnik: Startseite | offen |
 | 2026-12-19 14:30 | tiktok | CD-071 | Zahlen: Accessibility und SEO | offen |
 | 2026-12-19 17:30 | tiktok | CD-W016 | Schlüssel Schmiede Wetzlar: Startseite | offen |
