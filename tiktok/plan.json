@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T20:42+01:00",
+ "stand": "2026-12-17T10:42+01:00",
  "eintraege": [
   {
    "id": "TT-T01",
@@ -44,7 +44,7 @@
   {
    "id": "TT-S04",
    "datum": "2026-12-20",
-   "status": "offen",
+   "status": "geplant",
    "zeit": "11:45",
    "titel": "Bewerben in 60 Sekunden",
    "slides": 7
