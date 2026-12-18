@@ -1,15 +1,12 @@
 # Tagesplan Coday
 
-Stand 17.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
+Stand 18.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
 
 ⚠️ Wartet auf Freigabe (Gründe unten): Der Termin ist vorläufig. Der Post geht erst raus, wenn seine ID in `posting/geprueft.txt` steht, und rückt bis dahin jeden Tag nach.  
 ✋ Story mit Sticker (Umfrage, Quiz, Link): Metricool erinnert in der App, der Sticker kommt von Hand dazu.
 
 | Datum | Feed-Post | Text | Story |
 | --- | --- | --- | --- |
-| Fr 18.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-048.jpg" width="90"><br>[CD-048](prompts.md#cd-048) 3 Fragen an deinen Hoster | Frag deinen Hoster nach PHP-Version, Updates und Backups. Kostenloser Check: Link in Bio. |  |
-| Fr 18.12.2026 (2. Post) | 🎬 CD-W020 Lindener Ratsstuben: Speisekarte ([Case Study](https://www.codayweb.de/de/work/lindener-ratsstuben), Textvariante 1) | Speisekarte für die Lindener Ratsstuben: lesbar auf jedem Handy, ohne PDF Vorher gab es die Speisekarte nur als PDF oder gar nicht. Jetzt steht sie direkt auf der Website, nach Kategorien geordnet, mit Preisen und Allergenen. |  |
-| Fr 18.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-053.jpg" width="90"><br>[CD-053](prompts.md#cd-053) Jede Seite führt zur Anfrage | Ich plane UX mit einem klaren Weg zur Anfrage. Kostenloser Check: Link in Bio. |  |
 | Sa 19.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-020.jpg" width="90"><br>[CD-020](prompts.md#cd-020) Boutique | Websites für Boutiquen und lokale Shops in Wetzlar und Umgebung. (KI-generiertes Symbolbild) |  |
 | Sa 19.12.2026 (2. Post) | 🎬 CD-W024 Talia Boutique: Journal ([Case Study](https://www.codayweb.de/de/work/talia-boutique), Textvariante 1) | Journal für die Talia Boutique: Beiträge direkt aus der Boutique Neben dem Lookbook hat die Boutique ein Journal für eigene Beiträge. Beides ist auch für die Bedienung am Smartphone gebaut. |  |
 | Sa 19.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-108.jpg" width="90"><br>[CD-108](prompts.md#cd-108) Strukturierte Daten | Strukturierte Daten beschreiben Öffnungszeiten, Adresse und Leistungen so, dass Suchmaschinen und KI-Systeme sie eindeutig zuordnen können. Ob deine Website das schon macht, zeigt der kostenlose Check: Link in Bio. (KI-generiertes Symbolbild) |  |
@@ -152,6 +149,7 @@ Stand 17.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochene
 | Mi 14.04.2027 | 🎬 CD-W019 Lindener Ratsstuben: Startseite ([Case Study](https://www.codayweb.de/de/work/lindener-ratsstuben), Textvariante 2) (Wiederholung) | Neue Website für die Lindener Ratsstuben aus Linden (Landkreis Gießen) Warme Farben, große Bilder und eine Speisekarte, die auf jedem Handy lesbar ist. Dazu habe ich das Google-Unternehmensprofil optimiert und die Seite als Restaurant ausgezeichnet, damit Google das Gasthaus richtig einordnet. |  |
 | Do 15.04.2027 | 🎬 CD-W022 Talia Boutique: Startseite ([Case Study](https://www.codayweb.de/de/work/talia-boutique), Textvariante 2) (Wiederholung) | Neue Website für die Talia Boutique aus Wetzlar Die Boutique in der Bahnhofstraße zeigt online Lookbook, Journal und Kundenstimmen, dazu gibt es eine Anmeldung für Neuigkeiten zu Kollektionen. Mobile First, gebaut mit Next.js. |  |
 | Fr 16.04.2027 | 🎬 CD-W028 Memo BauT: Startseite ([Case Study](https://www.codayweb.de/de/work/memobaut), Textvariante 2) (Wiederholung) | Neue Website für Memo BauT aus Aßlar Im Anfrageformular wählen Kunden die gewünschte Leistung, etwa Gartengestaltung, Pflasterarbeiten oder Pflege, und beschreiben ihr Vorhaben. Gebaut mit React, Vite und Tailwind. |  |
+| Sa 17.04.2027 | 🎬 CD-W002 Fliesenverlegung Tezgel: Termin vereinbaren ([Case Study](https://www.codayweb.de/de/work/fliesen-tezgel), Textvariante 2) (Wiederholung) | Terminseite für Fliesenverlegung Tezgel: freies Zeitfenster fürs Aufmaß direkt auf der Seite Termin statt Rückrufschleife: Für das Vor-Ort-Aufmaß wählt man ein freies Zeitfenster direkt auf der Seite. Express-Anfrage und WhatsApp-Schnellkontakt ergänzen den Weg. |  |
 
 ## Wartet auf Freigabe
 
@@ -162,7 +160,7 @@ Zum Freigeben die ID in `posting/geprueft.txt` eintragen.
 
 ## Leere Slots
 
-215 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-29 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
+217 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-29 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
 
 ## Nicht eingeplant
 
