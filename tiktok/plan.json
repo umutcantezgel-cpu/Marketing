@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T10:42+01:00",
+ "stand": "2026-12-18T20:42+01:00",
  "eintraege": [
   {
    "id": "TT-T01",
@@ -28,7 +28,7 @@
   {
    "id": "TT-S02",
    "datum": "2026-12-18",
-   "status": "geplant",
+   "status": "veroeffentlicht",
    "zeit": "19:15",
    "titel": "Fliesenleger-Website mit 163 Seiten",
    "slides": 7
