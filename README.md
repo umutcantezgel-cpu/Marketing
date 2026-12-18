@@ -20,6 +20,9 @@ Modell: GPT Image 2.5, Variante Sunburst.
 **Tägliches Posten:** Claude Code plant über Metricool jeden Tag einen Post pro Firma ein, eine Woche im Voraus.
 Tagesplan, Einstellungen und Einrichtung: [posting/README.md](posting/README.md).
 
+**Bad & Energie über Buffer:** Alle freigegebenen Posts gehen bis 31.12.2026 auf Instagram `bad_u._energie_gmbh`,
+Plan und Ablauf in [buffer-bad-energie/](buffer-bad-energie/).
+
 ## So entsteht ein Bild
 
 1. Prompt aus `<Firma>/prompts.md` kopieren. Jeder Prompt ist komplett: Brand-Block mit Farben und Format, Szene, Text im Bild.
@@ -88,6 +91,7 @@ Die Checkliste mit allen offenen Fragen pro Firma steht in [offene-fragen.md](of
 | `tools/einsortieren.py` | Downloads per Texterkennung zuordnen, Formate erzeugen, optional pushen |
 | `tools/ocr.swift` | Texterkennung mit Apples Vision-Framework (wird beim ersten Lauf kompiliert) |
 | `tools/posting.py` | Tagesplan für Metricool, fällige Posts, Bild-Links und Log (siehe [posting/README.md](posting/README.md)) |
+| `tools/buffer_be.py` | Bad & Energie über Buffer: Plan bis zur Frist, fertige Aufträge, Log (siehe [buffer-bad-energie/](buffer-bad-energie/)) |
 
 ```bash
 python3 tools/bibliothek.py build        # prompts.md und captions.csv neu bauen

@@ -1,0 +1,957 @@
+{
+ "stand": "2026-12-18T06:54+01:00",
+ "frist": "2026-12-31",
+ "feed_pro_tag": 5,
+ "eintraege": [
+  {
+   "termin": "2026-12-18T07:30:00+01:00",
+   "art": "feed",
+   "post": "BE-118",
+   "ids": [
+    "BE-118"
+   ],
+   "titel": "Heizung bei Abwesenheit",
+   "kategorie": "Tipp",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-18T10:30:00+01:00",
+   "art": "feed",
+   "post": "BE-005",
+   "ids": [
+    "BE-005"
+   ],
+   "titel": "Heizungswartung",
+   "kategorie": "Heizung",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-18T12:15:00+01:00",
+   "art": "story",
+   "post": "BE-123",
+   "ids": [
+    "BE-123"
+   ],
+   "titel": "Story: Heizungswartung",
+   "kategorie": "Story",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-18T13:30:00+01:00",
+   "art": "feed",
+   "post": "BE-007",
+   "ids": [
+    "BE-007"
+   ],
+   "titel": "Bad aus einer Hand",
+   "kategorie": "Bad",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-18T16:30:00+01:00",
+   "art": "feed",
+   "post": "BE-013",
+   "ids": [
+    "BE-013"
+   ],
+   "titel": "Trinkwasser",
+   "kategorie": "Haustechnik",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-18T19:00:00+01:00",
+   "art": "feed",
+   "post": "BE-014",
+   "ids": [
+    "BE-014"
+   ],
+   "titel": "Raumklima",
+   "kategorie": "Lüftung",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-19T09:00:00+01:00",
+   "art": "feed",
+   "post": "BE-015",
+   "ids": [
+    "BE-015"
+   ],
+   "titel": "Online-Termin",
+   "kategorie": "Service",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-19T11:30:00+01:00",
+   "art": "feed",
+   "post": "BE-018",
+   "ids": [
+    "BE-018"
+   ],
+   "titel": "Gewerbekunden",
+   "kategorie": "Gewerbe",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-19T14:00:00+01:00",
+   "art": "feed",
+   "post": "BE-048",
+   "ids": [
+    "BE-048"
+   ],
+   "titel": "Heizkörper entlüften",
+   "kategorie": "Tipp",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-19T16:30:00+01:00",
+   "art": "feed",
+   "post": "BE-054",
+   "ids": [
+    "BE-054"
+   ],
+   "titel": "Multifunktionsarmatur Küche",
+   "kategorie": "Küche",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-19T19:00:00+01:00",
+   "art": "feed",
+   "post": "BE-058",
+   "ids": [
+    "BE-058"
+   ],
+   "titel": "Meisterbetrieb aus Wetzlar",
+   "kategorie": "Betrieb",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-20T09:00:00+01:00",
+   "art": "feed",
+   "post": "BE-061",
+   "ids": [
+    "BE-061"
+   ],
+   "titel": "Dusche kalt?",
+   "kategorie": "Humor",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-20T11:30:00+01:00",
+   "art": "feed",
+   "post": "BE-097",
+   "ids": [
+    "BE-097"
+   ],
+   "titel": "Vom 70er-Jahre-Bad zum Wohlfühlbad",
+   "kategorie": "Vorher/Nachher",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-20T14:00:00+01:00",
+   "art": "feed",
+   "post": "BE-110",
+   "ids": [
+    "BE-110"
+   ],
+   "titel": "Fachbetrieb in Wetzlar und Umgebung",
+   "kategorie": "Lokal",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-20T16:30:00+01:00",
+   "art": "feed",
+   "post": "BE-K4",
+   "ids": [
+    "BE-069",
+    "BE-070",
+    "BE-071",
+    "BE-072",
+    "BE-073",
+    "BE-074",
+    "BE-075"
+   ],
+   "titel": "Ihr Weg zum neuen Bad",
+   "kategorie": "Karussell",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-20T19:00:00+01:00",
+   "art": "feed",
+   "post": "BE-012",
+   "ids": [
+    "BE-012"
+   ],
+   "titel": "Wärmepumpe und Photovoltaik",
+   "kategorie": "Heizung",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-21T07:30:00+01:00",
+   "art": "feed",
+   "post": "BE-114",
+   "ids": [
+    "BE-114"
+   ],
+   "titel": "Feiertage: Schlange vorm Bad",
+   "kategorie": "Humor",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-21T10:30:00+01:00",
+   "art": "feed",
+   "post": "BE-008",
+   "ids": [
+    "BE-008"
+   ],
+   "titel": "3D-Badplaner",
+   "kategorie": "Bad",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-21T12:15:00+01:00",
+   "art": "story",
+   "post": "BE-124",
+   "ids": [
+    "BE-124"
+   ],
+   "titel": "Story: Bad aus einer Hand",
+   "kategorie": "Story",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-21T13:30:00+01:00",
+   "art": "feed",
+   "post": "BE-055",
+   "ids": [
+    "BE-055"
+   ],
+   "titel": "Weiches Wasser",
+   "kategorie": "Haustechnik",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-21T16:30:00+01:00",
+   "art": "feed",
+   "post": "BE-056",
+   "ids": [
+    "BE-056"
+   ],
+   "titel": "Dezentrale Lüftung",
+   "kategorie": "Lüftung",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-21T19:00:00+01:00",
+   "art": "feed",
+   "post": "BE-020",
+   "ids": [
+    "BE-020"
+   ],
+   "titel": "Transparente Kosten",
+   "kategorie": "Service",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-22T07:30:00+01:00",
+   "art": "feed",
+   "post": "BE-062",
+   "ids": [
+    "BE-062"
+   ],
+   "titel": "Bereit für den Winter?",
+   "kategorie": "Humor",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-22T10:30:00+01:00",
+   "art": "feed",
+   "post": "BE-060",
+   "ids": [
+    "BE-060"
+   ],
+   "titel": "Objekt- und Anlagenbau",
+   "kategorie": "Gewerbe",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-22T13:30:00+01:00",
+   "art": "feed",
+   "post": "BE-049",
+   "ids": [
+    "BE-049"
+   ],
+   "titel": "Heizungsdruck prüfen",
+   "kategorie": "Tipp",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-22T16:30:00+01:00",
+   "art": "feed",
+   "post": "BE-059",
+   "ids": [
+    "BE-059"
+   ],
+   "titel": "In der Region unterwegs",
+   "kategorie": "Betrieb",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-22T19:00:00+01:00",
+   "art": "feed",
+   "post": "BE-042",
+   "ids": [
+    "BE-042"
+   ],
+   "titel": "Heizungsanfrage online",
+   "kategorie": "Heizung",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-23T07:30:00+01:00",
+   "art": "feed",
+   "post": "BE-009",
+   "ids": [
+    "BE-009"
+   ],
+   "titel": "Barrierefrei und schön",
+   "kategorie": "Bad",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-23T10:30:00+01:00",
+   "art": "feed",
+   "post": "BE-101",
+   "ids": [
+    "BE-101"
+   ],
+   "titel": "Photovoltaik auf dem eigenen Dach",
+   "kategorie": "Haustechnik",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-23T13:30:00+01:00",
+   "art": "feed",
+   "post": "BE-102",
+   "ids": [
+    "BE-102"
+   ],
+   "titel": "Zentrale Wohnraumlüftung",
+   "kategorie": "Lüftung",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-23T16:30:00+01:00",
+   "art": "feed",
+   "post": "BE-106",
+   "ids": [
+    "BE-106"
+   ],
+   "titel": "Sanitär für Behörden und Kommunen",
+   "kategorie": "Gewerbe",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-23T19:00:00+01:00",
+   "art": "feed",
+   "post": "BE-086",
+   "ids": [
+    "BE-086"
+   ],
+   "titel": "Laub weg, Wärmepumpe frei",
+   "kategorie": "Tipp",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-24T09:00:00+01:00",
+   "art": "feed",
+   "post": "BE-043",
+   "ids": [
+    "BE-043"
+   ],
+   "titel": "Wärmepumpe im Altbau",
+   "kategorie": "Heizung",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-24T11:30:00+01:00",
+   "art": "feed",
+   "post": "BE-011",
+   "ids": [
+    "BE-011"
+   ],
+   "titel": "Wanne raus, Dusche rein",
+   "kategorie": "Bad",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-24T12:15:00+01:00",
+   "art": "story",
+   "post": "BE-125",
+   "ids": [
+    "BE-125"
+   ],
+   "titel": "Story: Barrierefrei und schön",
+   "kategorie": "Story",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-24T14:00:00+01:00",
+   "art": "feed",
+   "post": "BE-103",
+   "ids": [
+    "BE-103"
+   ],
+   "titel": "Kalk und hartes Wasser",
+   "kategorie": "Haustechnik",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-24T16:30:00+01:00",
+   "art": "feed",
+   "post": "BE-113",
+   "ids": [
+    "BE-113"
+   ],
+   "titel": "Vom Einfamilienhaus bis zum Gewerbeobjekt",
+   "kategorie": "Gewerbe",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-24T19:00:00+01:00",
+   "art": "feed",
+   "post": "BE-087",
+   "ids": [
+    "BE-087"
+   ],
+   "titel": "Heizkörper freihalten",
+   "kategorie": "Tipp",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-26T09:00:00+01:00",
+   "art": "feed",
+   "post": "BE-115",
+   "ids": [
+    "BE-115"
+   ],
+   "titel": "Wärmepumpe ohne Winterschlaf",
+   "kategorie": "Humor",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-26T11:30:00+01:00",
+   "art": "feed",
+   "post": "BE-044",
+   "ids": [
+    "BE-044"
+   ],
+   "titel": "Hybridheizung",
+   "kategorie": "Heizung",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-26T14:00:00+01:00",
+   "art": "feed",
+   "post": "BE-019",
+   "ids": [
+    "BE-019"
+   ],
+   "titel": "Badausstellung",
+   "kategorie": "Bad",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-26T16:30:00+01:00",
+   "art": "feed",
+   "post": "BE-088",
+   "ids": [
+    "BE-088"
+   ],
+   "titel": "Stoßlüften im Winter",
+   "kategorie": "Tipp",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-26T19:00:00+01:00",
+   "art": "feed",
+   "post": "BE-045",
+   "ids": [
+    "BE-045"
+   ],
+   "titel": "Brennstoffzellenheizung",
+   "kategorie": "Heizung",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-27T09:00:00+01:00",
+   "art": "feed",
+   "post": "BE-050",
+   "ids": [
+    "BE-050"
+   ],
+   "titel": "Dusch-WC",
+   "kategorie": "Bad",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-27T11:30:00+01:00",
+   "art": "feed",
+   "post": "BE-098",
+   "ids": [
+    "BE-098"
+   ],
+   "titel": "Silikonfugen erneuern",
+   "kategorie": "Tipp",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-27T14:00:00+01:00",
+   "art": "feed",
+   "post": "BE-046",
+   "ids": [
+    "BE-046"
+   ],
+   "titel": "BHKW fürs Gewerbe",
+   "kategorie": "Heizung",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-27T16:30:00+01:00",
+   "art": "feed",
+   "post": "BE-051",
+   "ids": [
+    "BE-051"
+   ],
+   "titel": "Kleines Gäste-WC",
+   "kategorie": "Bad",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-27T19:00:00+01:00",
+   "art": "feed",
+   "post": "BE-047",
+   "ids": [
+    "BE-047"
+   ],
+   "titel": "Wärme richtig verteilen",
+   "kategorie": "Heizung",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-28T07:30:00+01:00",
+   "art": "feed",
+   "post": "BE-104",
+   "ids": [
+    "BE-104"
+   ],
+   "titel": "Trinkwasser nach dem Urlaub",
+   "kategorie": "Haustechnik",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-28T10:30:00+01:00",
+   "art": "feed",
+   "post": "BE-052",
+   "ids": [
+    "BE-052"
+   ],
+   "titel": "Kleines Bad, clever geplant",
+   "kategorie": "Bad",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-28T13:30:00+01:00",
+   "art": "feed",
+   "post": "BE-085",
+   "ids": [
+    "BE-085"
+   ],
+   "titel": "Hydraulischer Abgleich",
+   "kategorie": "Heizung",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-28T16:30:00+01:00",
+   "art": "feed",
+   "post": "BE-053",
+   "ids": [
+    "BE-053"
+   ],
+   "titel": "Ihr Bad, Ihr Stil",
+   "kategorie": "Bad",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-28T19:00:00+01:00",
+   "art": "feed",
+   "post": "BE-091",
+   "ids": [
+    "BE-091"
+   ],
+   "titel": "Heizkurve einstellen",
+   "kategorie": "Heizung",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-29T07:30:00+01:00",
+   "art": "feed",
+   "post": "BE-057",
+   "ids": [
+    "BE-057"
+   ],
+   "titel": "Sicherheit, die gut aussieht",
+   "kategorie": "Bad",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-29T10:30:00+01:00",
+   "art": "feed",
+   "post": "BE-092",
+   "ids": [
+    "BE-092"
+   ],
+   "titel": "Fliesenarbeiten aus einer Hand",
+   "kategorie": "Bad",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-29T13:30:00+01:00",
+   "art": "feed",
+   "post": "BE-093",
+   "ids": [
+    "BE-093"
+   ],
+   "titel": "Bad für jede Lebensphase",
+   "kategorie": "Bad",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-29T16:30:00+01:00",
+   "art": "feed",
+   "post": "BE-094",
+   "ids": [
+    "BE-094"
+   ],
+   "titel": "Handtuchheizkörper im Winter",
+   "kategorie": "Bad",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-29T19:00:00+01:00",
+   "art": "feed",
+   "post": "BE-095",
+   "ids": [
+    "BE-095"
+   ],
+   "titel": "Duschnische",
+   "kategorie": "Bad",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-30T07:30:00+01:00",
+   "art": "feed",
+   "post": "BE-096",
+   "ids": [
+    "BE-096"
+   ],
+   "titel": "Licht im Bad",
+   "kategorie": "Bad",
+   "status": "offen",
+   "buffer_id": ""
+  },
+  {
+   "termin": "2026-12-31T09:00:00+01:00",
+   "art": "feed",
+   "post": "BE-064",
+   "ids": [
+    "BE-064"
+   ],
+   "titel": "Gutes neues Jahr",
+   "kategorie": "Saison",
+   "status": "offen",
+   "buffer_id": ""
+  }
+ ],
+ "nicht_untergebracht": [],
+ "wartet": [
+  {
+   "post": "BE-001",
+   "art": "feed",
+   "titel": "100 Jahre: Hauptmotiv",
+   "grund": "Fakten prüfen: Faktencheck Firmengeschichte: Gründungsangaben (1926, SHK-Meister Karl Schmidt, Wetzlarer Hintergasse) stammen von bad-energie.de; vor dem Posten mit der Geschäftsführung abgleichen, Stand 29.10.2026. „Symbolbild“ in der"
+  },
+  {
+   "post": "BE-002",
+   "art": "feed",
+   "titel": "100 Jahre: Danke",
+   "grund": "Fakten prüfen: Faktencheck: Gründungsjahr 1926 vor dem Posten mit der Geschäftsführung abgleichen (Stand 29.10.2026). Posting-Plan: Woche 5, Mo 30.11.2026, gegen 18 Uhr."
+  },
+  {
+   "post": "BE-003",
+   "art": "feed",
+   "titel": "Heizungsförderung",
+   "grund": "Fakten prüfen: Faktencheck: Förderzahlen (KfW 458: 30 % Grundförderung, mit Boni je nach Einkommen bis zu 80 %, Antrag vor Baubeginn) vor dem Posten tagesaktuell auf der KfW-Seite prüfen, Stand 29.10.2026; den Stand in der Caption auf "
+  },
+  {
+   "post": "BE-004",
+   "art": "feed",
+   "titel": "Stichtag Heizungsbonus",
+   "grund": "Fakten prüfen: Faktencheck: Klimageschwindigkeitsbonus (aktuell 16 %, für Anträge ab 1.2.2027 12 %, danach halbjährlich weiter sinkend) vor jedem Posten auf der KfW-Seite prüfen, Stand 29.10.2026; den Stand in der Caption auf das Prüfd"
+  },
+  {
+   "post": "BE-006",
+   "art": "feed",
+   "titel": "Heizung mieten",
+   "grund": "Offene Frage: Wird das Heizungs-Mietmodell (BE-006) aktuell angeboten?"
+  },
+  {
+   "post": "BE-010",
+   "art": "feed",
+   "titel": "Zuschuss der Pflegekasse",
+   "grund": "Fakten prüfen: Faktencheck: Zuschuss der Pflegekasse (bis zu 4.180 € pro Person, Pflegegrad 1–5) vor dem Posten prüfen, Stand 29.10.2026 (Quelle im Dokument: Stand 04/2026); den Stand in der Caption auf das Prüfdatum aktualisieren. „Sy"
+  },
+  {
+   "post": "BE-016",
+   "art": "feed",
+   "titel": "Ausbildung",
+   "grund": "Fakten prüfen: Recruiting-Post in Du-Form (Headline). Faktencheck: Ausbildungsberuf und Start vorher mit der Ausbildungsseite abgleichen (im Dokument als letzter Satz der Caption, hier in die Notizen verschoben); „100 Jahre“ (Gründung "
+  },
+  {
+   "post": "BE-017",
+   "art": "feed",
+   "titel": "Verstärkung gesucht",
+   "grund": "Offene Stellen mit der Stellenseite abgleichen"
+  },
+  {
+   "post": "BE-063",
+   "art": "feed",
+   "titel": "Frohe Weihnachten",
+   "grund": "Fakten prüfen: Faktencheck Firmengeschichte: „100 Jahre“ (Gründung 1926) vor dem Posten mit der Geschäftsführung abgleichen, Stand 29.10.2026. „Symbolbild“ in der Caption ergänzt (fotorealistischer Wohnraum). Posting-Plan: Woche 8, Mi "
+  },
+  {
+   "post": "BE-068",
+   "art": "story",
+   "titel": "Story: 100 Jahre Bad & Energie",
+   "grund": "Fakten prüfen: Story ohne Caption. Story-Sticker: Link-Sticker zur Unternehmensseite (bad-energie.de/ueber-uns/unternehmen). Faktencheck Firmengeschichte: „100 Jahre“ (Gründung 1926) vor dem Posten mit der Geschäftsführung abgleichen, "
+  },
+  {
+   "post": "BE-083",
+   "art": "feed",
+   "titel": "Klimageschwindigkeitsbonus: Wer ihn bekommt",
+   "grund": "Fakten prüfen: Kanal: auch für LinkedIn und Facebook geeignet, ruhiger Ton. Faktencheck: Klimageschwindigkeitsbonus und Voraussetzungen (selbst bewohnt; Öl-, Nachtspeicher- oder mindestens 20 Jahre alte Gasheizung) vor dem Posten auf d"
+  },
+  {
+   "post": "BE-084",
+   "art": "feed",
+   "titel": "Heizungstausch in Ruhe planen",
+   "grund": "Fakten prüfen: Faktencheck: Antrag vor Baubeginn laut KfW vor dem Posten prüfen, Stand 29.10.2026. „Symbolbild“ in der Caption ist Pflicht (enthalten). Posting-Fenster: Dezember 2026 bis Mitte Januar 2027, passend zum Bonus-Stichtag 1."
+  },
+  {
+   "post": "BE-089",
+   "art": "story",
+   "titel": "Story-Quiz: Förderantrag vor Baubeginn",
+   "grund": "Fakten prüfen: Story-Sticker: Quiz-Sticker mit den Antworten „Vor Baubeginn“ (richtig) / „Nach dem Einbau“. Faktencheck: Antrag vor Baubeginn laut KfW vor dem Posten prüfen, Stand 29.10.2026. Caption als Auflösung in der nächsten Story"
+  },
+  {
+   "post": "BE-090",
+   "art": "story",
+   "titel": "Story-Countdown: Bonus-Stichtag",
+   "grund": "Fakten prüfen: Story-Sticker: Countdown-Sticker bis 1.2.2027, 0:00 Uhr (Titel „Heizungsbonus sinkt“) und Link-Sticker zur Terminanfrage. Faktencheck: Klimageschwindigkeitsbonus 16 % bzw. 12 % für Anträge ab 1.2.2027 vor dem Posten auf "
+  },
+  {
+   "post": "BE-100",
+   "art": "story",
+   "titel": "Story: Zuschuss mit Pflegegrad",
+   "grund": "Fakten prüfen: Story-Sticker: Umfrage-Sticker „Wusste ich schon / Neu für mich“, dazu Link-Sticker zur Terminanfrage. Faktencheck: Zuschuss der Pflegekasse bis zu 4.180 € pro Person vor dem Posten prüfen, Stand 29.10.2026 (Quelle Stand"
+  },
+  {
+   "post": "BE-107",
+   "art": "feed",
+   "titel": "Jahresrückblick Jubiläumsjahr",
+   "grund": "Fakten prüfen: Kanal: auch für LinkedIn und Facebook geeignet, ruhiger Ton. „Symbolbild“ in der Caption ist Pflicht (enthalten). Faktencheck Firmengeschichte: Gründungsjahr 1926 und „100 Jahre“ stammen von bad-energie.de; vor dem Poste"
+  },
+  {
+   "post": "BE-108",
+   "art": "story",
+   "titel": "Story-Quiz: Seit wann gibt es uns",
+   "grund": "Fakten prüfen: Story-Sticker: Quiz-Sticker mit den Antworten „1926“ (richtig) / „1945“ / „2001“; alle drei Jahreszahlen stammen aus der Firmengeschichte im Dokument (Gründung, zweite Generation, neuer Name). Faktencheck Firmengeschicht"
+  },
+  {
+   "post": "BE-109",
+   "art": "story",
+   "titel": "Story: Handwerk mit Zukunft",
+   "grund": "Offene Frage: Welche Ausbildungsberufe, welcher Start und welche offenen Stellen gelten? Welche URL bekommt der Link-Sticker der Karriere-Story BE-109?"
+  },
+  {
+   "post": "BE-111",
+   "art": "feed",
+   "titel": "100 Jahre Erfahrung",
+   "grund": "Fakten prüfen: Kanal: auch für LinkedIn und Facebook geeignet, ruhiger Ton. Faktencheck Firmengeschichte: „100 Jahre“ (Gründung 1926) vor dem Posten mit der Geschäftsführung abgleichen, Stand 29.10.2026. „Symbolbild“ in der Caption ist"
+  },
+  {
+   "post": "BE-112",
+   "art": "feed",
+   "titel": "Ausbildung mit Zukunft",
+   "grund": "Fakten prüfen: Recruiting-Post in Du-Form. Faktencheck: Ausbildungsberuf und Start vorher mit der Ausbildungsseite abgleichen; „100 Jahre“ (Gründung 1926) mit der Geschäftsführung abgleichen, Stand 29.10.2026. Typografisches Motiv: Hea"
+  },
+  {
+   "post": "BE-120",
+   "art": "story",
+   "titel": "Story: 100 Jahre: Hauptmotiv",
+   "grund": "Fakten prüfen: Story-Version von BE-001 (gleiche Aussage im Format 9:16). Faktencheck Firmengeschichte: Gründungsangaben (1926, SHK-Meister Karl Schmidt, Wetzlarer Hintergasse) stammen von bad-energie.de; vor dem Posten mit der Geschäf"
+  },
+  {
+   "post": "BE-121",
+   "art": "story",
+   "titel": "Story: Heizungsförderung",
+   "grund": "Fakten prüfen: Story-Version von BE-003 (gleiche Aussage im Format 9:16). Faktencheck: Förderzahlen (KfW 458: 30 % Grundförderung, mit Boni je nach Einkommen bis zu 80 %, Antrag vor Baubeginn) vor dem Posten tagesaktuell auf der KfW-Se"
+  },
+  {
+   "post": "BE-122",
+   "art": "story",
+   "titel": "Story: Stichtag Heizungsbonus",
+   "grund": "Fakten prüfen: Bildtext lokal korrigiert: die beim Erzeugen fast unsichtbare „1“ in „ab 1. Februar“ wurde nachgezeichnet. Story-Version von BE-004 (gleiche Aussage im Format 9:16). Faktencheck: Klimageschwindigkeitsbonus (aktuell 16 %,"
+  },
+  {
+   "post": "BE-126",
+   "art": "story",
+   "titel": "Story: Ausbildung",
+   "grund": "Fakten prüfen: Story-Version von BE-016 (gleiche Aussage im Format 9:16). Recruiting-Post in Du-Form (Headline). Faktencheck: Ausbildungsberuf und Start vorher mit der Ausbildungsseite abgleichen (im Dokument als letzter Satz der Capti"
+  },
+  {
+   "post": "BE-K1",
+   "art": "feed",
+   "titel": "100 Jahre in 6 Bildern",
+   "grund": "Fakten prüfen: Caption und Hashtags gelten für das ganze Karussell (einmal posten). Faktencheck: Die Jahreszahlen (1926, 1945, 1950er, 2001) stammen von bad-energie.de; vor dem Posten mit der Geschäftsführung abgleichen (Stand 29.10.20"
+  },
+  {
+   "post": "BE-K2",
+   "art": "feed",
+   "titel": "Heizungsförderung in 5 Schritten",
+   "grund": "Fakten prüfen: Caption und Hashtags gelten für das ganze Karussell (einmal posten). Faktencheck: Förderablauf laut KfW vor dem Posten auf der KfW-Seite prüfen, Stand 29.10.2026; den Stand in der Caption auf das Prüfdatum aktualisieren."
+  },
+  {
+   "post": "BE-K3",
+   "art": "feed",
+   "titel": "Barrierefreies Bad: 5 Details",
+   "grund": "Fakten prüfen: Caption und Hashtags gelten für das ganze Karussell (einmal posten). Faktencheck: Zuschuss der Pflegekasse (bis zu 4.180 €) vor dem Posten prüfen, Stand 29.10.2026; „Stand 2026“ aus dem Dokument in der Caption auf „Stand"
+  },
+  {
+   "post": "BE-K5",
+   "art": "feed",
+   "titel": "Wärmepumpe: Ihre Fragen, unsere Antworten",
+   "grund": "Fakten prüfen: Caption und Hashtags gelten für das ganze Karussell (einmal posten). Faktencheck: KfW-Grundförderung 30 % (Programm 458) und Antrag vor Baubeginn vor dem Posten auf der KfW-Seite prüfen, Stand 29.10.2026; im 1. Quartal 2"
+  }
+ ],
+ "manuell": [
+  {
+   "post": "BE-065",
+   "art": "story",
+   "titel": "Story-Umfrage: Alter der Heizung",
+   "grund": "Story mit Sticker: über Buffer nicht automatisch"
+  },
+  {
+   "post": "BE-066",
+   "art": "story",
+   "titel": "Story-Umfrage: Wanne oder Dusche",
+   "grund": "Story mit Sticker: über Buffer nicht automatisch"
+  },
+  {
+   "post": "BE-067",
+   "art": "story",
+   "titel": "Story: Termin anfragen",
+   "grund": "Story mit Sticker: über Buffer nicht automatisch"
+  },
+  {
+   "post": "BE-099",
+   "art": "story",
+   "titel": "Story-Umfrage: Fliesen hell oder dunkel",
+   "grund": "Story mit Sticker: über Buffer nicht automatisch"
+  },
+  {
+   "post": "BE-105",
+   "art": "story",
+   "titel": "Story-Umfrage: Photovoltaik",
+   "grund": "Story mit Sticker: über Buffer nicht automatisch"
+  },
+  {
+   "post": "BE-119",
+   "art": "story",
+   "titel": "Story-Umfrage: Vorsatz fürs neue Jahr",
+   "grund": "Story mit Sticker: über Buffer nicht automatisch"
+  }
+ ],
+ "abgelaufen": [
+  {
+   "post": "BE-116",
+   "art": "feed",
+   "titel": "Erster Advent",
+   "grund": "Zeitfenster bis 2026-11-29"
+  },
+  {
+   "post": "BE-117",
+   "art": "feed",
+   "titel": "Außenwasserhahn winterfest machen",
+   "grund": "Zeitfenster bis 2026-12-11"
+  }
+ ],
+ "gesperrt": []
+}

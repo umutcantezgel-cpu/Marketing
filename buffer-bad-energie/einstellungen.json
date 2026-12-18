@@ -1,0 +1,18 @@
+{
+  "organisation": "6b126ffef50b2b24e410bcc4",
+  "organisation_name": "My organization (Buffer-Konto von Bad & Energie)",
+  "kanal": {"id": "6b12708a8541f09ecb3f5b92", "name": "bad_u._energie_gmbh", "netzwerk": "instagram"},
+  "zeitzone": "Europe/Berlin",
+  "frist": "2026-12-31",
+  "pause": ["2026-12-25"],
+  "feiertage": ["2026-12-24", "2026-12-26", "2026-12-31", "2027-01-01"],
+  "max_pro_tag": 6,
+  "nach_frist_pro_tag": 1,
+  "story_zeit": "12:15",
+  "story_abstand_tage": 3,
+  "stories": "ohne_sticker",
+  "vorlauf_minuten": 20,
+  "queue_limit": 10,
+  "ki_kennzeichnung": true,
+  "bild_url": "https://raw.githubusercontent.com/umutcantezgel-cpu/Marketing/main/{pfad}"
+}
