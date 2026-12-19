@@ -17,9 +17,9 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 
 | Kanal | Posts | erster Termin | letzter Termin | eingeplant oder veröffentlicht |
 | --- | --- | --- | --- | --- |
-| linkedin | 93 | 2026-12-15 18:00 | 2027-01-07 10:30 | 19 |
-| twitter | 93 | 2026-12-15 17:45 | 2027-01-02 08:30 | 27 |
-| tiktok | 77 | 2026-12-15 21:30 | 2027-01-03 20:30 | 17 |
+| linkedin | 93 | 2026-12-15 18:00 | 2027-01-07 10:30 | 23 |
+| twitter | 93 | 2026-12-15 17:45 | 2027-01-02 08:30 | 33 |
+| tiktok | 77 | 2026-12-15 21:30 | 2027-01-04 12:30 | 16 |
 
 | Termin | Kanal | Post | Titel | Status |
 | --- | --- | --- | --- | --- |
@@ -39,13 +39,13 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 | 2026-12-18 14:30 | linkedin | CD-023 | Vorher/Nachher (Konzept) | veroeffentlicht |
 | 2026-12-18 16:15 | linkedin | CD-W010 | AKAN Dienstleistung: Startseite | veroeffentlicht |
 | 2026-12-18 18:00 | linkedin | CD-K3 | 5 Website-Mythen | veroeffentlicht |
-| 2026-12-19 10:00 | linkedin | CD-070 | Zahlen: Mobile Performance | geplant |
-| 2026-12-19 15:00 | linkedin | CD-W013 | Batherm Haustechnik: Startseite | geplant |
-| 2026-12-19 17:30 | linkedin | CD-018 | Schlüsseldienst | geplant |
-| 2026-12-20 10:00 | linkedin | CD-045 | Updates aufschieben | offen |
-| 2026-12-20 15:00 | linkedin | CD-W016 | Schlüssel Schmiede Wetzlar: Startseite | offen |
-| 2026-12-20 17:30 | linkedin | CD-049 | Headless CMS | offen |
-| 2026-12-21 08:00 | linkedin | CD-068 | PHP-Version ≠ WordPress-Version | offen |
+| 2026-12-19 10:00 | linkedin | CD-070 | Zahlen: Mobile Performance | veroeffentlicht |
+| 2026-12-19 15:00 | linkedin | CD-W013 | Batherm Haustechnik: Startseite | veroeffentlicht |
+| 2026-12-19 17:30 | linkedin | CD-018 | Schlüsseldienst | veroeffentlicht |
+| 2026-12-20 10:00 | linkedin | CD-045 | Updates aufschieben | geplant |
+| 2026-12-20 15:00 | linkedin | CD-W016 | Schlüssel Schmiede Wetzlar: Startseite | geplant |
+| 2026-12-20 17:30 | linkedin | CD-049 | Headless CMS | geplant |
+| 2026-12-21 08:00 | linkedin | CD-068 | PHP-Version ≠ WordPress-Version | geplant |
 | 2026-12-21 10:30 | linkedin | CD-074 | Humor: kein Menü | offen |
 | 2026-12-21 14:30 | linkedin | CD-W019 | Lindener Ratsstuben: Startseite | offen |
 | 2026-12-21 16:15 | linkedin | CD-072 | Erst Skizze, dann Code | offen |
@@ -136,19 +136,19 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 | 2026-12-18 15:15 | twitter | CD-W013 | Batherm Haustechnik: Startseite | veroeffentlicht |
 | 2026-12-18 17:45 | twitter | CD-018 | Schlüsseldienst | veroeffentlicht |
 | 2026-12-18 20:15 | twitter | CD-045 | Updates aufschieben | veroeffentlicht |
-| 2026-12-19 08:30 | twitter | CD-W016 | Schlüssel Schmiede Wetzlar: Startseite | geplant |
-| 2026-12-19 10:15 | twitter | CD-049 | Headless CMS | geplant |
-| 2026-12-19 13:30 | twitter | CD-068 | PHP-Version ≠ WordPress-Version | geplant |
-| 2026-12-19 15:15 | twitter | CD-074 | Humor: kein Menü | geplant |
-| 2026-12-19 17:45 | twitter | CD-W019 | Lindener Ratsstuben: Startseite | geplant |
-| 2026-12-19 20:15 | twitter | CD-072 | Erst Skizze, dann Code | geplant |
+| 2026-12-19 08:30 | twitter | CD-W016 | Schlüssel Schmiede Wetzlar: Startseite | veroeffentlicht |
+| 2026-12-19 10:15 | twitter | CD-049 | Headless CMS | veroeffentlicht |
+| 2026-12-19 13:30 | twitter | CD-068 | PHP-Version ≠ WordPress-Version | veroeffentlicht |
+| 2026-12-19 15:15 | twitter | CD-074 | Humor: kein Menü | veroeffentlicht |
+| 2026-12-19 17:45 | twitter | CD-W019 | Lindener Ratsstuben: Startseite | veroeffentlicht |
+| 2026-12-19 20:15 | twitter | CD-072 | Erst Skizze, dann Code | veroeffentlicht |
 | 2026-12-20 08:30 | twitter | CD-055 | Auf dem Handy unlesbar? | geplant |
-| 2026-12-20 10:15 | twitter | CD-W022 | Talia Boutique: Startseite | offen |
-| 2026-12-20 13:30 | twitter | CD-065 | Aus dem Lahntal | offen |
-| 2026-12-20 15:15 | twitter | CD-058 | Vorher warten, nachher da | offen |
-| 2026-12-20 17:45 | twitter | CD-W028 | Memo BauT: Startseite | offen |
-| 2026-12-20 20:15 | twitter | CD-071 | Zahlen: Accessibility und SEO | offen |
-| 2026-12-21 08:30 | twitter | CD-019 | Friseur | offen |
+| 2026-12-20 10:15 | twitter | CD-W022 | Talia Boutique: Startseite | geplant |
+| 2026-12-20 13:30 | twitter | CD-065 | Aus dem Lahntal | geplant |
+| 2026-12-20 15:15 | twitter | CD-058 | Vorher warten, nachher da | geplant |
+| 2026-12-20 17:45 | twitter | CD-W028 | Memo BauT: Startseite | geplant |
+| 2026-12-20 20:15 | twitter | CD-071 | Zahlen: Accessibility und SEO | geplant |
+| 2026-12-21 08:30 | twitter | CD-019 | Friseur | geplant |
 | 2026-12-21 10:15 | twitter | CD-W002 | Fliesenverlegung Tezgel: Termin vereinbaren | offen |
 | 2026-12-21 13:30 | twitter | CD-046 | Backup vor jedem Update | offen |
 | 2026-12-21 15:15 | twitter | CD-050 | Schnelle Shops | offen |
@@ -221,68 +221,68 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 | 2026-12-18 08:15 | tiktok | CD-077 | Story: PHP-Update | veroeffentlicht |
 | 2026-12-18 12:30 | tiktok | CD-W010 | AKAN Dienstleistung: Startseite | veroeffentlicht |
 | 2026-12-18 16:30 | tiktok | CD-018 | Schlüsseldienst | veroeffentlicht |
-| 2026-12-18 21:30 | tiktok | CD-078 | Story: PHP-Version (Umfrage) | geplant |
-| 2026-12-19 09:00 | tiktok | CD-W013 | Batherm Haustechnik: Startseite | geplant |
-| 2026-12-19 14:30 | tiktok | CD-071 | Zahlen: Accessibility und SEO | geplant |
-| 2026-12-19 17:30 | tiktok | CD-W016 | Schlüssel Schmiede Wetzlar: Startseite | geplant |
-| 2026-12-19 20:30 | tiktok | CD-079 | Story: Wie schnell? | geplant |
-| 2026-12-20 09:00 | tiktok | CD-019 | Friseur | offen |
-| 2026-12-20 14:30 | tiktok | CD-W019 | Lindener Ratsstuben: Startseite | offen |
-| 2026-12-20 17:30 | tiktok | CD-K5 | Was der Website-Check prüft | offen |
-| 2026-12-20 20:30 | tiktok | CD-W022 | Talia Boutique: Startseite | offen |
-| 2026-12-21 08:15 | tiktok | CD-020 | Boutique | offen |
-| 2026-12-21 12:30 | tiktok | CD-080 | Story: ChatGPT-Frage (Umfrage) | offen |
-| 2026-12-21 16:30 | tiktok | CD-107 | Wem gehört deine Domain? | offen |
-| 2026-12-21 21:30 | tiktok | CD-W028 | Memo BauT: Startseite | offen |
-| 2026-12-22 08:15 | tiktok | CD-076 | Humor: PHP 8.2 nach Silvester | offen |
-| 2026-12-22 12:30 | tiktok | CD-W002 | Fliesenverlegung Tezgel: Termin vereinbaren | offen |
-| 2026-12-22 16:30 | tiktok | CD-116 | Story: Umfrage Backup | offen |
-| 2026-12-22 21:30 | tiktok | CD-021 | Kanzlei/Praxis | offen |
-| 2026-12-23 08:15 | tiktok | CD-048 | 3 Fragen an deinen Hoster | offen |
-| 2026-12-23 12:30 | tiktok | CD-W005 | Rêve Pur: Terminanfrage | offen |
-| 2026-12-23 16:30 | tiktok | CD-108 | Strukturierte Daten | offen |
-| 2026-12-23 21:30 | tiktok | CD-117 | Story: In KI-Antworten genannt? | offen |
+| 2026-12-18 21:30 | tiktok | CD-078 | Story: PHP-Version (Umfrage) | veroeffentlicht |
+| 2026-12-19 09:00 | tiktok | CD-W013 | Batherm Haustechnik: Startseite | veroeffentlicht |
+| 2026-12-19 17:30 | tiktok | CD-W016 | Schlüssel Schmiede Wetzlar: Startseite | veroeffentlicht |
+| 2026-12-20 09:00 | tiktok | CD-071 | Zahlen: Accessibility und SEO | gescheitert |
+| 2026-12-20 14:30 | tiktok | CD-079 | Story: Wie schnell? | gescheitert |
+| 2026-12-20 17:30 | tiktok | CD-019 | Friseur | offen |
+| 2026-12-20 20:30 | tiktok | CD-W019 | Lindener Ratsstuben: Startseite | geplant |
+| 2026-12-21 08:15 | tiktok | CD-K5 | Was der Website-Check prüft | offen |
+| 2026-12-21 12:30 | tiktok | CD-W022 | Talia Boutique: Startseite | offen |
+| 2026-12-21 16:30 | tiktok | CD-020 | Boutique | offen |
+| 2026-12-21 21:30 | tiktok | CD-080 | Story: ChatGPT-Frage (Umfrage) | offen |
+| 2026-12-22 08:15 | tiktok | CD-107 | Wem gehört deine Domain? | offen |
+| 2026-12-22 12:30 | tiktok | CD-W028 | Memo BauT: Startseite | offen |
+| 2026-12-22 16:30 | tiktok | CD-076 | Humor: PHP 8.2 nach Silvester | offen |
+| 2026-12-22 21:30 | tiktok | CD-W002 | Fliesenverlegung Tezgel: Termin vereinbaren | offen |
+| 2026-12-23 08:15 | tiktok | CD-116 | Story: Umfrage Backup | offen |
+| 2026-12-23 12:30 | tiktok | CD-021 | Kanzlei/Praxis | offen |
+| 2026-12-23 16:30 | tiktok | CD-048 | 3 Fragen an deinen Hoster | offen |
+| 2026-12-23 21:30 | tiktok | CD-W005 | Rêve Pur: Terminanfrage | offen |
 | 2026-12-24 09:00 | tiktok | CD-113 | Weihnachtsgruß aus Wetzlar | offen |
-| 2026-12-24 14:30 | tiktok | CD-W008 | Bad & Energie: Wärmepumpen-Jobs | offen |
-| 2026-12-24 17:30 | tiktok | CD-W011 | AKAN Dienstleistung: Leistungen | offen |
-| 2026-12-24 20:30 | tiktok | CD-081 | Wer macht die Updates? | offen |
-| 2026-12-25 09:00 | tiktok | CD-118 | Story: Umfrage Branche | offen |
-| 2026-12-25 14:30 | tiktok | CD-053 | Jede Seite führt zur Anfrage | offen |
-| 2026-12-25 17:30 | tiktok | CD-W014 | Batherm Haustechnik: Kostenlose Erstberatung | offen |
-| 2026-12-25 20:30 | tiktok | CD-109 | Zu große Fotos | offen |
-| 2026-12-26 09:00 | tiktok | CD-W017 | Schlüssel Schmiede Wetzlar: Notdienst | offen |
-| 2026-12-26 14:30 | tiktok | CD-082 | WordPress gepflegt weiterbetreiben | offen |
-| 2026-12-26 17:30 | tiktok | CD-W020 | Lindener Ratsstuben: Speisekarte | offen |
-| 2026-12-26 20:30 | tiktok | CD-098 | FAQ für Kunden und KI | offen |
-| 2026-12-27 09:00 | tiktok | CD-110 | Alt-Text erklärt | offen |
-| 2026-12-27 14:30 | tiktok | CD-122 | Story: Kostenloser Website-Check (Haupt-CTA) | offen |
-| 2026-12-27 17:30 | tiktok | CD-W024 | Talia Boutique: Journal | offen |
-| 2026-12-27 20:30 | tiktok | CD-062 | Branche Makler | offen |
+| 2026-12-24 14:30 | tiktok | CD-108 | Strukturierte Daten | offen |
+| 2026-12-24 17:30 | tiktok | CD-117 | Story: In KI-Antworten genannt? | offen |
+| 2026-12-24 20:30 | tiktok | CD-W008 | Bad & Energie: Wärmepumpen-Jobs | offen |
+| 2026-12-25 09:00 | tiktok | CD-W011 | AKAN Dienstleistung: Leistungen | offen |
+| 2026-12-25 14:30 | tiktok | CD-081 | Wer macht die Updates? | offen |
+| 2026-12-25 17:30 | tiktok | CD-118 | Story: Umfrage Branche | offen |
+| 2026-12-25 20:30 | tiktok | CD-053 | Jede Seite führt zur Anfrage | offen |
+| 2026-12-26 09:00 | tiktok | CD-W014 | Batherm Haustechnik: Kostenlose Erstberatung | offen |
+| 2026-12-26 14:30 | tiktok | CD-109 | Zu große Fotos | offen |
+| 2026-12-26 17:30 | tiktok | CD-W017 | Schlüssel Schmiede Wetzlar: Notdienst | offen |
+| 2026-12-26 20:30 | tiktok | CD-082 | WordPress gepflegt weiterbetreiben | offen |
+| 2026-12-27 09:00 | tiktok | CD-W020 | Lindener Ratsstuben: Speisekarte | offen |
+| 2026-12-27 14:30 | tiktok | CD-098 | FAQ für Kunden und KI | offen |
+| 2026-12-27 17:30 | tiktok | CD-110 | Alt-Text erklärt | offen |
+| 2026-12-27 20:30 | tiktok | CD-122 | Story: Kostenloser Website-Check (Haupt-CTA) | offen |
 | 2026-12-28 08:15 | tiktok | CD-123 | Story: PHP 8.2 Support-Ende | offen |
 | 2026-12-28 12:30 | tiktok | CD-120 | Story: Website-Vorsatz fürs neue Jahr | offen |
-| 2026-12-28 16:30 | tiktok | CD-W029 | Memo BauT: Leistung Landschaftsbau | offen |
-| 2026-12-28 21:30 | tiktok | CD-083 | Backup zurückspielen | offen |
-| 2026-12-29 08:15 | tiktok | CD-099 | Anfahrt und Parken | offen |
-| 2026-12-29 12:30 | tiktok | CD-W003 | Fliesenverlegung Tezgel: Fliesen-Konfigurator | offen |
-| 2026-12-29 16:30 | tiktok | CD-111 | SEO und GEO | offen |
-| 2026-12-29 21:30 | tiktok | CD-W006 | Rêve Pur: Preise und Zeiten | offen |
-| 2026-12-30 08:15 | tiktok | CD-063 | Branche Reinigung | offen |
-| 2026-12-30 12:30 | tiktok | CD-124 | Story: Migration WordPress → Next.js | offen |
-| 2026-12-30 16:30 | tiktok | CD-W009 | Bad & Energie: Bewerbung | offen |
-| 2026-12-30 21:30 | tiktok | CD-084 | Erreichbarkeits-Monitoring | offen |
-| 2026-12-31 09:00 | tiktok | CD-064 | Branche Kanzlei | offen |
-| 2026-12-31 14:30 | tiktok | CD-W012 | AKAN Dienstleistung: Referenzen (Vorher/Nachher) | offen |
-| 2026-12-31 17:30 | tiktok | CD-125 | Story: Festpreis | offen |
-| 2026-12-31 20:30 | tiktok | CD-085 | Spam übers Kontaktformular | offen |
-| 2027-01-01 09:00 | tiktok | CD-W015 | Batherm Haustechnik: Notdienst | offen |
-| 2027-01-01 14:30 | tiktok | CD-103 | Dienstleister: Winterdienst | offen |
-| 2027-01-01 17:30 | tiktok | CD-126 | Story: Ein Ansprechpartner | offen |
-| 2027-01-01 20:30 | tiktok | CD-086 | Zwei-Faktor-Anmeldung | offen |
+| 2026-12-28 16:30 | tiktok | CD-W024 | Talia Boutique: Journal | offen |
+| 2026-12-28 21:30 | tiktok | CD-062 | Branche Makler | offen |
+| 2026-12-29 08:15 | tiktok | CD-W029 | Memo BauT: Leistung Landschaftsbau | offen |
+| 2026-12-29 12:30 | tiktok | CD-083 | Backup zurückspielen | offen |
+| 2026-12-29 16:30 | tiktok | CD-099 | Anfahrt und Parken | offen |
+| 2026-12-29 21:30 | tiktok | CD-W003 | Fliesenverlegung Tezgel: Fliesen-Konfigurator | offen |
+| 2026-12-30 08:15 | tiktok | CD-111 | SEO und GEO | offen |
+| 2026-12-30 12:30 | tiktok | CD-W006 | Rêve Pur: Preise und Zeiten | offen |
+| 2026-12-30 16:30 | tiktok | CD-063 | Branche Reinigung | offen |
+| 2026-12-30 21:30 | tiktok | CD-124 | Story: Migration WordPress → Next.js | offen |
+| 2026-12-31 09:00 | tiktok | CD-W009 | Bad & Energie: Bewerbung | offen |
+| 2026-12-31 14:30 | tiktok | CD-084 | Erreichbarkeits-Monitoring | offen |
+| 2026-12-31 17:30 | tiktok | CD-064 | Branche Kanzlei | offen |
+| 2026-12-31 20:30 | tiktok | CD-W012 | AKAN Dienstleistung: Referenzen (Vorher/Nachher) | offen |
+| 2027-01-01 09:00 | tiktok | CD-125 | Story: Festpreis | offen |
+| 2027-01-01 14:30 | tiktok | CD-085 | Spam übers Kontaktformular | offen |
+| 2027-01-01 17:30 | tiktok | CD-W015 | Batherm Haustechnik: Notdienst | offen |
+| 2027-01-01 20:30 | tiktok | CD-103 | Dienstleister: Winterdienst | offen |
 | 2027-01-02 09:00 | tiktok | CD-114 | Footer im neuen Jahr | offen |
-| 2027-01-02 14:30 | tiktok | CD-W018 | Schlüssel Schmiede Wetzlar: Stadtteilseite Altstadt | offen |
-| 2027-01-02 17:30 | tiktok | CD-104 | Praxis: gut lesbar für alle | offen |
-| 2027-01-02 20:30 | tiktok | CD-W021 | Lindener Ratsstuben: Tisch reservieren | offen |
-| 2027-01-03 09:00 | tiktok | CD-087 | PHP 8.2 ausgelaufen | offen |
-| 2027-01-03 14:30 | tiktok | CD-127 | Story: Gastro | offen |
-| 2027-01-03 17:30 | tiktok | CD-W030 | Memo BauT: Standort Aßlar-Werdorf | offen |
-| 2027-01-03 20:30 | tiktok | CD-106 | Verein: neue Mitglieder im Januar | offen |
+| 2027-01-02 14:30 | tiktok | CD-126 | Story: Ein Ansprechpartner | offen |
+| 2027-01-02 17:30 | tiktok | CD-086 | Zwei-Faktor-Anmeldung | offen |
+| 2027-01-02 20:30 | tiktok | CD-W018 | Schlüssel Schmiede Wetzlar: Stadtteilseite Altstadt | offen |
+| 2027-01-03 09:00 | tiktok | CD-104 | Praxis: gut lesbar für alle | offen |
+| 2027-01-03 14:30 | tiktok | CD-W021 | Lindener Ratsstuben: Tisch reservieren | offen |
+| 2027-01-03 17:30 | tiktok | CD-087 | PHP 8.2 ausgelaufen | offen |
+| 2027-01-03 20:30 | tiktok | CD-127 | Story: Gastro | offen |
+| 2027-01-04 08:15 | tiktok | CD-W030 | Memo BauT: Standort Aßlar-Werdorf | offen |
+| 2027-01-04 12:30 | tiktok | CD-106 | Verein: neue Mitglieder im Januar | offen |

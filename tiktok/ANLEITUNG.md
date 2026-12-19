@@ -55,6 +55,10 @@ Kommentare dort.
    Posts ein; gescheiterte rücken neu in den Plan). Danach dasselbe für die Karussells: Posts aus `tiktok/log.csv`
    mit Status `geplant`, deren Termin vorbei ist: `sent` → `ID;veroeffentlicht;POST_ID;`, `error` →
    `ID;fehler;POST_ID;Meldung` mit `tools/tiktok.py eintragen`.
+   **Buffer-Störung prüfen:** `curl -s https://status.buffer.com/api/v2/summary.json`. Steht unter `incidents` ein
+   offener Vorfall zu TikTok-Fotoposts (z. B. „TikTok photo posts failing to publish“, Stand 19.12.2026), in diesem
+   Lauf keine TikTok-Karussells (Schritt 4) und keine TikTok-Aufträge ohne Video (Schritt 5) anlegen, nur melden.
+   TikTok-Videos, X und LinkedIn laufen normal weiter. Ist der Vorfall erledigt, gilt wieder alles.
 4. **Karussells** (jeder Lauf, nur bis einschließlich 31.12.2026):
    1. `python3 /home/user/Marketing/tools/tiktok.py faellig`. Aufträge mit `fehler` nur melden.
    2. Je Auftrag: liegt laut Abgleich schon ein TikTok-Post mit `dueAt` gleich `zeit_utc` vor: nur eintragen. Sonst
