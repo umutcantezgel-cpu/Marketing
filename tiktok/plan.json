@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T20:42+01:00",
+ "stand": "2026-12-20T20:43+01:00",
  "eintraege": [
   {
    "id": "TT-T01",
@@ -34,14 +34,6 @@
    "slides": 7
   },
   {
-   "id": "TT-S04",
-   "datum": "2026-12-20",
-   "status": "geplant",
-   "zeit": "11:45",
-   "titel": "Bewerben in 60 Sekunden",
-   "slides": 7
-  },
-  {
    "id": "TT-T07",
    "datum": "2026-12-21",
    "status": "geplant",
@@ -58,16 +50,24 @@
    "slides": 5
   },
   {
-   "id": "TT-S03",
+   "id": "TT-S04",
    "datum": "2026-12-23",
-   "status": "offen",
+   "status": "fehler",
    "zeit": "19:15",
+   "titel": "Bewerben in 60 Sekunden",
+   "slides": 7
+  },
+  {
+   "id": "TT-S03",
+   "datum": "2026-12-24",
+   "status": "offen",
+   "zeit": "11:45",
    "titel": "Von der Visitenkarte zur Terminbuchung",
    "slides": 7
   },
   {
    "id": "TT-T05",
-   "datum": "2026-12-24",
+   "datum": "2026-12-25",
    "status": "offen",
    "zeit": "11:45",
    "titel": "Lokal gefunden werden",
@@ -75,7 +75,7 @@
   },
   {
    "id": "TT-S09",
-   "datum": "2026-12-25",
+   "datum": "2026-12-26",
    "status": "offen",
    "zeit": "11:45",
    "titel": "Boutique-Website",
@@ -83,7 +83,7 @@
   },
   {
    "id": "TT-T06",
-   "datum": "2026-12-26",
+   "datum": "2026-12-27",
    "status": "offen",
    "zeit": "11:45",
    "titel": "So entsteht eine Website",
@@ -91,15 +91,15 @@
   },
   {
    "id": "TT-S06",
-   "datum": "2026-12-27",
+   "datum": "2026-12-28",
    "status": "offen",
-   "zeit": "11:45",
+   "zeit": "19:15",
    "titel": "Zwei Fragen bis zur passenden Massage",
    "slides": 7
   },
   {
    "id": "TT-T08",
-   "datum": "2026-12-28",
+   "datum": "2026-12-29",
    "status": "offen",
    "zeit": "19:15",
    "titel": "Was moderne Websites können",
@@ -107,7 +107,7 @@
   },
   {
    "id": "TT-S05",
-   "datum": "2026-12-29",
+   "datum": "2026-12-30",
    "status": "offen",
    "zeit": "19:15",
    "titel": "Sauberkeit zeigen statt beschreiben",
@@ -115,15 +115,15 @@
   },
   {
    "id": "TT-T02",
-   "datum": "2026-12-30",
+   "datum": "2026-12-31",
    "status": "offen",
-   "zeit": "19:15",
+   "zeit": "11:45",
    "titel": "PHP 8.2: Ab 1. Januar ohne Sicherheitsupdates",
    "slides": 7
   },
   {
    "id": "TT-S07",
-   "datum": "2026-12-31",
+   "datum": "2027-01-01",
    "status": "offen",
    "zeit": "11:45",
    "titel": "Eine Seite pro Stadtteil",
@@ -131,7 +131,7 @@
   },
   {
    "id": "TT-S08",
-   "datum": "2027-01-01",
+   "datum": "2027-01-02",
    "status": "offen",
    "zeit": "11:45",
    "titel": "Gehobener Gartenbau braucht große Bilder",

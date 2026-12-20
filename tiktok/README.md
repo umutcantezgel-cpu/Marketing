@@ -28,16 +28,16 @@ im Posting-Branch.
 | Mi 16.12. | 19:15 | [TT-S01](slides/TT-S01/) | Gasthaus: vorher nur Telefon | 7 | veroeffentlicht |
 | Do 17.12. | 19:15 | [TT-T03](slides/TT-T03/) | Website-Alltag 😅 | 5 | veroeffentlicht |
 | Fr 18.12. | 19:15 | [TT-S02](slides/TT-S02/) | Fliesenleger-Website mit 163 Seiten | 7 | veroeffentlicht |
-| So 20.12. | 11:45 | [TT-S04](slides/TT-S04/) | Bewerben in 60 Sekunden | 7 | geplant |
 | Mo 21.12. | 19:15 | [TT-T07](slides/TT-T07/) | Welche Website braucht dein Betrieb? | 6 | geplant |
 | Di 22.12. | 19:15 | [TT-T04](slides/TT-T04/) | Vorher / Nachher | 5 | fehler |
-| Mi 23.12. | 19:15 | [TT-S03](slides/TT-S03/) | Von der Visitenkarte zur Terminbuchung | 7 | offen |
-| Do 24.12. | 11:45 | [TT-T05](slides/TT-T05/) | Lokal gefunden werden | 6 | offen |
-| Fr 25.12. | 11:45 | [TT-S09](slides/TT-S09/) | Boutique-Website | 6 | offen |
-| Sa 26.12. | 11:45 | [TT-T06](slides/TT-T06/) | So entsteht eine Website | 6 | offen |
-| So 27.12. | 11:45 | [TT-S06](slides/TT-S06/) | Zwei Fragen bis zur passenden Massage | 7 | offen |
-| Mo 28.12. | 19:15 | [TT-T08](slides/TT-T08/) | Was moderne Websites können | 6 | offen |
-| Di 29.12. | 19:15 | [TT-S05](slides/TT-S05/) | Sauberkeit zeigen statt beschreiben | 7 | offen |
-| Mi 30.12. | 19:15 | [TT-T02](slides/TT-T02/) | PHP 8.2: Ab 1. Januar ohne Sicherheitsupdates | 7 | offen |
-| Do 31.12. | 11:45 | [TT-S07](slides/TT-S07/) | Eine Seite pro Stadtteil | 7 | offen |
-| Fr 01.01. | 11:45 | [TT-S08](slides/TT-S08/) | Gehobener Gartenbau braucht große Bilder | 7 | offen |
+| Mi 23.12. | 19:15 | [TT-S04](slides/TT-S04/) | Bewerben in 60 Sekunden | 7 | fehler |
+| Do 24.12. | 11:45 | [TT-S03](slides/TT-S03/) | Von der Visitenkarte zur Terminbuchung | 7 | offen |
+| Fr 25.12. | 11:45 | [TT-T05](slides/TT-T05/) | Lokal gefunden werden | 6 | offen |
+| Sa 26.12. | 11:45 | [TT-S09](slides/TT-S09/) | Boutique-Website | 6 | offen |
+| So 27.12. | 11:45 | [TT-T06](slides/TT-T06/) | So entsteht eine Website | 6 | offen |
+| Mo 28.12. | 19:15 | [TT-S06](slides/TT-S06/) | Zwei Fragen bis zur passenden Massage | 7 | offen |
+| Di 29.12. | 19:15 | [TT-T08](slides/TT-T08/) | Was moderne Websites können | 6 | offen |
+| Mi 30.12. | 19:15 | [TT-S05](slides/TT-S05/) | Sauberkeit zeigen statt beschreiben | 7 | offen |
+| Do 31.12. | 11:45 | [TT-T02](slides/TT-T02/) | PHP 8.2: Ab 1. Januar ohne Sicherheitsupdates | 7 | offen |
+| Fr 01.01. | 11:45 | [TT-S07](slides/TT-S07/) | Eine Seite pro Stadtteil | 7 | offen |
+| Sa 02.01. | 11:45 | [TT-S08](slides/TT-S08/) | Gehobener Gartenbau braucht große Bilder | 7 | offen |
