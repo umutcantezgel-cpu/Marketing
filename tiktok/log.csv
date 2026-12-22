@@ -13,3 +13,6 @@ zeit;id;datum;status;post_id;bemerkung
 2026-12-19T20:42:28+01:00;TT-T04;2026-12-19;fehler;6b225d1978083b44cb271a73;Buffer-Störung TikTok-Fotoposts
 2026-12-20T20:43:17+01:00;TT-S04;2026-12-20;fehler;6b23ae9a391948b0d0070f1a;Buffer-Störung TikTok-Fotoposts
 2026-12-21T20:42:08+01:00;TT-T07;2026-12-21;fehler;6b2500035eede3945fe7fed7;Buffer-Störung TikTok-Fotoposts
+2026-12-22T20:43:15+01:00;TT-T04;2026-12-23;geplant;6b2ad2cdebc0fa7a71e990e2;
+2026-12-22T20:44:04+01:00;TT-S04;2026-12-24;geplant;6b2ad2feebc0fa7a71e99da1;
+2026-12-22T20:44:43+01:00;TT-T07;2026-12-25;geplant;6b2ad3258eb991d92973d6ff;
