@@ -1,15 +1,12 @@
 # Tagesplan Coday
 
-Stand 21.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
+Stand 22.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
 
 ⚠️ Wartet auf Freigabe (Gründe unten): Der Termin ist vorläufig. Der Post geht erst raus, wenn seine ID in `posting/geprueft.txt` steht, und rückt bis dahin jeden Tag nach.  
 ✋ Story mit Sticker (Umfrage, Quiz, Link): Metricool erinnert in der App, der Sticker kommt von Hand dazu.
 
 | Datum | Feed-Post | Text | Story |
 | --- | --- | --- | --- |
-| Di 22.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-082.jpg" width="90"><br>[CD-082](prompts.md#cd-082) WordPress gepflegt weiterbetreiben | Nicht jede Website muss neu gebaut werden. Wenn du bei WordPress bleibst, kümmere ich mich um PHP-Version, Updates mit Backup vorab und Erreichbarkeits-Monitoring, zum Monatspreis nach kostenlosem Check: Link in Bio. (KI-generiertes Symbolbild) |  |
-| Di 22.12.2026 (2. Post) | 🎬 CD-W006 Rêve Pur: Preise und Zeiten ([Case Study](https://www.codayweb.de/de/work/reve-pur), Textvariante 1) | Preise und Zeiten für Rêve Pur: jede Behandlung mit Dauer und Preis Alle Behandlungen stehen in einer Liste, nach Art gruppiert: klassische Massagen, Aromaölmassage, Schwangerschaftsmassage und Head Spa. So ist vor der Anfrage klar, was ein Termin kostet. |  |
-| Di 22.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-099.jpg" width="90"><br>[CD-099](prompts.md#cd-099) Anfahrt und Parken | Anfahrt, Parkplätze und der richtige Eingang gehören auf deine Kontaktseite und ins Unternehmensprofil, denn genau das fragen sich viele kurz vor dem Besuch (Symbolbild). Kostenloser Check: Link in Bio. |  |
 | Mi 23.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-061.jpg" width="90"><br>[CD-061](prompts.md#cd-061) Branche Handwerk: Konfigurator | Mit einem Konfigurator kommen Anfragen gleich mit allen Infos. Kostenloser Check: Link in Bio. (KI-generiertes Symbolbild) |  |
 | Mi 23.12.2026 (2. Post) | 🎬 CD-W009 Bad & Energie: Bewerbung ([Case Study](https://www.codayweb.de/de/work/bad-energie-karriere), Textvariante 1) | Bewerbung für Bad & Energie: in 60 Sekunden, ohne Lebenslauf Die Bewerbung ist in vier kurze Schritte geteilt, damit jeder Schritt auch auf dem Handy kurz bleibt. Erreichbar ist sie von jeder Stellenseite. |  |
 | Mi 23.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-110.jpg" width="90"><br>[CD-110](prompts.md#cd-110) Alt-Text erklärt | Alt-Texte beschreiben Bilder für Menschen, die sich Websites vorlesen lassen, und helfen Suchmaschinen, Inhalte zu verstehen. Fehlen sie bei dir? Kostenloser Check: Link in Bio. |  |
@@ -144,6 +141,7 @@ Stand 21.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochene
 | So 18.04.2027 | 🎬 CD-W005 Rêve Pur: Terminanfrage ([Case Study](https://www.codayweb.de/de/work/reve-pur), Textvariante 2) (Wiederholung) | Terminanfrage für Rêve Pur: in drei Schritten zum Wunschtermin Statt einen Kalender etwas zusagen zu lassen, fragt die Kundin ihren Termin in drei kurzen Schritten an. Das Studio bestätigt ihn persönlich. |  |
 | Mo 19.04.2027 | 🎬 CD-W008 Bad & Energie: Wärmepumpen-Jobs ([Case Study](https://www.codayweb.de/de/work/bad-energie-karriere), Textvariante 2) (Wiederholung) | Themenseite für Bad & Energie: der Schwerpunkt Wärmepumpen Arbeiten bei uns, konkret: Themenseiten zeigen Schwerpunkt, Herstellerpartner und Ausstattung, darunter persönliches Akku-Werkzeug und ein Servicefahrzeug, das auch privat genutzt werden darf. |  |
 | Di 20.04.2027 | 🎬 CD-W011 AKAN Dienstleistung: Leistungen ([Case Study](https://www.codayweb.de/de/work/akan), Textvariante 2) (Wiederholung) | Leistungen für AKAN Dienstleistung: sechs Leistungen, jede mit eigener Seite Jede Leistung für Gewerbe und Privathaushalte bekommt ihre eigene Unterseite und wird dort einzeln erklärt. |  |
+| Mi 21.04.2027 | 🎬 CD-W014 Batherm Haustechnik: Kostenlose Erstberatung ([Case Study](https://www.codayweb.de/de/work/batherm), Textvariante 2) (Wiederholung) | Erstberatung für Batherm: die kostenlose Fachberatung online buchen Die kostenlose Fachberatung ist der Einstieg: Termin im eingebundenen Kalender wählen, fertig. Für Notfälle gibt es eine eigene Seite. |  |
 
 ## Wartet auf Freigabe
 
@@ -154,7 +152,7 @@ Zum Freigeben die ID in `posting/geprueft.txt` eintragen.
 
 ## Leere Slots
 
-223 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-29 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
+225 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-29 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
 
 ## Nicht eingeplant
 
