@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23T10:42+01:00",
+ "stand": "2026-12-23T20:42+01:00",
  "eintraege": [
   {
    "id": "TT-T01",
@@ -36,7 +36,7 @@
   {
    "id": "TT-T04",
    "datum": "2026-12-23",
-   "status": "geplant",
+   "status": "veroeffentlicht",
    "zeit": "19:15",
    "titel": "Vorher / Nachher",
    "slides": 5

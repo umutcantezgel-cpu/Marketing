@@ -18,8 +18,8 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 | Kanal | Posts | erster Termin | letzter Termin | eingeplant oder veröffentlicht |
 | --- | --- | --- | --- | --- |
 | linkedin | 93 | 2026-12-15 18:00 | 2027-01-07 10:30 | 40 |
-| twitter | 93 | 2026-12-15 17:45 | 2027-01-02 08:30 | 56 |
-| tiktok | 77 | 2026-12-15 21:30 | 2027-01-06 21:30 | 22 |
+| twitter | 93 | 2026-12-15 17:45 | 2027-01-02 08:30 | 57 |
+| tiktok | 77 | 2026-12-15 21:30 | 2027-01-06 21:30 | 25 |
 
 | Termin | Kanal | Post | Titel | Status |
 | --- | --- | --- | --- | --- |
@@ -57,9 +57,9 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 | 2026-12-22 18:00 | linkedin | CD-071 | Zahlen: Accessibility und SEO | veroeffentlicht |
 | 2026-12-23 08:00 | linkedin | CD-019 | Friseur | veroeffentlicht |
 | 2026-12-23 10:30 | linkedin | CD-W002 | Fliesenverlegung Tezgel: Termin vereinbaren | veroeffentlicht |
-| 2026-12-23 14:30 | linkedin | CD-046 | Backup vor jedem Update | geplant |
-| 2026-12-23 16:15 | linkedin | CD-050 | Schnelle Shops | geplant |
-| 2026-12-23 18:00 | linkedin | CD-069 | Was ist Next.js? | geplant |
+| 2026-12-23 14:30 | linkedin | CD-046 | Backup vor jedem Update | veroeffentlicht |
+| 2026-12-23 16:15 | linkedin | CD-050 | Schnelle Shops | veroeffentlicht |
+| 2026-12-23 18:00 | linkedin | CD-069 | Was ist Next.js? | veroeffentlicht |
 | 2026-12-24 10:00 | linkedin | CD-113 | Weihnachtsgruß aus Wetzlar | geplant |
 | 2026-12-24 15:00 | linkedin | CD-W005 | Rêve Pur: Terminanfrage | geplant |
 | 2026-12-24 17:30 | linkedin | CD-075 | Humor: statische Seiten | geplant |
@@ -162,17 +162,17 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 | 2026-12-22 20:15 | twitter | CD-059 | 30 Plugins zu 0 | veroeffentlicht |
 | 2026-12-23 08:30 | twitter | CD-W011 | AKAN Dienstleistung: Leistungen | veroeffentlicht |
 | 2026-12-23 10:15 | twitter | CD-K5 | Was der Website-Check prüft | veroeffentlicht |
-| 2026-12-23 13:30 | twitter | CD-020 | Boutique | geplant |
-| 2026-12-23 15:15 | twitter | CD-047 | Notfall: Ruhe bewahren | geplant |
-| 2026-12-23 17:45 | twitter | CD-W014 | Batherm Haustechnik: Kostenlose Erstberatung | geplant |
-| 2026-12-23 20:15 | twitter | CD-051 | Lokal gefunden werden | geplant |
+| 2026-12-23 13:30 | twitter | CD-020 | Boutique | veroeffentlicht |
+| 2026-12-23 15:15 | twitter | CD-047 | Notfall: Ruhe bewahren | veroeffentlicht |
+| 2026-12-23 17:45 | twitter | CD-W014 | Batherm Haustechnik: Kostenlose Erstberatung | veroeffentlicht |
+| 2026-12-23 20:15 | twitter | CD-051 | Lokal gefunden werden | veroeffentlicht |
 | 2026-12-24 08:30 | twitter | CD-113 | Weihnachtsgruß aus Wetzlar | geplant |
 | 2026-12-24 10:15 | twitter | CD-107 | Wem gehört deine Domain? | geplant |
 | 2026-12-24 13:30 | twitter | CD-W017 | Schlüssel Schmiede Wetzlar: Notdienst | geplant |
 | 2026-12-24 15:15 | twitter | CD-076 | Humor: PHP 8.2 nach Silvester | geplant |
 | 2026-12-24 17:45 | twitter | CD-112 | Mobile first | geplant |
 | 2026-12-24 20:15 | twitter | CD-057 | Button nicht gefunden | geplant |
-| 2026-12-25 08:30 | twitter | CD-W020 | Lindener Ratsstuben: Speisekarte | offen |
+| 2026-12-25 08:30 | twitter | CD-W020 | Lindener Ratsstuben: Speisekarte | geplant |
 | 2026-12-25 10:15 | twitter | CD-021 | Kanzlei/Praxis | offen |
 | 2026-12-25 13:30 | twitter | CD-048 | 3 Fragen an deinen Hoster | offen |
 | 2026-12-25 15:15 | twitter | CD-052 | Website und Profil im Einklang | offen |
@@ -227,13 +227,13 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 | 2026-12-20 20:30 | tiktok | CD-W019 | Lindener Ratsstuben: Startseite | veroeffentlicht |
 | 2026-12-21 16:30 | tiktok | CD-W022 | Talia Boutique: Startseite | veroeffentlicht |
 | 2026-12-23 08:15 | tiktok | CD-071 | Zahlen: Accessibility und SEO | veroeffentlicht |
-| 2026-12-23 12:30 | tiktok | CD-079 | Story: Wie schnell? | geplant |
-| 2026-12-23 16:30 | tiktok | CD-019 | Friseur | geplant |
+| 2026-12-23 12:30 | tiktok | CD-079 | Story: Wie schnell? | veroeffentlicht |
+| 2026-12-23 16:30 | tiktok | CD-019 | Friseur | veroeffentlicht |
 | 2026-12-23 21:30 | tiktok | CD-K5 | Was der Website-Check prüft | geplant |
 | 2026-12-24 09:00 | tiktok | CD-113 | Weihnachtsgruß aus Wetzlar | geplant |
-| 2026-12-24 14:30 | tiktok | CD-020 | Boutique | offen |
-| 2026-12-24 17:30 | tiktok | CD-080 | Story: ChatGPT-Frage (Umfrage) | offen |
-| 2026-12-24 20:30 | tiktok | CD-107 | Wem gehört deine Domain? | offen |
+| 2026-12-24 14:30 | tiktok | CD-020 | Boutique | geplant |
+| 2026-12-24 17:30 | tiktok | CD-080 | Story: ChatGPT-Frage (Umfrage) | geplant |
+| 2026-12-24 20:30 | tiktok | CD-107 | Wem gehört deine Domain? | geplant |
 | 2026-12-25 09:00 | tiktok | CD-W028 | Memo BauT: Startseite | offen |
 | 2026-12-25 14:30 | tiktok | CD-076 | Humor: PHP 8.2 nach Silvester | offen |
 | 2026-12-25 17:30 | tiktok | CD-W002 | Fliesenverlegung Tezgel: Termin vereinbaren | offen |
