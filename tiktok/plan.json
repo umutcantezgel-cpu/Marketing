@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T20:44+01:00",
+ "stand": "2026-12-23T10:42+01:00",
  "eintraege": [
   {
    "id": "TT-T01",
@@ -60,7 +60,7 @@
   {
    "id": "TT-S03",
    "datum": "2026-12-26",
-   "status": "offen",
+   "status": "geplant",
    "zeit": "11:45",
    "titel": "Von der Visitenkarte zur Terminbuchung",
    "slides": 7

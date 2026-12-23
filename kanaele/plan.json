@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T20:45+01:00",
+ "stand": "2026-12-23T10:44+01:00",
  "kanaele": {
   "linkedin": {
    "eintraege": [
@@ -198,13 +198,13 @@
     {
      "post": "CD-019",
      "zeit": "2026-12-23T08:00+01:00",
-     "status": "geplant",
+     "status": "veroeffentlicht",
      "buffer_id": "6b29812098a1fe2d5a76509d"
     },
     {
      "post": "CD-W002",
      "zeit": "2026-12-23T10:30+01:00",
-     "status": "geplant",
+     "status": "veroeffentlicht",
      "buffer_id": "6b2a45fa83d86b2a4af2db33"
     },
     {
@@ -228,20 +228,20 @@
     {
      "post": "CD-113",
      "zeit": "2026-12-24T10:00+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b2b97c1f246ed45ed0c1e60"
     },
     {
      "post": "CD-W005",
      "zeit": "2026-12-24T15:00+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b2b97c717fd51e0afcc3114"
     },
     {
      "post": "CD-075",
      "zeit": "2026-12-24T17:30+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b2b97cd17fd51e0afcc32d4"
     },
     {
      "post": "CD-073",
@@ -834,13 +834,13 @@
     {
      "post": "CD-W011",
      "zeit": "2026-12-23T08:30+01:00",
-     "status": "geplant",
+     "status": "veroeffentlicht",
      "buffer_id": "6b2981253a7452f35c59c5b6"
     },
     {
      "post": "CD-K5",
      "zeit": "2026-12-23T10:15+01:00",
-     "status": "geplant",
+     "status": "veroeffentlicht",
      "buffer_id": "6b2a464483d86b2a4af2edac"
     },
     {
@@ -876,32 +876,32 @@
     {
      "post": "CD-107",
      "zeit": "2026-12-24T10:15+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b2b97d2f246ed45ed0c224d"
     },
     {
      "post": "CD-W017",
      "zeit": "2026-12-24T13:30+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b2b97d8bb9e79a598e3118d"
     },
     {
      "post": "CD-076",
      "zeit": "2026-12-24T15:15+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b2b97e1f246ed45ed0c2e1a"
     },
     {
      "post": "CD-112",
      "zeit": "2026-12-24T17:45+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b2b97e7f246ed45ed0c3461"
     },
     {
      "post": "CD-057",
      "zeit": "2026-12-24T20:15+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b2b97ed97ccd0c07ee5e7f7"
     },
     {
      "post": "CD-W020",
@@ -1236,7 +1236,7 @@
     {
      "post": "CD-071",
      "zeit": "2026-12-23T08:15+01:00",
-     "status": "geplant",
+     "status": "veroeffentlicht",
      "buffer_id": "6b2ad35e12a5a7357cf4a495"
     },
     {
@@ -1260,8 +1260,8 @@
     {
      "post": "CD-113",
      "zeit": "2026-12-24T09:00+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b2b97f4b205fc5c2e335378"
     },
     {
      "post": "CD-020",
