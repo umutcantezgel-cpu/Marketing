@@ -4,29 +4,7 @@ Erzeugt mit `python3 tools/buffer_plan.py`. Was wirklich in Buffer liegt, steht 
 
 ## Fr 25.12.2026
 
-### 08:00 · TZ-064 Frohe Weihnachten
-
-![Frohe Weihnachten](../Tezgel/bilder/instagram-3x4/TZ-064.jpg)
-
-**Instagram**
-
-Frohe Weihnachten aus Aßlar
-
-Danke für Ihr Vertrauen und schöne Feiertage! Symbolbild.
-
-#handwerk #fliesenhandwerk #inhabergeführt #fachbetrieb #seit2008
-
-**Facebook**
-
-Frohe Weihnachten aus Aßlar
-
-Danke für Ihr Vertrauen und schöne Feiertage! Symbolbild.
-
-**Google**
-
-Frohe Weihnachten aus Aßlar. Danke für Ihr Vertrauen und schöne Feiertage! Symbolbild.
-
-### 12:00 · TZ-011 Fußbodenheizung
+### 08:00 · TZ-011 Fußbodenheizung
 
 ![Fußbodenheizung](../Tezgel/bilder/instagram-3x4/TZ-011.jpg)
 
@@ -50,9 +28,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/auf-fus
 
 **Google**
 
-Warme Füße auf Fliesen. Fliesen leiten Wärme gut und passen ideal zur Fußbodenheizung. Wir achten auf die Belegreife des Estrichs und auf Entkopplung, damit die Fläche lange hält. Symbolbild. Wir arbeiten in Gießen, Wetzlar und Umgebung.
+Warme Füße auf Fliesen. Fliesen leiten Wärme gut und passen ideal zur Fußbodenheizung. Wir achten auf die Belegreife des Estrichs und auf Entkopplung, damit die Fläche lange hält. Symbolbild. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
 
-### 16:00 · TZ-044 Sitzbank mit Mosaik
+### 12:00 · TZ-044 Sitzbank mit Mosaik
 
 ![Sitzbank mit Mosaik](../Tezgel/bilder/instagram-3x4/TZ-044.jpg)
 
@@ -74,9 +52,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/bad/fliesen?utm
 
 **Google**
 
-Sitzbank mit Mosaik. Symbolbild, echte Beispiele finden Sie auf tezgel.de. Wir arbeiten in Herborn, Aßlar und Umgebung.
+Sitzbank mit Mosaik. Symbolbild, echte Beispiele finden Sie auf tezgel.de. Wir arbeiten in Gießen, Wetzlar und Umgebung.
 
-### 19:00 · TZ-041 Kleines Gäste-WC
+### 16:00 · TZ-041 Kleines Gäste-WC
 
 ![Kleines Gäste-WC](../Tezgel/bilder/instagram-3x4/TZ-041.jpg)
 
@@ -98,11 +76,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/bad/badsanierun
 
 **Google**
 
-Auch kleine Räume können groß wirken. Wir haben Ideen für jede Badgröße, vom Gäste-WC bis zum großen Bad. Symbolbild. Wir arbeiten in Wetzlar, Gießen und Umgebung.
+Auch kleine Räume können groß wirken. Wir haben Ideen für jede Badgröße, vom Gäste-WC bis zum großen Bad. Symbolbild. Wir arbeiten in Herborn, Aßlar und Umgebung.
 
-## Sa 26.12.2026
-
-### 08:00 · TZ-001 Termin vor Ort, fester Preis
+### 19:00 · TZ-001 Termin vor Ort, fester Preis
 
 ![Termin vor Ort, fester Preis](../Tezgel/bilder/instagram-3x4/TZ-001.jpg)
 
@@ -124,9 +100,11 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/festpre
 
 **Google**
 
-Erst ansehen, dann fester Preis. Deniz Tezgel kommt kostenfrei zu Ihnen, prüft Boden und Wände und bespricht mit Ihnen Fliesen und Fugenfarbe. Danach bekommen Sie ein Angebot mit festem Preis. Symbolbild. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
+Erst ansehen, dann fester Preis. Deniz Tezgel kommt kostenfrei zu Ihnen, prüft Boden und Wände und bespricht mit Ihnen Fliesen und Fugenfarbe. Danach bekommen Sie ein Angebot mit festem Preis. Symbolbild. Wir arbeiten in Wetzlar, Gießen und Umgebung.
 
-### 12:00 · TZ-087 Granit, Marmor oder Kalkstein
+## Sa 26.12.2026
+
+### 08:00 · TZ-087 Granit, Marmor oder Kalkstein
 
 ![Granit, Marmor oder Kalkstein](../Tezgel/bilder/instagram-3x4/TZ-087.jpg)
 
@@ -148,9 +126,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/naturstein?utm_
 
 **Google**
 
-Granit, Marmor oder Kalkstein? Jeder Naturstein hat seinen eigenen Charakter, in Farbe, Oberfläche und Pflege (Symbolbild). Wir beraten Sie, welcher Stein zu Ihrem Raum passt. Wir arbeiten in Gießen, Wetzlar und Umgebung.
+Granit, Marmor oder Kalkstein? Jeder Naturstein hat seinen eigenen Charakter, in Farbe, Oberfläche und Pflege (Symbolbild). Wir beraten Sie, welcher Stein zu Ihrem Raum passt. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
 
-### 16:00 · TZ-007 Fugen erneuern
+### 12:00 · TZ-007 Fugen erneuern
 
 ![Fugen erneuern](../Tezgel/bilder/instagram-3x4/TZ-007.jpg)
 
@@ -174,9 +152,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/fugensa
 
 **Google**
 
-Alte Fugen? Wir machen sie neu. Verfärbte oder bröselige Fugen lassen ein Bad schnell alt aussehen. Oft reicht es, die Fugen zu erneuern, statt alles neu zu fliesen. Symbolbild. Wir schauen es uns vor Ort an. Wir arbeiten in Herborn, Aßlar und Umgebung.
+Alte Fugen? Wir machen sie neu. Verfärbte oder bröselige Fugen lassen ein Bad schnell alt aussehen. Oft reicht es, die Fugen zu erneuern, statt alles neu zu fliesen. Symbolbild. Wir schauen es uns vor Ort an. Wir arbeiten in Gießen, Wetzlar und Umgebung.
 
-### 19:00 · TZ-063 Zeit für eine neue Dusche
+### 16:00 · TZ-063 Zeit für eine neue Dusche
 
 ![Zeit für eine neue Dusche](../Tezgel/bilder/instagram-3x4/TZ-063.jpg)
 
@@ -198,11 +176,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/bad/barrierefre
 
 **Google**
 
-Zeit für eine neue Dusche? Wir bauen um, Sie duschen ohne Stufe. Wir arbeiten in Wetzlar, Gießen und Umgebung.
+Zeit für eine neue Dusche? Wir bauen um, Sie duschen ohne Stufe. Wir arbeiten in Herborn, Aßlar und Umgebung.
 
-## So 27.12.2026
-
-### 08:00 · TZ-002 Dusche ohne Stufe
+### 19:00 · TZ-002 Dusche ohne Stufe
 
 ![Dusche ohne Stufe](../Tezgel/bilder/instagram-3x4/TZ-002.jpg)
 
@@ -226,9 +202,11 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/bad/barrierefre
 
 **Google**
 
-Die Wanne soll raus? Dusche ohne Stufe. Sicher duschen ohne Stufe: Wir bauen Ihre Wanne zur bodengleichen Dusche um, mit Abdichtung nach DIN 18534 und rutschhemmenden Fliesen. Symbolbild. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
+Die Wanne soll raus? Dusche ohne Stufe. Sicher duschen ohne Stufe: Wir bauen Ihre Wanne zur bodengleichen Dusche um, mit Abdichtung nach DIN 18534 und rutschhemmenden Fliesen. Symbolbild. Wir arbeiten in Wetzlar, Gießen und Umgebung.
 
-### 12:00 · TZ-012 Küche
+## So 27.12.2026
+
+### 08:00 · TZ-012 Küche
 
 ![Küche](../Tezgel/bilder/instagram-3x4/TZ-012.jpg)
 
@@ -252,9 +230,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/kueche?
 
 **Google**
 
-Der Hingucker hinter der Arbeitsfläche. Eine geflieste Küchenwand ist pflegeleicht und setzt Akzente. Wir fliesen Boden und Wand in Ihrer Küche. Symbolbild. Wir arbeiten in Gießen, Wetzlar und Umgebung.
+Der Hingucker hinter der Arbeitsfläche. Eine geflieste Küchenwand ist pflegeleicht und setzt Akzente. Wir fliesen Boden und Wand in Ihrer Küche. Symbolbild. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
 
-### 16:00 · TZ-004 Wasser auf dem Balkon
+### 12:00 · TZ-004 Wasser auf dem Balkon
 
 ![Wasser auf dem Balkon](../Tezgel/bilder/instagram-3x4/TZ-004.jpg)
 
@@ -278,9 +256,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/balkon-terrasse
 
 **Google**
 
-Bleibt auf dem Balkon Wasser stehen? Stehendes Wasser auf dem Balkon ist ein Warnzeichen, denn es kann in den Untergrund eindringen. Wir erneuern Balkone mit Gefälle und Abdichtung oder mit Platten auf Stelzen, unter denen der Regen abläuft. Symbolbild. Wir arbeiten in Herborn, Aßlar und Umgebung.
+Bleibt auf dem Balkon Wasser stehen? Stehendes Wasser auf dem Balkon ist ein Warnzeichen, denn es kann in den Untergrund eindringen. Wir erneuern Balkone mit Gefälle und Abdichtung oder mit Platten auf Stelzen, unter denen der Regen abläuft. Symbolbild. Wir arbeiten in Gießen, Wetzlar und Umgebung.
 
-### 19:00 · TZ-060 Einsatzgebiet
+### 16:00 · TZ-060 Einsatzgebiet
 
 ![Einsatzgebiet](../Tezgel/bilder/instagram-3x4/TZ-060.jpg)
 
@@ -304,9 +282,7 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/kontakt?utm_sou
 
 Von Aßlar bis Gießen und Herborn. Wir fliesen in Wetzlar, Gießen, Herborn und den Orten rundherum.
 
-## Mo 28.12.2026
-
-### 08:00 · TZ-014 Neubau
+### 19:00 · TZ-014 Neubau
 
 ![Neubau](../Tezgel/bilder/instagram-3x4/TZ-014.jpg)
 
@@ -330,9 +306,11 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/neubau?
 
 **Google**
 
-Neubau? Wir fliesen das ganze Haus. Im Neubau fliesen wir Böden und Wände im ganzen Haus, vom Bad bis zur Treppe. Ein Ansprechpartner von der ersten Skizze bis zur Übergabe. Symbolbild. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
+Neubau? Wir fliesen das ganze Haus. Im Neubau fliesen wir Böden und Wände im ganzen Haus, vom Bad bis zur Treppe. Ein Ansprechpartner von der ersten Skizze bis zur Übergabe. Symbolbild. Wir arbeiten in Wetzlar, Gießen und Umgebung.
 
-### 12:00 · TZ-008 Gesprungene Fliese
+## Mo 28.12.2026
+
+### 08:00 · TZ-008 Gesprungene Fliese
 
 ![Gesprungene Fliese](../Tezgel/bilder/instagram-3x4/TZ-008.jpg)
 
@@ -356,9 +334,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesenreparatu
 
 **Google**
 
-Eine Fliese gesprungen? Wir reparieren. Einzelne Fliesen lassen sich oft austauschen, wenn passende Fliesen vorhanden sind. Symbolbild. Wir prüfen vor Ort, was möglich ist. Wir arbeiten in Gießen, Wetzlar und Umgebung.
+Eine Fliese gesprungen? Wir reparieren. Einzelne Fliesen lassen sich oft austauschen, wenn passende Fliesen vorhanden sind. Symbolbild. Wir prüfen vor Ort, was möglich ist. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
 
-### 16:00 · TZ-068 Bad unter der Dachschräge
+### 12:00 · TZ-068 Bad unter der Dachschräge
 
 ![Bad unter der Dachschräge](../Tezgel/bilder/instagram-3x4/TZ-068.jpg)
 
@@ -380,9 +358,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/bad/badsanierun
 
 **Google**
 
-Bad unter der Dachschräge, gut geplant. Auch unter einer Dachschräge lässt sich ein ruhiges Bad mit Dusche ohne Stufe oft gut planen (Symbolbild). Wir sehen uns Raumhöhe, Fenster und Abfluss bei Ihnen vor Ort an. Wir arbeiten in Herborn, Aßlar und Umgebung.
+Bad unter der Dachschräge, gut geplant. Auch unter einer Dachschräge lässt sich ein ruhiges Bad mit Dusche ohne Stufe oft gut planen (Symbolbild). Wir sehen uns Raumhöhe, Fenster und Abfluss bei Ihnen vor Ort an. Wir arbeiten in Gießen, Wetzlar und Umgebung.
 
-### 19:00 · TZ-095 Balkon im Winter planen
+### 16:00 · TZ-095 Balkon im Winter planen
 
 ![Balkon im Winter planen](../Tezgel/bilder/instagram-3x4/TZ-095.jpg)
 
@@ -404,11 +382,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/balkon-terrasse
 
 **Google**
 
-Im Winter planen, im Frühjahr genießen. Die ruhigen Wochen im Winter sind eine gute Zeit, die Balkonsanierung fürs Frühjahr zu planen (Symbolbild). Wir sehen uns Ihren Balkon an und beraten Sie zu Gefälle, Abdichtung oder Platten auf Stelzen. Wir arbeiten in Wetzlar, Gießen und Umgebung.
+Im Winter planen, im Frühjahr genießen. Die ruhigen Wochen im Winter sind eine gute Zeit, die Balkonsanierung fürs Frühjahr zu planen (Symbolbild). Wir sehen uns Ihren Balkon an und beraten Sie zu Gefälle, Abdichtung oder Platten auf Stelzen. Wir arbeiten in Herborn, Aßlar und Umgebung.
 
-## Di 29.12.2026
-
-### 08:00 · TZ-099 Was beim Termin vor Ort passiert
+### 19:00 · TZ-099 Was beim Termin vor Ort passiert
 
 ![Was beim Termin vor Ort passiert](../Tezgel/bilder/instagram-3x4/TZ-099.jpg)
 
@@ -430,9 +406,11 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/termin?utm_sour
 
 **Google**
 
-Was beim Termin vor Ort passiert. Beim Termin vor Ort messen wir aus, prüfen Boden und Wände und sprechen mit Ihnen über Fliesen und Fugenfarbe (Symbolbild). Danach bekommen Sie ein Angebot mit festem Preis. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
+Was beim Termin vor Ort passiert. Beim Termin vor Ort messen wir aus, prüfen Boden und Wände und sprechen mit Ihnen über Fliesen und Fugenfarbe (Symbolbild). Danach bekommen Sie ein Angebot mit festem Preis. Wir arbeiten in Wetzlar, Gießen und Umgebung.
 
-### 12:00 · TZ-010 Holzoptik
+## Di 29.12.2026
+
+### 08:00 · TZ-010 Holzoptik
 
 ![Holzoptik](../Tezgel/bilder/instagram-3x4/TZ-010.jpg)
 
@@ -456,9 +434,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/holzopt
 
 **Google**
 
-Sieht aus wie Holz, ist eine Fliese. Fliesen in Holzoptik sind pflegeleicht und passen gut zur Fußbodenheizung. Wir verlegen sie in verschiedenen Verlegemustern. Symbolbild. Wir arbeiten in Gießen, Wetzlar und Umgebung.
+Sieht aus wie Holz, ist eine Fliese. Fliesen in Holzoptik sind pflegeleicht und passen gut zur Fußbodenheizung. Wir verlegen sie in verschiedenen Verlegemustern. Symbolbild. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
 
-### 16:00 · TZ-101 Silikonfuge erneuern
+### 12:00 · TZ-101 Silikonfuge erneuern
 
 ![Silikonfuge erneuern](../Tezgel/bilder/instagram-3x4/TZ-101.jpg)
 
@@ -480,9 +458,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/fugensa
 
 **Google**
 
-Silikonfuge: frisch statt fleckig. Silikonfugen an Wanne und Dusche werden mit der Zeit dunkel oder lösen sich. Wir entfernen das alte Silikon gründlich und ziehen die Fuge sauber neu (Symbolbild). Wir arbeiten in Herborn, Aßlar und Umgebung.
+Silikonfuge: frisch statt fleckig. Silikonfugen an Wanne und Dusche werden mit der Zeit dunkel oder lösen sich. Wir entfernen das alte Silikon gründlich und ziehen die Fuge sauber neu (Symbolbild). Wir arbeiten in Gießen, Wetzlar und Umgebung.
 
-### 19:00 · TZ-075 Vorher/Nachher als Symbolbild
+### 16:00 · TZ-075 Vorher/Nachher als Symbolbild
 
 ![Vorher/Nachher als Symbolbild](../Tezgel/bilder/instagram-3x4/TZ-075.jpg)
 
@@ -504,11 +482,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/bad/badsanierun
 
 **Google**
 
-Gleicher Raum, keine Stufe mehr. Symbolbild: So kann aus einer Duschwanne mit hoher Stufe eine ebene Dusche werden. Echte Beispiele unserer Arbeit finden Sie auf tezgel.de. Wir arbeiten in Wetzlar, Gießen und Umgebung.
+Gleicher Raum, keine Stufe mehr. Symbolbild: So kann aus einer Duschwanne mit hoher Stufe eine ebene Dusche werden. Echte Beispiele unserer Arbeit finden Sie auf tezgel.de. Wir arbeiten in Herborn, Aßlar und Umgebung.
 
-## Mi 30.12.2026
-
-### 08:00 · TZ-003 Große Fliesen
+### 19:00 · TZ-003 Große Fliesen
 
 ![Große Fliesen](../Tezgel/bilder/instagram-3x4/TZ-003.jpg)
 
@@ -532,9 +508,11 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/grossfo
 
 **Google**
 
-Große Fliesen. Wenige Fugen. Ruhige Flächen. Seit 2014 ist das Verlegen großer Fliesen unser Schwerpunkt. Mit Vakuum-Hebern und Nivelliersystem liegen auch sehr große Formate millimetergenau. Symbolbild. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
+Große Fliesen. Wenige Fugen. Ruhige Flächen. Seit 2014 ist das Verlegen großer Fliesen unser Schwerpunkt. Mit Vakuum-Hebern und Nivelliersystem liegen auch sehr große Formate millimetergenau. Symbolbild. Wir arbeiten in Wetzlar, Gießen und Umgebung.
 
-### 12:00 · TZ-045 Treppe innen
+## Mi 30.12.2026
+
+### 08:00 · TZ-045 Treppe innen
 
 ![Treppe innen](../Tezgel/bilder/instagram-3x4/TZ-045.jpg)
 
@@ -556,9 +534,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/treppen/innentr
 
 **Google**
 
-Treppe innen, Stufe für Stufe präzise. Wir fliesen Treppen innen, außen und im Treppenhaus. Symbolbild. Wir arbeiten in Gießen, Wetzlar und Umgebung.
+Treppe innen, Stufe für Stufe präzise. Wir fliesen Treppen innen, außen und im Treppenhaus. Symbolbild. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
 
-### 16:00 · TZ-072 Dusche ohne Stufe im Altbau
+### 12:00 · TZ-072 Dusche ohne Stufe im Altbau
 
 ![Dusche ohne Stufe im Altbau](../Tezgel/bilder/instagram-3x4/TZ-072.jpg)
 
@@ -580,9 +558,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/bad/barrierefre
 
 **Google**
 
-Dusche ohne Stufe, auch im Altbau? Symbolbild: So kann eine Dusche ohne Stufe in einem Altbau-Bad aussehen. Ob das bei Ihnen geht, hängt vor allem von Abfluss und Bodenaufbau ab. Wir prüfen es beim kostenfreien Termin vor Ort. Wir arbeiten in Herborn, Aßlar und Umgebung.
+Dusche ohne Stufe, auch im Altbau? Symbolbild: So kann eine Dusche ohne Stufe in einem Altbau-Bad aussehen. Ob das bei Ihnen geht, hängt vor allem von Abfluss und Bodenaufbau ab. Wir prüfen es beim kostenfreien Termin vor Ort. Wir arbeiten in Gießen, Wetzlar und Umgebung.
 
-### 19:00 · TZ-076 Cover: Dusche ohne Stufe im Detail
+### 16:00 · TZ-076 Cover: Dusche ohne Stufe im Detail
 
 ![Cover: Dusche ohne Stufe im Detail](../Tezgel/bilder/instagram-3x4/TZ-076.jpg)
 
@@ -604,11 +582,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/bad/barrierefre
 
 **Google**
 
-Dusche ohne Stufe: Darauf kommt es an. Bündige Rinne, sauberes Gefälle, Abdichtung bis in die Ecken und Fugen in einer Linie: Darauf achten wir bei der Dusche ohne Stufe (Symbolbilder). Wir arbeiten in Wetzlar, Gießen und Umgebung.
+Dusche ohne Stufe: Darauf kommt es an. Bündige Rinne, sauberes Gefälle, Abdichtung bis in die Ecken und Fugen in einer Linie: Darauf achten wir bei der Dusche ohne Stufe (Symbolbilder). Wir arbeiten in Herborn, Aßlar und Umgebung.
 
-## Do 31.12.2026
-
-### 08:00 · TZ-057 WhatsApp
+### 19:00 · TZ-057 WhatsApp
 
 ![WhatsApp](../Tezgel/bilder/instagram-3x4/TZ-057.jpg)
 
@@ -630,9 +606,11 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/kontakt?utm_sou
 
 **Google**
 
-Fragen? Einfach per WhatsApp. Haben Sie Fragen zu Ihrem Bad, Boden oder Balkon? Schreiben Sie uns, die Nummer steht auf unserer Website. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
+Fragen? Einfach per WhatsApp. Haben Sie Fragen zu Ihrem Bad, Boden oder Balkon? Schreiben Sie uns, die Nummer steht auf unserer Website. Wir arbeiten in Wetzlar, Gießen und Umgebung.
 
-### 12:00 · TZ-005 Platten auf Stelzen
+## Do 31.12.2026
+
+### 08:00 · TZ-005 Platten auf Stelzen
 
 ![Platten auf Stelzen](../Tezgel/bilder/instagram-3x4/TZ-005.jpg)
 
@@ -656,9 +634,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/balkon-terrasse
 
 **Google**
 
-Platten auf Stelzen: Regen läuft unten ab. Bei Stelzlagern liegen die Terrassenplatten auf höhenverstellbaren Füßen. Das Regenwasser läuft darunter ab, die Fläche bleibt eben. Wir beraten Sie, ob das für Ihren Balkon passt. Symbolbild. Wir arbeiten in Gießen, Wetzlar und Umgebung.
+Platten auf Stelzen: Regen läuft unten ab. Bei Stelzlagern liegen die Terrassenplatten auf höhenverstellbaren Füßen. Das Regenwasser läuft darunter ab, die Fläche bleibt eben. Wir beraten Sie, ob das für Ihren Balkon passt. Symbolbild. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
 
-### 16:00 · TZ-013 Naturstein
+### 12:00 · TZ-013 Naturstein
 
 ![Naturstein](../Tezgel/bilder/instagram-3x4/TZ-013.jpg)
 
@@ -682,9 +660,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/naturstein?utm_
 
 **Google**
 
-Naturstein, präzise verlegt. Granit, Marmor und Kalkstein brauchen Erfahrung beim Verlegen. Wir arbeiten mit Naturstein an Treppen, Böden und Wänden. Symbolbild. Wir arbeiten in Herborn, Aßlar und Umgebung.
+Naturstein, präzise verlegt. Granit, Marmor und Kalkstein brauchen Erfahrung beim Verlegen. Wir arbeiten mit Naturstein an Treppen, Böden und Wänden. Symbolbild. Wir arbeiten in Gießen, Wetzlar und Umgebung.
 
-### 19:00 · TZ-015 Abdichtung nach DIN 18534
+### 16:00 · TZ-015 Abdichtung nach DIN 18534
 
 ![Abdichtung nach DIN 18534](../Tezgel/bilder/instagram-3x4/TZ-015.jpg)
 
@@ -708,7 +686,33 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/untergrund-abdi
 
 **Google**
 
-Was unter der Fliese passiert, zählt. Seit 2019 ist bei uns die Abdichtung nach DIN 18534 Standard: Dichtband in den Ecken, Manschetten an den Rohren, eine lückenlose Schicht. So schützen wir Wand und Boden vor eindringendem Wasser. Symbolbild. Wir arbeiten in Wetzlar, Gießen und Umgebung.
+Was unter der Fliese passiert, zählt. Seit 2019 ist bei uns die Abdichtung nach DIN 18534 Standard: Dichtband in den Ecken, Manschetten an den Rohren, eine lückenlose Schicht. So schützen wir Wand und Boden vor eindringendem Wasser. Symbolbild. Wir arbeiten in Herborn, Aßlar und Umgebung.
+
+### 19:00 · TZ-016 Staubschutz
+
+![Staubschutz](../Tezgel/bilder/instagram-3x4/TZ-016.jpg)
+
+**Instagram**
+
+Saubere Baustelle, auch in bewohnten Räumen
+
+Wir arbeiten mit Staubschutzwänden und Luftreinigern, damit Ihr Zuhause bewohnbar bleibt. Am Ende übergeben wir die Räume sauber gefegt und gehen alles gemeinsam durch. Symbolbild.
+
+Termin vor Ort, kostenfrei: Link in Bio.
+
+#badsanierung #duscheohnestufe #bodengleichedusche #walkindusche #badezimmer #aßlar #wetzlar #lahndill #mittelhessen #gießen
+
+**Facebook**
+
+Saubere Baustelle, auch in bewohnten Räumen
+
+Wir arbeiten mit Staubschutzwänden und Luftreinigern, damit Ihr Zuhause bewohnbar bleibt. Am Ende übergeben wir die Räume sauber gefegt und gehen alles gemeinsam durch. Symbolbild.
+
+Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/renovierung?utm_source=facebook&utm_medium=social&utm_campaign=tz-016
+
+**Google**
+
+Saubere Baustelle, auch in bewohnten Räumen. Wir arbeiten mit Staubschutzwänden und Luftreinigern, damit Ihr Zuhause bewohnbar bleibt. Am Ende übergeben wir die Räume sauber gefegt und gehen alles gemeinsam durch. Symbolbild. Wir arbeiten in Wetzlar, Gießen und Umgebung.
 
 ## Fr 01.01.2027
 
@@ -782,35 +786,7 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/grossfo
 
 Guter Vorsatz: weniger Fugen schrubben. Große Fliesen haben weniger Fugen, also gibt es auch weniger zu putzen. Wir beraten Sie zu Formaten und Fugenfarben für Ihr neues Bad. Wir arbeiten in Herborn, Aßlar und Umgebung.
 
-### 19:00 · TZ-016 Staubschutz
-
-![Staubschutz](../Tezgel/bilder/instagram-3x4/TZ-016.jpg)
-
-**Instagram**
-
-Saubere Baustelle, auch in bewohnten Räumen
-
-Wir arbeiten mit Staubschutzwänden und Luftreinigern, damit Ihr Zuhause bewohnbar bleibt. Am Ende übergeben wir die Räume sauber gefegt und gehen alles gemeinsam durch. Symbolbild.
-
-Termin vor Ort, kostenfrei: Link in Bio.
-
-#badsanierung #duscheohnestufe #bodengleichedusche #walkindusche #badezimmer #aßlar #wetzlar #lahndill #mittelhessen #gießen
-
-**Facebook**
-
-Saubere Baustelle, auch in bewohnten Räumen
-
-Wir arbeiten mit Staubschutzwänden und Luftreinigern, damit Ihr Zuhause bewohnbar bleibt. Am Ende übergeben wir die Räume sauber gefegt und gehen alles gemeinsam durch. Symbolbild.
-
-Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/renovierung?utm_source=facebook&utm_medium=social&utm_campaign=tz-016
-
-**Google**
-
-Saubere Baustelle, auch in bewohnten Räumen. Wir arbeiten mit Staubschutzwänden und Luftreinigern, damit Ihr Zuhause bewohnbar bleibt. Am Ende übergeben wir die Räume sauber gefegt und gehen alles gemeinsam durch. Symbolbild. Wir arbeiten in Wetzlar, Gießen und Umgebung.
-
-## Sa 02.01.2027
-
-### 08:00 · TZ-009 Außentreppe
+### 19:00 · TZ-009 Außentreppe
 
 ![Außentreppe](../Tezgel/bilder/instagram-3x4/TZ-009.jpg)
 
@@ -834,9 +810,11 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/treppen/aussent
 
 **Google**
 
-Die Treppe vor dem Haus, wieder sicher. Wir fliesen Außentreppen mit frostfesten, rutschhemmenden Platten und sauberen Kanten. Symbolbild. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
+Die Treppe vor dem Haus, wieder sicher. Wir fliesen Außentreppen mit frostfesten, rutschhemmenden Platten und sauberen Kanten. Symbolbild. Wir arbeiten in Wetzlar, Gießen und Umgebung.
 
-### 12:00 · TZ-042 Großes Bad
+## Sa 02.01.2027
+
+### 08:00 · TZ-042 Großes Bad
 
 ![Großes Bad](../Tezgel/bilder/instagram-3x4/TZ-042.jpg)
 
@@ -858,9 +836,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/bad/badsanierun
 
 **Google**
 
-Großes Bad, ruhige Flächen. Wenige Fugen bringen viel Ruhe ins Bad. Symbolbild. Wir arbeiten in Gießen, Wetzlar und Umgebung.
+Großes Bad, ruhige Flächen. Wenige Fugen bringen viel Ruhe ins Bad. Symbolbild. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
 
-### 16:00 · TZ-046 Treppenhaus
+### 12:00 · TZ-046 Treppenhaus
 
 ![Treppenhaus](../Tezgel/bilder/instagram-3x4/TZ-046.jpg)
 
@@ -882,9 +860,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/treppen/treppen
 
 **Google**
 
-Treppenhaus? Robust und pflegeleicht. Im Treppenhaus braucht es Fliesen, die viel aushalten. Symbolbild. Wir arbeiten in Herborn, Aßlar und Umgebung.
+Treppenhaus? Robust und pflegeleicht. Im Treppenhaus braucht es Fliesen, die viel aushalten. Symbolbild. Wir arbeiten in Gießen, Wetzlar und Umgebung.
 
-### 19:00 · TZ-019 Fliesenberatung
+### 16:00 · TZ-019 Fliesenberatung
 
 ![Fliesenberatung](../Tezgel/bilder/instagram-3x4/TZ-019.jpg)
 
@@ -908,11 +886,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/beratung?utm_so
 
 **Google**
 
-Fliesen in Ruhe aussuchen. Möchten Sie vorher in Ruhe über Fliesen sprechen? Fliesenberatung in Wetzlar und Gießen nach Terminvereinbarung. Symbolbild. Wir arbeiten in Wetzlar, Gießen und Umgebung.
+Fliesen in Ruhe aussuchen. Möchten Sie vorher in Ruhe über Fliesen sprechen? Fliesenberatung in Wetzlar und Gießen nach Terminvereinbarung. Symbolbild. Wir arbeiten in Herborn, Aßlar und Umgebung.
 
-## So 03.01.2027
-
-### 08:00 · TZ-047 Flur und Diele
+### 19:00 · TZ-047 Flur und Diele
 
 ![Flur und Diele](../Tezgel/bilder/instagram-3x4/TZ-047.jpg)
 
@@ -934,9 +910,11 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/flur-di
 
 **Google**
 
-Flur und Diele: robust für jeden Tag. Wir verlegen Fliesen für Räume, die viel abbekommen. Symbolbild. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
+Flur und Diele: robust für jeden Tag. Wir verlegen Fliesen für Räume, die viel abbekommen. Symbolbild. Wir arbeiten in Wetzlar, Gießen und Umgebung.
 
-### 12:00 · TZ-043 Nischen statt Regal
+## So 03.01.2027
+
+### 08:00 · TZ-043 Nischen statt Regal
 
 ![Nischen statt Regal](../Tezgel/bilder/instagram-3x4/TZ-043.jpg)
 
@@ -958,9 +936,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/bad/badsanierun
 
 **Google**
 
-Nischen statt Regal. Ablagen setzen wir direkt in die Wand, sauber eingefliest. Symbolbild. Wir arbeiten in Gießen, Wetzlar und Umgebung.
+Nischen statt Regal. Ablagen setzen wir direkt in die Wand, sauber eingefliest. Symbolbild. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
 
-### 16:00 · TZ-048 Verlegemuster
+### 12:00 · TZ-048 Verlegemuster
 
 ![Verlegemuster](../Tezgel/bilder/instagram-3x4/TZ-048.jpg)
 
@@ -982,9 +960,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/verlege
 
 **Google**
 
-Welches Verlegemuster passt? Wir beraten Sie, was zu Ihrem Raum passt. Symbolbild. Wir arbeiten in Herborn, Aßlar und Umgebung.
+Welches Verlegemuster passt? Wir beraten Sie, was zu Ihrem Raum passt. Symbolbild. Wir arbeiten in Gießen, Wetzlar und Umgebung.
 
-### 19:00 · TZ-052 Terrassenplatten aus Keramik
+### 16:00 · TZ-052 Terrassenplatten aus Keramik
 
 ![Terrassenplatten aus Keramik](../Tezgel/bilder/instagram-3x4/TZ-052.jpg)
 
@@ -1006,11 +984,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/balkon-terrasse
 
 **Google**
 
-Terrassenplatten aus Keramik. Wir verlegen frostfeste Platten für draußen. Symbolbild. Wir arbeiten in Wetzlar, Gießen und Umgebung.
+Terrassenplatten aus Keramik. Wir verlegen frostfeste Platten für draußen. Symbolbild. Wir arbeiten in Herborn, Aßlar und Umgebung.
 
-## Mo 04.01.2027
-
-### 08:00 · TZ-053 Marmor und Kalkstein
+### 19:00 · TZ-053 Marmor und Kalkstein
 
 ![Marmor und Kalkstein](../Tezgel/bilder/instagram-3x4/TZ-053.jpg)
 
@@ -1032,9 +1008,11 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/naturstein/marm
 
 **Google**
 
-Marmor und Kalkstein, mit Gefühl verlegt. Naturstein braucht Erfahrung. Symbolbild. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
+Marmor und Kalkstein, mit Gefühl verlegt. Naturstein braucht Erfahrung. Symbolbild. Wir arbeiten in Wetzlar, Gießen und Umgebung.
 
-### 12:00 · TZ-054 Erst messen, dann fliesen
+## Mo 04.01.2027
+
+### 08:00 · TZ-054 Erst messen, dann fliesen
 
 ![Erst messen, dann fliesen](../Tezgel/bilder/instagram-3x4/TZ-054.jpg)
 
@@ -1056,9 +1034,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/untergrund-abdi
 
 **Google**
 
-Erst messen, dann fliesen. Die Restfeuchte im Estrich messen wir direkt bei Ihnen. Symbolbild. Wir arbeiten in Gießen, Wetzlar und Umgebung.
+Erst messen, dann fliesen. Die Restfeuchte im Estrich messen wir direkt bei Ihnen. Symbolbild. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
 
-### 16:00 · TZ-051 Fliesen auf Fliesen
+### 12:00 · TZ-051 Fliesen auf Fliesen
 
 ![Fliesen auf Fliesen](../Tezgel/bilder/instagram-3x4/TZ-051.jpg)
 
@@ -1080,9 +1058,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/untergrund-abdi
 
 **Google**
 
-Fliesen auf Fliesen: geht das? Manchmal geht das, manchmal nicht. Wir prüfen den Untergrund vor Ort. Symbolbild. Wir arbeiten in Herborn, Aßlar und Umgebung.
+Fliesen auf Fliesen: geht das? Manchmal geht das, manchmal nicht. Wir prüfen den Untergrund vor Ort. Symbolbild. Wir arbeiten in Gießen, Wetzlar und Umgebung.
 
-### 19:00 · TZ-061 Große Formate
+### 16:00 · TZ-061 Große Formate
 
 ![Große Formate](../Tezgel/bilder/instagram-3x4/TZ-061.jpg)
 
@@ -1104,11 +1082,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/grossfo
 
 **Google**
 
-Große Formate, sicher bewegt. Wir arbeiten mit Vakuum-Hebern und Nivelliersystem für millimetergenaue Flächen. Symbolbild. Wir arbeiten in Wetzlar, Gießen und Umgebung.
+Große Formate, sicher bewegt. Wir arbeiten mit Vakuum-Hebern und Nivelliersystem für millimetergenaue Flächen. Symbolbild. Wir arbeiten in Herborn, Aßlar und Umgebung.
 
-## Di 05.01.2027
-
-### 08:00 · TZ-062 Wenn alles im Lot ist
+### 19:00 · TZ-062 Wenn alles im Lot ist
 
 ![Wenn alles im Lot ist](../Tezgel/bilder/instagram-3x4/TZ-062.jpg)
 
@@ -1130,9 +1106,11 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/verlege
 
 **Google**
 
-Wenn alles im Lot ist. Präzision macht uns glücklich. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
+Wenn alles im Lot ist. Präzision macht uns glücklich. Wir arbeiten in Wetzlar, Gießen und Umgebung.
 
-### 12:00 · TZ-056 Fliesen-Konfigurator
+## Di 05.01.2027
+
+### 08:00 · TZ-056 Fliesen-Konfigurator
 
 ![Fliesen-Konfigurator](../Tezgel/bilder/instagram-3x4/TZ-056.jpg)
 
@@ -1154,9 +1132,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/konfigu
 
 **Google**
 
-Fliesen online zusammenstellen. Stellen Sie Ihre Fliesen im Fliesen-Konfigurator auf tezgel.de zusammen. Wir arbeiten in Gießen, Wetzlar und Umgebung.
+Fliesen online zusammenstellen. Stellen Sie Ihre Fliesen im Fliesen-Konfigurator auf tezgel.de zusammen. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
 
-### 16:00 · TZ-069 Bis unter die Decke gefliest
+### 12:00 · TZ-069 Bis unter die Decke gefliest
 
 ![Bis unter die Decke gefliest](../Tezgel/bilder/instagram-3x4/TZ-069.jpg)
 
@@ -1178,9 +1156,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/bad/fliesen?utm
 
 **Google**
 
-Bis unter die Decke gefliest. Raumhohe Wandfliesen in großem Format lassen ein Bad ruhiger und höher wirken (Symbolbild). Wir planen das Fugenbild vorher, damit oben und unten saubere Abschlüsse entstehen. Wir arbeiten in Herborn, Aßlar und Umgebung.
+Bis unter die Decke gefliest. Raumhohe Wandfliesen in großem Format lassen ein Bad ruhiger und höher wirken (Symbolbild). Wir planen das Fugenbild vorher, damit oben und unten saubere Abschlüsse entstehen. Wir arbeiten in Gießen, Wetzlar und Umgebung.
 
-### 19:00 · TZ-082 Die Stufenkante
+### 16:00 · TZ-082 Die Stufenkante
 
 ![Die Stufenkante](../Tezgel/bilder/instagram-3x4/TZ-082.jpg)
 
@@ -1202,11 +1180,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/treppen/innentr
 
 **Google**
 
-Auf die Kante kommt es an. An der Stufenkante sieht man, wie genau gearbeitet wurde (Symbolbild). Wir schneiden Tritt- und Setzstufen passgenau und richten die Fugen aufeinander aus. Wir arbeiten in Wetzlar, Gießen und Umgebung.
+Auf die Kante kommt es an. An der Stufenkante sieht man, wie genau gearbeitet wurde (Symbolbild). Wir schneiden Tritt- und Setzstufen passgenau und richten die Fugen aufeinander aus. Wir arbeiten in Herborn, Aßlar und Umgebung.
 
-## Mi 06.01.2027
-
-### 08:00 · TZ-083 Naturstein als Unikat
+### 19:00 · TZ-083 Naturstein als Unikat
 
 ![Naturstein als Unikat](../Tezgel/bilder/instagram-3x4/TZ-083.jpg)
 
@@ -1228,9 +1204,11 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/naturstein?utm_
 
 **Google**
 
-Jede Natursteinplatte ist ein Unikat. Farbe und Maserung ändern sich bei Naturstein von Platte zu Platte (Symbolbild). Beim Verlegen achten wir darauf, dass die Platten stimmig zueinander passen. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
+Jede Natursteinplatte ist ein Unikat. Farbe und Maserung ändern sich bei Naturstein von Platte zu Platte (Symbolbild). Beim Verlegen achten wir darauf, dass die Platten stimmig zueinander passen. Wir arbeiten in Wetzlar, Gießen und Umgebung.
 
-### 12:00 · TZ-084 Großformat an der Wand
+## Mi 06.01.2027
+
+### 08:00 · TZ-084 Großformat an der Wand
 
 ![Großformat an der Wand](../Tezgel/bilder/instagram-3x4/TZ-084.jpg)
 
@@ -1252,9 +1230,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/grossfo
 
 **Google**
 
-Große Platten, auch an der Wand. Großformatige Fliesen machen auch Wohnzimmer- und Flurwände zu einer ruhigen Fläche (Symbolbild). Mit Vakuum-Hebern bringen wir auch sehr große Formate sauber an die Wand. Wir arbeiten in Gießen, Wetzlar und Umgebung.
+Große Platten, auch an der Wand. Großformatige Fliesen machen auch Wohnzimmer- und Flurwände zu einer ruhigen Fläche (Symbolbild). Mit Vakuum-Hebern bringen wir auch sehr große Formate sauber an die Wand. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
 
-### 16:00 · TZ-070 Mosaik als Akzent
+### 12:00 · TZ-070 Mosaik als Akzent
 
 ![Mosaik als Akzent](../Tezgel/bilder/instagram-3x4/TZ-070.jpg)
 
@@ -1276,9 +1254,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/bad/fliesen?utm
 
 **Google**
 
-Mosaik als ruhiger Akzent. Eine Wand mit Mosaik setzt einen Akzent, die großen Fliesen drumherum halten das Bad ruhig (Symbolbild). Wir verlegen Mosaik mit gleichmäßigen, feinen Fugen. Wir arbeiten in Herborn, Aßlar und Umgebung.
+Mosaik als ruhiger Akzent. Eine Wand mit Mosaik setzt einen Akzent, die großen Fliesen drumherum halten das Bad ruhig (Symbolbild). Wir verlegen Mosaik mit gleichmäßigen, feinen Fugen. Wir arbeiten in Gießen, Wetzlar und Umgebung.
 
-### 19:00 · TZ-085 Sockel aus derselben Fliese
+### 16:00 · TZ-085 Sockel aus derselben Fliese
 
 ![Sockel aus derselben Fliese](../Tezgel/bilder/instagram-3x4/TZ-085.jpg)
 
@@ -1300,11 +1278,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen?utm_sou
 
 **Google**
 
-Sockel aus derselben Fliese. Sockelleisten aus derselben Fliese wie der Boden lassen Farbe und Fugen genau zusammenpassen (Symbolbild). Ein kleines Detail, das den ganzen Raum ruhiger macht. Wir arbeiten in Wetzlar, Gießen und Umgebung.
+Sockel aus derselben Fliese. Sockelleisten aus derselben Fliese wie der Boden lassen Farbe und Fugen genau zusammenpassen (Symbolbild). Ein kleines Detail, das den ganzen Raum ruhiger macht. Wir arbeiten in Herborn, Aßlar und Umgebung.
 
-## Do 07.01.2027
-
-### 08:00 · TZ-088 Cover: So liegen große Fliesen eben
+### 19:00 · TZ-088 Cover: So liegen große Fliesen eben
 
 ![Cover: So liegen große Fliesen eben](../Tezgel/bilder/instagram-3x4/TZ-088.jpg)
 
@@ -1326,9 +1302,11 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/grossfo
 
 **Google**
 
-So liegen große Fliesen eben. Damit große Fliesen eben liegen, achten wir auf Untergrund, Entkopplung, Fugenbild und Nivelliersystem (Symbolbilder). Beim kostenfreien Termin vor Ort zeigen wir Ihnen, was Ihr Boden braucht. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
+So liegen große Fliesen eben. Damit große Fliesen eben liegen, achten wir auf Untergrund, Entkopplung, Fugenbild und Nivelliersystem (Symbolbilder). Beim kostenfreien Termin vor Ort zeigen wir Ihnen, was Ihr Boden braucht. Wir arbeiten in Wetzlar, Gießen und Umgebung.
 
-### 12:00 · TZ-094 Drinnen und draußen, ein Boden
+## Do 07.01.2027
+
+### 08:00 · TZ-094 Drinnen und draußen, ein Boden
 
 ![Drinnen und draußen, ein Boden](../Tezgel/bilder/instagram-3x4/TZ-094.jpg)
 
@@ -1350,9 +1328,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/balkon-terrasse
 
 **Google**
 
-Drinnen und draußen, ein Boden. Passende Fliesen innen und Terrassenplatten außen verbinden Wohnraum und Terrasse zu einer Fläche (Symbolbild). Wir beraten Sie, welche frostfesten Platten und welcher Übergang zu Ihrem Haus passen. Wir arbeiten in Gießen, Wetzlar und Umgebung.
+Drinnen und draußen, ein Boden. Passende Fliesen innen und Terrassenplatten außen verbinden Wohnraum und Terrasse zu einer Fläche (Symbolbild). Wir beraten Sie, welche frostfesten Platten und welcher Übergang zu Ihrem Haus passen. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
 
-### 16:00 · TZ-071 Die Wanne bleibt
+### 12:00 · TZ-071 Die Wanne bleibt
 
 ![Die Wanne bleibt](../Tezgel/bilder/instagram-3x4/TZ-071.jpg)
 
@@ -1374,9 +1352,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/bad/badsanierun
 
 **Google**
 
-Die Wanne bleibt? Sauber eingefliest. Nicht jeder möchte auf die Badewanne verzichten. Wir fliesen die Wannenverkleidung passend zum Bad, mit sauber gearbeiteten Kanten (Symbolbild). Wir arbeiten in Herborn, Aßlar und Umgebung.
+Die Wanne bleibt? Sauber eingefliest. Nicht jeder möchte auf die Badewanne verzichten. Wir fliesen die Wannenverkleidung passend zum Bad, mit sauber gearbeiteten Kanten (Symbolbild). Wir arbeiten in Gießen, Wetzlar und Umgebung.
 
-### 19:00 · TZ-086 Ohne Schwelle durch die Räume
+### 16:00 · TZ-086 Ohne Schwelle durch die Räume
 
 ![Ohne Schwelle durch die Räume](../Tezgel/bilder/instagram-3x4/TZ-086.jpg)
 
@@ -1398,11 +1376,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen?utm_sou
 
 **Google**
 
-Von Raum zu Raum ohne Schwelle. Laufen die Fliesen ohne Schwelle durch mehrere Räume, wirkt die Wohnung größer und ruhiger (Symbolbild). Wir planen das Fugenbild über alle Räume hinweg. Wir arbeiten in Wetzlar, Gießen und Umgebung.
+Von Raum zu Raum ohne Schwelle. Laufen die Fliesen ohne Schwelle durch mehrere Räume, wirkt die Wohnung größer und ruhiger (Symbolbild). Wir planen das Fugenbild über alle Räume hinweg. Wir arbeiten in Herborn, Aßlar und Umgebung.
 
-## Fr 08.01.2027
-
-### 08:00 · TZ-098 Übergabe
+### 19:00 · TZ-098 Übergabe
 
 ![Übergabe](../Tezgel/bilder/instagram-3x4/TZ-098.jpg)
 
@@ -1424,9 +1400,11 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/abnahme
 
 **Google**
 
-Übergabe: Wir gehen alles gemeinsam durch. Zum Schluss übergeben wir die Räume sauber gefegt und gehen alles gemeinsam mit Ihnen durch (Symbolbild). So bleibt Zeit für Ihre Fragen, bevor wir uns verabschieden. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
+Übergabe: Wir gehen alles gemeinsam durch. Zum Schluss übergeben wir die Räume sauber gefegt und gehen alles gemeinsam mit Ihnen durch (Symbolbild). So bleibt Zeit für Ihre Fragen, bevor wir uns verabschieden. Wir arbeiten in Wetzlar, Gießen und Umgebung.
 
-### 12:00 · TZ-096 Frostfest und rutschhemmend
+## Fr 08.01.2027
+
+### 08:00 · TZ-096 Frostfest und rutschhemmend
 
 ![Frostfest und rutschhemmend](../Tezgel/bilder/instagram-3x4/TZ-096.jpg)
 
@@ -1448,9 +1426,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/balkon-terrasse
 
 **Google**
 
-Draußen zählt: frostfest und rutschhemmend. Für Balkon, Terrasse und Außentreppe verlegen wir frostfeste, rutschhemmende Platten (Symbolbild). Welche Platte zu Ihrer Fläche passt, klären wir gemeinsam mit Ihnen. Wir arbeiten in Gießen, Wetzlar und Umgebung.
+Draußen zählt: frostfest und rutschhemmend. Für Balkon, Terrasse und Außentreppe verlegen wir frostfeste, rutschhemmende Platten (Symbolbild). Welche Platte zu Ihrer Fläche passt, klären wir gemeinsam mit Ihnen. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
 
-### 16:00 · TZ-073 Keine Stolperkante
+### 12:00 · TZ-073 Keine Stolperkante
 
 ![Keine Stolperkante](../Tezgel/bilder/instagram-3x4/TZ-073.jpg)
 
@@ -1472,9 +1450,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/bad/barrierefre
 
 **Google**
 
-Keine Kante, über die man stolpert. Ohne Duschwanne gibt es keine Kante mehr, über die man steigen muss (Symbolbild). Mit anerkanntem Pflegegrad kann die Pflegekasse den Umbau bezuschussen, mehr dazu auf tezgel.de/foerderung. Wir arbeiten in Herborn, Aßlar und Umgebung.
+Keine Kante, über die man stolpert. Ohne Duschwanne gibt es keine Kante mehr, über die man steigen muss (Symbolbild). Mit anerkanntem Pflegegrad kann die Pflegekasse den Umbau bezuschussen, mehr dazu auf tezgel.de/foerderung. Wir arbeiten in Gießen, Wetzlar und Umgebung.
 
-### 19:00 · TZ-100 Ausschnitt ums Rohr
+### 16:00 · TZ-100 Ausschnitt ums Rohr
 
 ![Ausschnitt ums Rohr](../Tezgel/bilder/instagram-3x4/TZ-100.jpg)
 
@@ -1496,11 +1474,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/verlege
 
 **Google**
 
-Sauber ausgeschnitten, auch ums Rohr. Ausschnitte für Rohre und Armaturen setzen wir genau, damit die Abdeckung später sauber aufliegt (Symbolbild). Darunter sitzt die Dichtmanschette, die das Wasser von der Wand fernhält. Wir arbeiten in Wetzlar, Gießen und Umgebung.
+Sauber ausgeschnitten, auch ums Rohr. Ausschnitte für Rohre und Armaturen setzen wir genau, damit die Abdeckung später sauber aufliegt (Symbolbild). Darunter sitzt die Dichtmanschette, die das Wasser von der Wand fernhält. Wir arbeiten in Herborn, Aßlar und Umgebung.
 
-## Sa 09.01.2027
-
-### 08:00 · TZ-107 Feinsteinzeug kurz erklärt
+### 19:00 · TZ-107 Feinsteinzeug kurz erklärt
 
 ![Feinsteinzeug kurz erklärt](../Tezgel/bilder/instagram-3x4/TZ-107.jpg)
 
@@ -1522,9 +1498,11 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/fliesen
 
 **Google**
 
-Feinsteinzeug: dicht, hart, pflegeleicht. Feinsteinzeug ist sehr dicht gebrannt und nimmt kaum Wasser auf, deshalb passt es in Bad, Küche und Wohnraum (Symbolbild). Wir beraten Sie, welche Fliese zu Ihrem Raum passt. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
+Feinsteinzeug: dicht, hart, pflegeleicht. Feinsteinzeug ist sehr dicht gebrannt und nimmt kaum Wasser auf, deshalb passt es in Bad, Küche und Wohnraum (Symbolbild). Wir beraten Sie, welche Fliese zu Ihrem Raum passt. Wir arbeiten in Wetzlar, Gießen und Umgebung.
 
-### 12:00 · TZ-097 Saubere Balkonkante
+## Sa 09.01.2027
+
+### 08:00 · TZ-097 Saubere Balkonkante
 
 ![Saubere Balkonkante](../Tezgel/bilder/instagram-3x4/TZ-097.jpg)
 
@@ -1546,9 +1524,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/balkon-terrasse
 
 **Google**
 
-Saubere Kante, das Wasser tropft ab. Ein Abschlussprofil mit Tropfkante leitet Regenwasser vom Balkon weg, statt es an der Stirnseite herunterlaufen zu lassen (Symbolbild). Wir planen Gefälle, Abdichtung und Kante als Ganzes. Wir arbeiten in Gießen, Wetzlar und Umgebung.
+Saubere Kante, das Wasser tropft ab. Ein Abschlussprofil mit Tropfkante leitet Regenwasser vom Balkon weg, statt es an der Stirnseite herunterlaufen zu lassen (Symbolbild). Wir planen Gefälle, Abdichtung und Kante als Ganzes. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
 
-### 16:00 · TZ-074 Betonoptik im Bad
+### 12:00 · TZ-074 Betonoptik im Bad
 
 ![Betonoptik im Bad](../Tezgel/bilder/instagram-3x4/TZ-074.jpg)
 
@@ -1570,9 +1548,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/bad?utm_source=
 
 **Google**
 
-Betonoptik, ganz ohne Beton. Fliesen in Betonoptik wirken ruhig und modern und sind pflegeleicht (Symbolbild). Wir verlegen sie großformatig mit wenigen Fugen. Wir arbeiten in Herborn, Aßlar und Umgebung.
+Betonoptik, ganz ohne Beton. Fliesen in Betonoptik wirken ruhig und modern und sind pflegeleicht (Symbolbild). Wir verlegen sie großformatig mit wenigen Fugen. Wir arbeiten in Gießen, Wetzlar und Umgebung.
 
-### 19:00 · TZ-108 Die Wanne zieht aus
+### 16:00 · TZ-108 Die Wanne zieht aus
 
 ![Die Wanne zieht aus](../Tezgel/bilder/instagram-3x4/TZ-108.jpg)
 
@@ -1594,11 +1572,9 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/bad/barrierefre
 
 **Google**
 
-Die Wanne zieht aus. Und die Dusche ohne Stufe zieht ein. Wir planen den Umbau mit Ihnen, vom ersten Termin bis zur Übergabe. Wir arbeiten in Wetzlar, Gießen und Umgebung.
+Die Wanne zieht aus. Und die Dusche ohne Stufe zieht ein. Wir planen den Umbau mit Ihnen, vom ersten Termin bis zur Übergabe. Wir arbeiten in Herborn, Aßlar und Umgebung.
 
-## So 10.01.2027
-
-### 08:00 · TZ-112 Nach dem Duschen abziehen
+### 19:00 · TZ-112 Nach dem Duschen abziehen
 
 ![Nach dem Duschen abziehen](../Tezgel/bilder/instagram-3x4/TZ-112.jpg)
 
@@ -1620,4 +1596,4 @@ Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/bad/fliesen?utm
 
 **Google**
 
-Nach dem Duschen kurz abziehen. Wasser kurz abziehen und gut lüften: So bleiben Fliesen, Fugen und Silikon länger schön (Symbolbild). Bei Fragen zur Pflege beraten wir Sie gern. Wir arbeiten in Wetzlar, Aßlar und Umgebung.
+Nach dem Duschen kurz abziehen. Wasser kurz abziehen und gut lüften: So bleiben Fliesen, Fugen und Silikon länger schön (Symbolbild). Bei Fragen zur Pflege beraten wir Sie gern. Wir arbeiten in Wetzlar, Gießen und Umgebung.

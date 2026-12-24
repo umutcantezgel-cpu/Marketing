@@ -22,8 +22,8 @@ RAW = "https://raw.githubusercontent.com/umutcantezgel-cpu/Marketing/main/Tezgel
 SITE = "https://www.tezgel.de"
 ORTE = ["Wetzlar, Aßlar und Umgebung", "Gießen, Wetzlar und Umgebung", "Herborn, Aßlar und Umgebung",
         "Wetzlar, Gießen und Umgebung"]
-FEST = {"TZ-064": "2026-12-25", "TZ-111": "2027-01-01", "TZ-059": "2027-01-01", "TZ-109": "2027-01-01"}
-RAUS = {"TZ-110", "TZ-018"}  # Zeitfenster vorbei
+FEST = {"TZ-111": "2027-01-01", "TZ-059": "2027-01-01", "TZ-109": "2027-01-01"}
+RAUS = {"TZ-064", "TZ-110", "TZ-018"}  # TZ-064 am 24.12. gesendet, sonst Zeitfenster vorbei
 # Zuerst die Posts mit klarem Anlass für eine Anfrage, dann Themenwechsel
 ZUERST = """TZ-011 TZ-044 TZ-041 TZ-001 TZ-087 TZ-007 TZ-063 TZ-002 TZ-012 TZ-004 TZ-060 TZ-014 TZ-008 TZ-068 TZ-095
 TZ-099 TZ-010 TZ-101 TZ-075 TZ-003 TZ-045 TZ-072 TZ-076 TZ-057""".split()
