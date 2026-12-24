@@ -29,7 +29,7 @@ im Posting-Branch.
 | Do 17.12. | 19:15 | [TT-T03](slides/TT-T03/) | Website-Alltag 😅 | 5 | veroeffentlicht |
 | Fr 18.12. | 19:15 | [TT-S02](slides/TT-S02/) | Fliesenleger-Website mit 163 Seiten | 7 | veroeffentlicht |
 | Mi 23.12. | 19:15 | [TT-T04](slides/TT-T04/) | Vorher / Nachher | 5 | veroeffentlicht |
-| Do 24.12. | 11:45 | [TT-S04](slides/TT-S04/) | Bewerben in 60 Sekunden | 7 | geplant |
+| Do 24.12. | 11:45 | [TT-S04](slides/TT-S04/) | Bewerben in 60 Sekunden | 7 | veroeffentlicht |
 | Fr 25.12. | 11:45 | [TT-T07](slides/TT-T07/) | Welche Website braucht dein Betrieb? | 6 | geplant |
 | Sa 26.12. | 11:45 | [TT-S03](slides/TT-S03/) | Von der Visitenkarte zur Terminbuchung | 7 | geplant |
 | So 27.12. | 11:45 | [TT-T05](slides/TT-T05/) | Lokal gefunden werden | 6 | geplant |
