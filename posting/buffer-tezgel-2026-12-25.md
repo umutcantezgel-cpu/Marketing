@@ -48,7 +48,7 @@ Granit, Marmor oder Kalkstein?
 
 Jeder Naturstein hat seinen eigenen Charakter, in Farbe, Oberfläche und Pflege (Symbolbild). Wir beraten Sie, welcher Stein zu Ihrem Raum passt.
 
-Mehr dazu und Termin vor ort, kostenfrei: https://www.tezgel.de/naturstein?utm_source=facebook&utm_medium=social&utm_campaign=tz-087
+Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/naturstein?utm_source=facebook&utm_medium=social&utm_campaign=tz-087
 
 **Google-Unternehmensprofil**
 
@@ -77,7 +77,7 @@ Neubau? Wir fliesen das ganze Haus.
 
 Im Neubau fliesen wir Böden und Wände im ganzen Haus, vom Bad bis zur Treppe. Ein Ansprechpartner von der ersten Skizze bis zur Übergabe. Symbolbild.
 
-Mehr dazu und Termin vor ort, kostenfrei: https://www.tezgel.de/fliesen/neubau?utm_source=facebook&utm_medium=social&utm_campaign=tz-014
+Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/neubau?utm_source=facebook&utm_medium=social&utm_campaign=tz-014
 
 **Google-Unternehmensprofil**
 
@@ -106,7 +106,7 @@ Alte Fugen? Wir machen sie neu.
 
 Verfärbte oder bröselige Fugen lassen ein Bad schnell alt aussehen. Oft reicht es, die Fugen zu erneuern, statt alles neu zu fliesen. Symbolbild. Wir schauen es uns vor Ort an.
 
-Mehr dazu und Termin vor ort, kostenfrei: https://www.tezgel.de/fliesenreparatur?utm_source=facebook&utm_medium=social&utm_campaign=tz-007
+Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesenreparatur?utm_source=facebook&utm_medium=social&utm_campaign=tz-007
 
 **Google-Unternehmensprofil**
 
@@ -135,7 +135,7 @@ Der Hingucker hinter der Arbeitsfläche
 
 Eine geflieste Küchenwand ist pflegeleicht und setzt Akzente. Wir fliesen Boden und Wand in Ihrer Küche. Symbolbild.
 
-Mehr dazu und Termin vor ort, kostenfrei: https://www.tezgel.de/fliesen/kueche?utm_source=facebook&utm_medium=social&utm_campaign=tz-012
+Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesen/kueche?utm_source=facebook&utm_medium=social&utm_campaign=tz-012
 
 **Google-Unternehmensprofil**
 
@@ -164,7 +164,7 @@ Eine Fliese gesprungen? Wir reparieren.
 
 Einzelne Fliesen lassen sich oft austauschen, wenn passende Fliesen vorhanden sind. Symbolbild. Wir prüfen vor Ort, was möglich ist.
 
-Mehr dazu und Termin vor ort, kostenfrei: https://www.tezgel.de/fliesenreparatur?utm_source=facebook&utm_medium=social&utm_campaign=tz-008
+Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de/fliesenreparatur?utm_source=facebook&utm_medium=social&utm_campaign=tz-008
 
 **Google-Unternehmensprofil**
 
