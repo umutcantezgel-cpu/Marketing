@@ -1,15 +1,12 @@
 # Tagesplan Coday
 
-Stand 23.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
+Stand 24.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
 
 ⚠️ Wartet auf Freigabe (Gründe unten): Der Termin ist vorläufig. Der Post geht erst raus, wenn seine ID in `posting/geprueft.txt` steht, und rückt bis dahin jeden Tag nach.  
 ✋ Story mit Sticker (Umfrage, Quiz, Link): Metricool erinnert in der App, der Sticker kommt von Hand dazu.
 
 | Datum | Feed-Post | Text | Story |
 | --- | --- | --- | --- |
-| Do 24.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-113.jpg" width="90"><br>[CD-113](prompts.md#cd-113) Weihnachtsgruß aus Wetzlar | Danke für jedes Gespräch und jede Frage in diesem Jahr: Ich wünsche dir ruhige, erholsame Feiertage. Kostenloser Check fürs neue Jahr: Link in Bio. (KI-generiertes Symbolbild) |  |
-| Do 24.12.2026 (2. Post) | 🎬 CD-W012 AKAN Dienstleistung: Referenzen (Vorher/Nachher) ([Case Study](https://www.codayweb.de/de/work/akan), Textvariante 1) | Referenzen für AKAN Dienstleistung: vorher und nachher per Schieberegler Statt Sauberkeit zu beschreiben, zeigt die Seite sie: Ein Schieberegler legt Vorher und Nachher übereinander, an fünf Beispielen vom Industrieboden bis zum Wintergarten. |  |
-| Do 24.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-083.jpg" width="90"><br>[CD-083](prompts.md#cd-083) Backup zurückspielen | Ein Backup hilft nur, wenn es sich im Ernstfall auch wiederherstellen lässt. Frag deinen Hoster, wann das zuletzt getestet wurde, oder lass mich im kostenlosen Check draufschauen: Link in Bio. (KI-generiertes Symbolbild) |  |
 | Fr 25.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-062.jpg" width="90"><br>[CD-062](prompts.md#cd-062) Branche Makler | Ich baue Immobilien-Websites mit Suchfunktion. Kostenloser Check: Link in Bio. |  |
 | Fr 25.12.2026 (2. Post) | 🎬 CD-W015 Batherm Haustechnik: Notdienst ([Case Study](https://www.codayweb.de/de/work/batherm), Textvariante 1) | Notdienst-Seite für Batherm: ein eigener Weg für Notfälle Wer einen Notfall hat, soll nicht lange suchen: Für Notfälle hat Batherm eine eigene Seite, getrennt von der Terminbuchung für die Fachberatung. |  |
 | Fr 25.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-111.jpg" width="90"><br>[CD-111](prompts.md#cd-111) SEO und GEO | SEO hilft dir, in Suchmaschinen gefunden zu werden, GEO hilft dir, in KI-Antworten genannt zu werden. Die Grundlage ist bei beidem gleich: klare, schnelle, gut strukturierte Seiten. Kostenloser Check: Link in Bio. |  |
@@ -140,6 +137,7 @@ Stand 23.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochene
 | Di 20.04.2027 | 🎬 CD-W011 AKAN Dienstleistung: Leistungen ([Case Study](https://www.codayweb.de/de/work/akan), Textvariante 2) (Wiederholung) | Leistungen für AKAN Dienstleistung: sechs Leistungen, jede mit eigener Seite Jede Leistung für Gewerbe und Privathaushalte bekommt ihre eigene Unterseite und wird dort einzeln erklärt. |  |
 | Mi 21.04.2027 | 🎬 CD-W014 Batherm Haustechnik: Kostenlose Erstberatung ([Case Study](https://www.codayweb.de/de/work/batherm), Textvariante 2) (Wiederholung) | Erstberatung für Batherm: die kostenlose Fachberatung online buchen Die kostenlose Fachberatung ist der Einstieg: Termin im eingebundenen Kalender wählen, fertig. Für Notfälle gibt es eine eigene Seite. |  |
 | Do 22.04.2027 | 🎬 CD-W017 Schlüssel Schmiede Wetzlar: Notdienst ([Case Study](https://www.codayweb.de/de/work/schluesseldienst-wetzlar), Textvariante 2) (Wiederholung) | Notdienst-Seite für die Schlüssel Schmiede Wetzlar: Anruf mit einem Tipp Unseriöse Anbieter haben der Branche ein schlechtes Image eingebracht. Deshalb zeigt die Seite klare Festpreise, echte Fotos vom Laden und vom Einsatzfahrzeug und den Anruf mit einem Tipp. |  |
+| Fr 23.04.2027 | 🎬 CD-W020 Lindener Ratsstuben: Speisekarte ([Case Study](https://www.codayweb.de/de/work/lindener-ratsstuben), Textvariante 2) (Wiederholung) | Speisekarte für die Lindener Ratsstuben: lesbar auf jedem Handy, ohne PDF Eine responsive Speisekarte mit Kategorien, Preisen und Allergeninformationen. So ist schon vor dem Besuch klar, was es gibt. |  |
 
 ## Wartet auf Freigabe
 
@@ -148,9 +146,20 @@ Zum Freigeben die ID in `posting/geprueft.txt` eintragen.
 | ID | Grund |
 | --- | --- |
 
+## Showcase: wartet auf Kundenzustimmung
+
+Zum Freigeben die ID in `posting/geprueft.txt` eintragen, sobald der Kunde zugestimmt hat.
+
+| ID | Website | Seite |
+| --- | --- | --- |
+| CD-W031 | ceoswoods.com | Startseite |
+| CD-W032 | ceoswoods.com | 3D-Schauraum |
+| CD-W033 | ceoswoods.com | Gießlabor |
+| CD-W034 | ceoswoods.com | Hotel einrichten |
+
 ## Leere Slots
 
-227 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-29 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
+229 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-29 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
 
 ## Nicht eingeplant
 
@@ -175,6 +184,7 @@ Zum Freigeben die ID in `posting/geprueft.txt` eintragen.
 | CD-074 | Humor: kein Menü | auf gmb nicht veröffentlicht, auf facebook, instagram schon: nicht neu eingeplant |
 | CD-050 | Schnelle Shops | auf gmb nicht veröffentlicht, auf facebook, instagram schon: nicht neu eingeplant |
 | CD-059 | 30 Plugins zu 0 | auf gmb nicht veröffentlicht, auf facebook, instagram, linkedin schon: nicht neu eingeplant |
+| CD-061 | Branche Handwerk: Konfigurator | auf gmb nicht veröffentlicht, auf facebook, instagram, linkedin schon: nicht neu eingeplant |
 | CD-073 | Montag, 8 Uhr | auf gmb nicht veröffentlicht, auf facebook, instagram, linkedin schon: nicht neu eingeplant |
 | CD-077 | Story: PHP-Update | Stories aus |
 | CD-079 | Story: Wie schnell? | Stories aus |
