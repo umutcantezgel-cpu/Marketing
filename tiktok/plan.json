@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23T20:42+01:00",
+ "stand": "2026-12-24T10:43+01:00",
  "eintraege": [
   {
    "id": "TT-T01",
@@ -68,7 +68,7 @@
   {
    "id": "TT-T05",
    "datum": "2026-12-27",
-   "status": "offen",
+   "status": "geplant",
    "zeit": "11:45",
    "titel": "Lokal gefunden werden",
    "slides": 6
