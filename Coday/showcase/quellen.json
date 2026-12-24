@@ -1090,6 +1090,130 @@
    },
    "gesperrt": null,
    "ausgenommen": null
+  },
+  {
+   "slug": "ceos-woods",
+   "case_study": "https://www.codayweb.de/de/work/ceos-woods",
+   "kunde": "CEOS Woods Design",
+   "titel": "CEOS Woods Design – Möbel aus Holz und Harz in 3D",
+   "unterzeile": "Website mit 3D-Schauraum, Gießlabor und Hotelplaner in vier Sprachen",
+   "branche": "Möbel aus Holz und Epoxidharz",
+   "ort": "Aksaray, Türkei",
+   "leistung": "3D-Website & Katalog",
+   "tech_stack": [
+    "Next.js 16",
+    "Three.js",
+    "Vercel"
+   ],
+   "live_url": "https://www.ceoswoods.com",
+   "ansichten": [
+    {
+     "nr": "Startseite",
+     "titel": "Startseite",
+     "text": "Der erste Bildschirm ist das Material selbst: Harz fließt durch Nussbaum, und wer das Harz berührt, setzt es in Bewegung."
+    },
+    {
+     "nr": "01.1",
+     "titel": "3D-Schauraum",
+     "text": "Links stehen Maße und Harzfarben, rechts dreht sich das Stück. Von hier geht es zur Produktseite, zum eigenen Maß oder in den eigenen Raum."
+    },
+    {
+     "nr": "01.2",
+     "titel": "Gießlabor",
+     "text": "Die Form ist leer, bis jemand sie füllt. Türkis, Blau, Nachtschwarz, Rubinrot oder klar, verrührt oder mit Perlmutt bestreut."
+    },
+    {
+     "nr": "01.3",
+     "titel": "Hotel einrichten",
+     "text": "Aus der Zimmerzahl wird ein Haus: Die Rechnung nennt Stückzahl und Summe in türkischer Lira, dazu den Gegenwert in Euro."
+    },
+    {
+     "nr": "01.4",
+     "titel": "Epoxid-Tauchgang",
+     "text": "Eine Kamerafahrt durch das Innere eines Flusstischs, vorbei an eingegossenen Blüten, Farbwolken und Perlmutt. Umsehen kann man sich mit der Maus oder dem Finger."
+    },
+    {
+     "nr": "01.5",
+     "titel": "Jahresringe",
+     "text": "Ein Ring je Jahr, und besondere Jahre wie die Hochzeit füllen sich mit farbigem Harz. Das Ergebnis lässt sich verschicken oder als Bild speichern."
+    },
+    {
+     "nr": "01.6",
+     "titel": "Startseite auf dem Smartphone",
+     "text": "Dieselbe Startseite in Smartphone-Breite (390 Pixel): Der Fluss läuft hier von oben nach unten."
+    },
+    {
+     "nr": "01.7",
+     "titel": "3D-Schauraum auf dem Smartphone",
+     "text": "Auch am Handy steht das Stück groß im Bild; die Auswahl darunter wischt man mit dem Daumen."
+    }
+   ],
+   "herausforderung": "Die Aufgabe: CEOS Woods Design aus Aksaray in der Türkei verkauft handgefertigte Tische, Türen, Spiegel und Accessoires aus Massivholz und Epoxidharz. Jedes Stück hat seine eigene Maserung und seinen eigenen Harzfluss. Ein Foto zeigt davon eine Seite, eine Website kann das ganze Stück zeigen. Stichpunkte: Drei gedruckte Kataloge mit zusammen 55 Seiten durchsuchbar und verständlich machen; Privatleute, Hotels, Cafés und Architekten jeweils auf einem eigenen Weg ansprechen; Vier Sprachen anbieten: Türkisch, Deutsch, Englisch und Arabisch, das von rechts nach links läuft",
+   "ansatz": [
+    {
+     "titel": "Jedes Stück zum Drehen",
+     "text": "Im 3D-Schauraum stehen alle 69 Stücke. Türen gehen auf, Leuchten brennen, Tische zerlegen sich in ihre Teile, und bei vielen Stücken fließt das Harz auf Knopfdruck neu ein. Einen Teil davon stellt das Smartphone in Katalogmaßen in den eigenen Raum."
+    },
+    {
+     "titel": "Harz selbst gießen",
+     "text": "Im Gießlabor füllt man die leere Form von Hand, mischt Farben, streut Perlmutt ein und fragt mit genau dieser Mischung an."
+    },
+    {
+     "titel": "Rechnen statt schätzen",
+     "text": "Wer ein Hotel einrichtet, wählt 10, 50 oder 100 Zimmer und sieht Stückzahl und Summe zu Katalogpreisen. Die Anfrage geht als PDF, per WhatsApp oder per E-Mail hinaus."
+    }
+   ],
+   "plattform": "Laut Sitemap 159 Seiten je Sprache: drei Kataloge, eine Seite für jedes Stück, sechs eingerichtete Räume und viele kleine Werkstätten zum Ausprobieren, vom Flug durch das Harz bis zur Baumscheibe mit den eigenen Lebensjahren. Die 3D-Ansichten sind Visualisierungen und auf der Website auch so gekennzeichnet. Ein Knopf hält jede Bewegung an. Gebaut mit Next.js und Three.js.",
+   "ergebnisse": [
+    {
+     "wert": "69",
+     "label": "Stücke in 3D im 3D-Schauraum"
+    },
+    {
+     "wert": "159",
+     "label": "Seiten je Sprache laut eigener Sitemap"
+    },
+    {
+     "wert": "4",
+     "label": "Sprachen: Türkisch, Deutsch, Englisch, Arabisch"
+    }
+   ],
+   "seiten": [
+    {
+     "name": "Startseite",
+     "url": "https://www.ceoswoods.com",
+     "warum": "Startseite",
+     "gewaehlt": true
+    },
+    {
+     "name": "3D-Schauraum",
+     "url": "https://www.ceoswoods.com/de/3d-modelle",
+     "warum": "Ansicht 01.1 und Ansatz „Jedes Stück zum Drehen“",
+     "gewaehlt": true
+    },
+    {
+     "name": "Gießlabor",
+     "url": "https://www.ceoswoods.com/de/giesslabor",
+     "warum": "Ansicht 01.2 und Ansatz „Harz selbst gießen“",
+     "gewaehlt": true
+    },
+    {
+     "name": "Hotel einrichten",
+     "url": "https://www.ceoswoods.com/de/hotel-einrichten",
+     "warum": "Ansicht 01.3 und Ansatz „Rechnen statt schätzen“",
+     "gewaehlt": true
+    }
+   ],
+   "hinweise": "Ergebnisse laut Case Study gezählt am 23.12.2026; Anfrage- oder Umsatzzahlen nennt die Case Study nicht. Die 3D-Ansichten sind Visualisierungen und auf der Website so gekennzeichnet. Die Startseite leitet nach Browsersprache weiter (de-DE auf /de). Kunde im Ausland (Aksaray, Türkei), Website auch auf Deutsch.",
+   "abgerufen": "2026-12-24",
+   "farbe": {
+    "hintergrund": "#0D1E26",
+    "text": "#FFFFFF",
+    "quelle": "Knopf",
+    "fest": false
+   },
+   "gesperrt": null,
+   "ausgenommen": null
   }
  ]
 }
