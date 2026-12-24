@@ -2,3 +2,14 @@
 # Posts mit Faktencheck (⚠️ in prompts.md), mit einer offenen Frage in offene-fragen.md oder in „zurueckhalten“
 # (posting/einstellungen.json) gehen erst raus, wenn ihre ID hier steht. Bis dahin rücken sie im Tagesplan nach.
 # Was zu prüfen ist: Abschnitt „Wartet auf Freigabe“ im tagesplan.md der Firma.
+# 24.12.2026: Fakten mit tezgel.de abgeglichen (Telefon, WhatsApp, seit 2008, HWK Wiesbaden, seit 2014, DIN 18534 seit 2019,
+# Konfigurator und Förderseite online)
+TZ-001
+TZ-002
+TZ-003
+TZ-015
+TZ-056
+TZ-057
+TZ-059
+TZ-073
+TZ-111
