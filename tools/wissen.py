@@ -99,12 +99,137 @@ Feucht wischen bindet Staub|Fliesen vertragen das regelmäßig, ohne aufzuquelle
 Große Fliesen, schmale Fugen|Weniger Fugen heißt weniger Stellen, an denen sich Schmutz festsetzt.
 Matte am Eingang|Sie hält Pollen und Straßenstaub draußen.
 Gut zu wissen|Ein Boden heilt keine Allergie. Was in Ihrem Fall hilft, sagt Ihnen Ihre Ärztin oder Ihr Arzt.
+
+13|/fliesen/grossformat|Große Fliesen: Passt das bei Ihnen?|nb-054|Fünf Dinge, die vorher klar sein müssen
+Der Boden muss sehr eben sein|Große Platten gleichen nichts aus. Über Dellen liegen sie hohl oder die Kanten stehen über.
+Kleber auf Boden und Platte|Bei großen Formaten kommt Kleber auf beide Seiten. So liegt die Platte fast ohne Hohlräume.
+Der Weg ins Haus|Die Platte muss heil durch Treppenhaus, Türen und Flure. Enge Wendeltreppen schließen manche Formate aus.
+Kleine Räume mit vielen Ecken|Dort entstehen schmale Reststreifen. Ein etwas kleineres Format wirkt dann ruhiger.
+Ganz ohne Fugen geht es nicht|Weniger Fugen ja, keine Fugen nein. Am Rand und an Übergängen müssen sie bleiben.
+
+14|/fliesen/verlegemuster|Welches Muster passt zu Ihrem Boden?|nb-004|Fünf Muster und wie sie wirken
+Gerade Fugen|Alle Fugen laufen durch. Ruhig, klar und für fast jedes Format geeignet.
+Um ein Drittel versetzt|Die übliche Wahl für lange Fliesen, zum Beispiel in Holzoptik.
+Schräg verlegt|Lässt schmale Räume breiter wirken und verzeiht schiefe Wände. Dafür fällt mehr Verschnitt an.
+Fischgrät|Ausdrucksstark und klassisch, vor allem in Holzoptik. Der Startpunkt muss genau geplant sein.
+Unregelmäßig wie Dielen|Wirkt natürlich. Die kurzen Fugen sollten sich dabei nicht zu nahe kommen.
+
+15|/fliesen/auf-fussbodenheizung|Fliesen auf der Fußbodenheizung|nb-061|Fünf Punkte, damit der Boden lange hält
+Fliesen leiten Wärme gut|Die Wärme kommt zügig oben an. Fliesen quellen und schwinden dabei nicht.
+Erst aufheizen, dann fliesen|Der Estrich wird vorher aufgeheizt und es gibt ein Protokoll. Das übernimmt der Heizungsbau.
+Kleber, der mitgeht|Ein beheizter Boden dehnt sich aus. Der Kleber muss diese Bewegung aufnehmen.
+Fugen an den richtigen Stellen|Die Fugen aus dem Estrich kommen auch in den Fliesenboden. Sie bleiben elastisch.
+Danach langsam hochheizen|Erst wenn Kleber und Fugen fest sind, wird die Heizung Schritt für Schritt wieder wärmer.
+
+16|/fliesen/kueche|Küche fliesen: vor oder nach dem Einbau?|nb-013|Boden, Rückwand und Reihenfolge
+Den Boden am besten vorher|Läuft er unter den Schränken durch, können Sie die Küche später frei umbauen.
+Nur bis zum Sockel?|Das spart Material, legt aber fest, wo die Schränke stehen.
+Die Rückwand danach|Erst Unterschränke und Arbeitsplatte, dann die Fliesen. So schließen sie genau an.
+Die Höhe früh mitteilen|Die Küchenplanung muss wissen, wie hoch der fertige Boden liegt.
+Matt ist praktisch|Matte Fliesen sind schnell gewischt. Glatte werden rutschig, wenn Wasser oder Öl daneben geht.
+
+17|/fliesen/flur-diele|Flur fliesen: erst planen, dann legen|nb-112|Fünf Dinge vor der ersten Fliese
+Eine robuste Fliese|Sand und Nässe kommen jeden Tag herein. Feinsteinzeug ist dicht und kratzfest.
+Die Richtung|Längs führt den Blick in die Tiefe. Quer lässt einen schmalen Flur breiter wirken.
+Gleich breite Ränder|Wir teilen so ein, dass links und rechts möglichst gleich breite Stücke liegen.
+Platz für die Fußmatte|Eine eingelassene Matte hält viel Schmutz ab. Die Aussparung muss vorher feststehen.
+Übergang zu Parkett und Vinyl|Sind die Höhen früh geplant, gibt es keine Stolperkante.
+
+18|/treppen/aussentreppe|Warum Außentreppen kaputtgehen|start-beleg-treppe|Und woran Sie es früh erkennen
+Wasser unter den Platten|Dringt Regen durch die Fugen, fehlt ihm oft der Weg nach draußen.
+Frost sprengt Kanten|Gefriert das Wasser, dehnt es sich aus. Dann platzen Kanten ab oder Platten lösen sich.
+Hohler Klang|Klingt eine Platte hohl oder wackelt sie, hält sie nicht mehr am Untergrund.
+Weiße Schleier|Kalk an den Fugen zeigt: Hier wandert Wasser durch die Treppe.
+Bröselnde Fugen|Sie lassen noch mehr Wasser hinein. Der Schaden wächst von Winter zu Winter.
+Gut zu wissen|Wir klären zuerst vor Ort die Ursache. Danach schlagen wir eine Lösung vor.
+
+19|/treppen/innentreppe|Treppe fliesen: Welche Kante passt?|kontakt-eingang|Drei Lösungen und zwei Tipps
+Kante ohne Metall|Beide Fliesen werden schräg geschnitten und genau zusammengesetzt. Schön, aber aufwendig und stoßempfindlicher.
+Kante mit Metallprofil|Das Profil schützt die Fliese vor Abplatzungen. Die Stufe ist gut zu sehen.
+Fertige Stufenplatte|Die Vorderkante ist ab Werk bearbeitet. Robust, aber nicht in jedem Dekor zu haben.
+Jede Stufe einzeln messen|Treppen haben Maßabweichungen. Deshalb wird jede Stufe einzeln zugeschnitten.
+Matt statt glänzend|Glänzende Stufen werden mit Socken rutschig. Matte Fliesen geben mehr Halt.
+
+20|/balkon-terrasse/stelzlager|Terrasse ganz ohne Mörtel|balkon-stelzlager|So funktionieren Platten auf Stelzlagern
+Die Platten stehen auf Füßen|Jedes Lager trägt die Ecken von bis zu vier Platten. Die Höhe lässt sich einstellen.
+Regen läuft durch|Das Wasser läuft durch die offenen Fugen und fließt darunter ab.
+Frost hat wenig Angriff|Ohne Mörtel gibt es keine nasse Schicht, die der Frost aufsprengen kann.
+Sofort begehbar|Nichts muss trocknen. Die Fläche ist direkt nach dem Verlegen nutzbar.
+Alles bleibt erreichbar|Einzelne Platten lassen sich anheben, zum Beispiel um den Ablauf zu reinigen.
+Gut zu wissen|Darunter muss eine dichte Abdichtung mit Gefälle liegen. Stelzlager ersetzen sie nicht.
+
+21|/balkon-terrasse/balkonsanierung|Braucht Ihr Balkon Hilfe?|nb-073|Fünf Zeichen, auf die Sie achten sollten
+Weiße Krusten|Kalk an den Fugen oder unter dem Balkon zeigt: Hier wandert Wasser durch.
+Abgeplatzte Kanten|Meist ist Wasser eingedrungen und im Winter gefroren.
+Hohl oder lose|Klingt es beim Klopfen hohl, hat sich die Fliese vom Untergrund gelöst.
+Pfützen und dunkle Fugen|Bleibt der Balkon lange nass, kann die Abdichtung fehlen oder undicht sein.
+Risse|Durch Risse kommt Wasser hinein. Das führt oft zu weiteren Schäden.
+Gut zu wissen|Platzt Beton ab oder rostet Stahl, muss zuerst eine Fachplanung ran. Das sagen wir Ihnen vor Beginn.
+
+22|/untergrund-abdichtung/fliesen-auf-fliesen|Neue Fliesen auf die alten?|nb-005|Wann es geht und wann nicht
+Geht, wenn alles fest sitzt|Der alte Belag muss überall gut haften. Das zeigt die Klopfprobe.
+Vorteil: weniger Schutt|Die alten Fliesen bleiben drin. Das spart Lärm und Staub.
+Nachteil: Der Boden wird höher|Türen müssen meist gekürzt werden. Zum Nachbarraum entsteht eine Kante.
+Im Bad neu abdichten|Auch über alten Fliesen braucht der Nassbereich eine neue Abdichtung.
+Manchmal muss alles raus|Bei großen hohlen Stellen, Rissen im Untergrund oder Feuchteschäden hilft nur der Rückbau.
+
+23|/fliesen/fugensanierung|Silikonfuge erneuern, aber richtig|nb-042|So gehen wir Schritt für Schritt vor
+Altes Silikon ganz raus|Neues Silikon hält nicht auf altem. Auch dünne Reste müssen weg.
+Reinigen und trocknen|Die Fuge muss sauber, fettfrei und trocken sein. Sonst hält das Silikon schlecht.
+Tiefe Fugen füllen|Eine Einlage sorgt dafür, dass das Silikon nur an den Seiten haftet. So reißt es nicht so schnell.
+Einbringen und glätten|Ohne Blasen und glatt abgezogen. Dann muss es aushärten, bevor wieder geduscht wird.
+Gut zu wissen|Wird die neue Fuge schnell wieder dunkel, kann Wasser dahinter stecken. Dann klären wir zuerst die Ursache.
+
+24|/naturstein/marmor-kalkstein|Marmor und Travertin zu Hause|nb-125|Wo sie passen und wo besser nicht
+Wohnzimmer: sehr gut|Im trockenen Raum wirkt Marmor am besten. Eine Matte am Eingang hält kratzenden Sand fern.
+Dusche: nur ohne Säure putzen|An der Wand geht Marmor gut. Übliche Kalkreiniger sind aber tabu.
+Küche: mit Vorsicht|Essig, Zitrone, Wein und Saft hinterlassen matte Stellen.
+Draußen: eher nicht|Viele Sorten vertragen Frost und Regen nicht gut.
+Gut zu wissen|Eine matte Stelle durch Zitrone ist kein Fleck. Die Säure hat den Stein selbst angegriffen.
+
+25|/balkon-terrasse/terrassenplatten|Terrassenplatten richtig wählen|balkon-einstieg-hell|Worauf es draußen ankommt
+Frostfest muss die Platte sein|Lassen Sie sich den Nachweis zeigen. Bei Naturstein kommt es auf die Sorte an.
+Griffig, auch bei Regen|Strukturierte Platten geben bei Nässe mehr Halt. Welche passt, sagen wir Ihnen vor Ort.
+Zwei Zentimeter dick|Diese Stärke braucht Keramik auf Stelzlagern oder im Splitt.
+Keramik macht wenig Arbeit|Sie nimmt Rotwein und Grillfett kaum auf. Wasser und milder Reiniger genügen.
+Naturstein ist ein Unikat|Jede Platte sieht anders aus. Offenporige Sorten brauchen eine Imprägnierung.
+
+26|/untergrund-abdichtung/estrich-belegreife|Estrich: Wann darf gefliest werden?|nb-024|Warum wir vor dem Fliesen messen
+Trocken aussehen reicht nicht|Innen kann noch zu viel Wasser stecken, obwohl die Oberfläche trocken wirkt.
+Was sonst passiert|Der Estrich arbeitet unter den Fliesen weiter. Es drohen Risse und hohle Stellen.
+Wir messen nach|Eine kleine Probe zeigt direkt auf der Baustelle, wie viel Feuchte noch im Estrich ist.
+Mit Fußbodenheizung|Der Estrich wird trocken geheizt. Das Protokoll dazu möchten wir vorher sehen.
+Abwarten lohnt sich|Ein Boden hält nur so gut wie der Untergrund, auf dem er liegt.
+
+27|/fliesen/abnahme|Sind Ihre Fliesen gut verlegt?|nb-049|Fünf Dinge, die Sie selbst prüfen können
+Kanten fühlen|Stehen benachbarte Fliesen spürbar über? Dann nachfragen.
+Fugen ansehen|Gleich breit, gerade und ganz gefüllt: So soll es sein.
+Ist der Boden eben?|Eine lange, gerade Latte zeigt Mulden und Buckel. Kleine Abweichungen sind erlaubt.
+Klopfen|Ein hohler Klang ist ein Hinweis, aber noch kein Urteil. Es kommt auf Stelle und Größe an.
+Silikonfugen prüfen|Sie sollen glatt sein und an beiden Seiten haften.
+Gut zu wissen|Heben Sie ein paar Restfliesen auf. So lässt sich ein Schaden später passend reparieren.
+
+28|/foerderung|Dusche ohne Stufe: bis zu 4.180 € Zuschuss|start-dusche|Geld von der Pflegekasse, kurz erklärt
+Mit Pflegegrad 1 bis 5|Den Zuschuss können Menschen mit einem anerkannten Pflegegrad bekommen.
+Für den Umbau im Bad|Zum Beispiel, wenn eine Dusche ohne Stufe die Badewanne ersetzt.
+Bis zu 4.180 € pro Person|Das gilt für jede pflegebedürftige Person, für die umgebaut wird.
+Erst der Antrag, dann der Umbau|Stellen Sie den Antrag möglichst, bevor die Arbeiten beginnen.
+Wir helfen beim Antrag|Wir schreiben den Kostenvoranschlag für die Pflegekasse und begleiten Ihren Antrag.
+Gut zu wissen|Ob und wie viel gezahlt wird, entscheidet Ihre Pflegekasse.
+
+29|/fliesen/fliesenarten|Fliesen kaufen: Darauf sollten Sie achten|nb-023|Fünf Tipps, die Ärger ersparen
+Feinsteinzeug oder Steingut?|Feinsteinzeug passt an Boden und Wand, innen und außen. Steingut gehört nur an die Wand im Haus.
+Alles aus einer Charge|Der Farbton kann je nach Produktion leicht abweichen. Die Charge steht auf dem Karton.
+Gleiches Kaliber|Das Kaliber steht für die genaue Größe. Gemischt laufen die Fugen nicht mehr gerade.
+Abriebklasse 1 bis 5|Sie gilt für glasierte Bodenfliesen. Flur und Eingang brauchen eine höhere Klasse.
+Ein paar Fliesen aufheben|Nach Jahren ist dieselbe Serie oft nicht mehr zu bekommen.
 """.strip()
 
 TAGS = {"01": "#handwerkerbonus #steuertipp #renovieren #badsanierung", "02": "#dusche #wasserschaden #abdichtung #badsanierung", "03": "#fliesen #bodenbelag #wohnen #renovieren",
         "04": "#schimmel #badezimmer #fugen #putztipps", "05": "#duschrinne #begehbaredusche #badsanierung #dusche", "06": "#gästewc #kleinesbad #badfliesen #badideen",
         "07": "#duschnische #badideen #badsanierung #dusche", "08": "#rutschfest #bodenfliesen #barrierefrei #treppe", "09": "#putztipps #haushaltstipps #fliesen #fugen",
-        "10": "#naturstein #feinsteinzeug #marmor #fliesen", "11": "#balkon #barrierefrei #balkonsanierung #terrasse", "12": "#allergie #hausstauballergie #bodenbelag #fliesen"}
+        "10": "#naturstein #feinsteinzeug #marmor #fliesen", "11": "#balkon #barrierefrei #balkonsanierung #terrasse", "12": "#allergie #hausstauballergie #bodenbelag #fliesen",
+        "13": "#großformat #bodenfliesen #wohnzimmer #neubau", "14": "#fischgrät #bodenfliesen #wohnideen #mosaik", "15": "#fußbodenheizung #neubau #hausbau #bodenbelag", "16": "#küche #küchenboden #küchenplanung #renovieren", "17": "#flur #diele #eingangsbereich #bodenfliesen", "18": "#außentreppe #hauseingang #frostschaden #sanierung", "19": "#treppe #treppensanierung #innentreppe #renovieren", "20": "#terrasse #stelzlager #terrassenbau #garten", "21": "#balkon #balkonsanierung #altbau #sanierung", "22": "#renovieren #badsanierung #altbau #fliesen", "23": "#silikonfuge #badezimmer #fugen #putztipps", "24": "#marmor #travertin #naturstein #wohnideen", "25": "#terrasse #terrassenplatten #garten #feinsteinzeug", "26": "#neubau #estrich #hausbau #bauherr", "27": "#bauherr #hausbau #fliesen #handwerk", "28": "#barrierefrei #pflegegrad #pflegekasse #badumbau", "29": "#fliesenkauf #feinsteinzeug #renovieren #hausbau"}
 CSS = """@font-face{font-family:A;src:url(%s);font-weight:100 900}*{margin:0;box-sizing:border-box}
 body{width:1080px;height:1350px;font-family:A;color:#0f172a;background:#fff;position:relative;overflow:hidden}
 .k{height:760px;position:relative;overflow:hidden;border-bottom:8px solid #dc2626}.k>img{width:100%%;height:100%%;object-fit:cover}
@@ -132,6 +257,8 @@ def main():
     kopf = f"<!doctype html><meta charset=utf-8><style>{CSS % (WEB / 'src/app/fonts/archivo-variabel.woff2').as_uri()}</style>"
     for nr, slug, titel, foto, zeile, s in bloecke():
         i = f"WA-{nr}"
+        blog = not slug.startswith("/")  # sonst Leistungsseite von tezgel.de
+        mehr, wo = ("Den ganzen Artikel lesen", "tezgel.de/blog") if blog else ("Mehr dazu auf unserer Website", "tezgel.de")
         n = len(s) + 2
         namen = [f"Tezgel/wissen/{i}-{k + 1}.jpg" for k in range(n)]
         seiten[f"{i}-1"] = f'<div class=k><img src="{kat[foto][0].as_uri()}"></div><div class=u><h1>{titel.replace('Gäste-WC', '<span style="white-space:nowrap">Gäste-WC</span>')}</h1><p>{zeile}</p></div><img class=l src="{logo}"><div class=w>Weiter wischen</div>'
@@ -141,14 +268,14 @@ def main():
             num = f"<b>{k + 1}</b>" if k < zaehlt else ""
             fug = '<div class=g style="left:0;right:0;top:200px;height:3px"></div><div class=g style="left:0;right:0;bottom:170px;height:3px"></div><div class=g style="right:330px;top:0;height:200px;width:3px"></div><div class=g style="left:430px;bottom:0;height:170px;width:3px"></div>'
             seiten[f"{i}-{k + 2}"] = f'<div class=s>{fug}<div class=z>{num}<h2>{h}</h2><p>{t}</p></div><img class=l src="{logo}"></div>'
-        seiten[f"{i}-{n}"] = f'<div class=e><img src="{logo}"><h2>Den ganzen Artikel lesen</h2><p><i>tezgel.de/blog</i><br>Termin vor Ort, kostenfrei:<br>06441 / 44 83 567</p></div>'
+        seiten[f"{i}-{n}"] = f'<div class=e><img src="{logo}"><h2>{mehr}</h2><p><i>{wo}</i><br>Termin vor Ort, kostenfrei:<br>06441 / 44 83 567</p></div>'
         liste = "\n".join(f"{k + 1}. {h}" for k, (h, _) in enumerate(s[:zaehlt]))
         extra = f"\n\n{s[-1][1]}" if zaehlt < len(s) and letzter != "Was jetzt hilft" else ""
         voll = f"{titel}\n\n{zeile}:\n{liste}{extra}"
-        link = f"{SITE}/blog/{slug}?utm_source=%s&utm_medium=social&utm_campaign={i.lower()}"
-        ig = f"{voll}\n\nSpeichern Sie den Beitrag für später. Den ganzen Artikel finden Sie im Blog auf tezgel.de, Link in Bio.\n\n{TAGS[nr]} #fliesenleger #wetzlar #gießen #lahndill #mittelhessen"
-        out.append({"id": i, "titel": titel, "bilder": namen, "pdf": f"Tezgel/wissen/{i}.pdf", "alt": [f"{titel}. {zeile}"] + [f"{h}: {t}" for h, t in s] + ["Den ganzen Artikel lesen auf tezgel.de/blog, Telefon 06441 / 44 83 567"],
-                    "texte": {"instagram": ig, "facebook": f"{voll}\n\nDen ganzen Artikel lesen: {link % 'facebook'}", "linkedin": f"{voll}\n\nDen ganzen Artikel lesen: {link % 'linkedin'}"}})
+        link = f"{SITE}{'/blog/' + slug if blog else slug}?utm_source=%s&utm_medium=social&utm_campaign={i.lower()}"
+        ig = f"{voll}\n\nSpeichern Sie den Beitrag für später. {'Den ganzen Artikel finden Sie im Blog auf tezgel.de' if blog else 'Mehr dazu auf tezgel.de'}, Link in Bio.\n\n{TAGS[nr]} #fliesenleger #wetzlar #gießen #lahndill #mittelhessen"
+        out.append({"id": i, "titel": titel, "bilder": namen, "pdf": f"Tezgel/wissen/{i}.pdf", "alt": [f"{titel}. {zeile}"] + [f"{h}: {t}" for h, t in s] + [f"{mehr}, {wo}, Telefon 06441 / 44 83 567"],
+                    "texte": {"instagram": ig, "facebook": f"{voll}\n\n{mehr if blog else 'Mehr dazu und kostenfreier Termin vor Ort'}: {link % 'facebook'}", "linkedin": f"{voll}\n\n{mehr if blog else 'Mehr dazu und kostenfreier Termin vor Ort'}: {link % 'linkedin'}"}})
     (ROOT / "posting/wissen.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(len(out), "Posts,", len(seiten), "Bilder")
     if "bilder" in sys.argv:
@@ -157,7 +284,7 @@ def main():
         ziel = ROOT / "Tezgel/wissen"
         ziel.mkdir(parents=True, exist_ok=True)
         for k, v in seiten.items():
-            (tmp / f"{k}.html").write_text(kopf + v, encoding="utf-8")
+            (tmp / f"{k}.html").write_text(kopf + v.replace(" €", "\u00a0€"), encoding="utf-8")
         js = tmp / "r.js"
         js.write_text("""const {chromium}=require('playwright');const fs=require('fs');(async()=>{const[,,d,o]=process.argv;const b=await chromium.launch();
 const p=await b.newPage({viewport:{width:1080,height:1350}});for(const f of fs.readdirSync(d).filter(x=>x.endsWith('.html'))){await p.goto('file://'+d+'/'+f);
