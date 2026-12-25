@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
 """Was kommt als Nächstes in Buffer? Reihenfolge und Stand für Tezgel.
 
-  python3 tools/naechste.py 6 2026-12-26T06:30     nächste 6 Feed-Posts mit Terminen im 30-Minuten-Takt (Nachtpause 00:15 bis 06:30)
+  python3 tools/naechste.py instagram 4            nächste 4 Feed-Posts für Instagram, Termine frei gerechnet (30-Minuten-Takt, Nachtpause, Tageslimit)
+  python3 tools/naechste.py facebook 4             dasselbe für Facebook (eigener Stand, eigenes Limit)
   python3 tools/naechste.py linkedin 3 2026-12-28T08:00   nächste 3 für LinkedIn (nur 5 pro Tag: 08, 11, 14, 17, 20 Uhr, mehr lehnt LinkedIn ab)
   python3 tools/naechste.py story 4                nächste 4 Stories
-  python3 tools/naechste.py fertig EA-01 TZ-060    als angelegt eintragen (Feed), „story:EA-02“ für Stories, „li:EA-02“ für LinkedIn
+  python3 tools/naechste.py frei                   wie viele Sofort-Posts (Story, Reel, WA) jetzt je Kanal noch gehen, ohne das Limit zu reißen
+  python3 tools/naechste.py fertig ig:EA-06@2026-12-26T09:30 fb:EA-06@2026-12-26T19:40   geplant eintragen (ohne @Termin = eben sofort gepostet)
+                            weitere: „story:EA-02“ (beide Kanäle), „story-ig:EA-02“ (nur Instagram), „li:EA-02“ (LinkedIn), „reel:ig“ und „reel:fb“
   python3 tools/naechste.py rest                   Vorrat zählen
-Der Feed-Takt gilt für Instagram und Facebook. WA-Posts haben mehrere Bilder (Reihenfolge einhalten), auf LinkedIn als PDF.
+Buffer lässt in 24 Stunden höchstens 35 Posts auf Facebook und 50 auf Instagram zu, Stories und Reels zählen mit. Wir bleiben darunter (GRENZE).
+posting/termine.json hält alle gesendeten und geplanten Zeiten je Kanal. WA-Posts haben mehrere Bilder (Reihenfolge einhalten), auf LinkedIn als PDF.
 """
 import json
 import sys
@@ -19,6 +23,8 @@ RAW = "https://raw.githubusercontent.com/umutcantezgel-cpu/Marketing/"
 ZWEIG = RAW + "claude/epic-sagan-7pyosu/"
 TZ = ("014 008 068 095 099 010 101 075 003 045 072 076 057 005 013 015 016 009 042 046 019 047 043 048 052 053 054 051 061 062 056 069 "
       "082 083 084 070 085 088 094 071 086 098 096 073 100 107 097 074 108 112").split()
+GRENZE = {"instagram": 45, "facebook": 34}
+TAG, TAKT = timedelta(hours=24), timedelta(minutes=30)
 JAHR = ["111", "109", "059"]  # erst ab 1. Januar 2027
 STORY_TZ = "119 118 120 122 065 121 114 123 126 115 124 113 116 125 117".split()
 
@@ -65,18 +71,58 @@ def stories():
         a, b = a[3:], b[1:]
 
 
+def jetzt():
+    return datetime.now(timezone(timedelta(hours=1))).replace(tzinfo=None, microsecond=0)
+
+
+def passt(zeiten, t, kanal):
+    """Bleibt jedes 24-Stunden-Fenster unter der Grenze, wenn t dazukommt?"""
+    alle = sorted(zeiten + [t])
+    return all(sum(e - TAG < x <= e for x in alle) <= GRENZE[kanal] for e in alle if t <= e < t + TAG)
+
+
+def termin(zeiten, ab, kanal):
+    t = ab
+    while True:
+        m = t.hour * 60 + t.minute
+        if 15 < m < 390:
+            t = t.replace(hour=6, minute=30)
+        if passt(zeiten, t, kanal) and all(abs(t - x) >= timedelta(minutes=25) for x in zeiten if x > jetzt()):
+            return t
+        t += timedelta(minutes=10)
+
+
 def main():
-    stand, arg = {"feed": [], "linkedin": [], "story": [], **lade("stand.json", {})}, sys.argv[1:]
+    stand, arg = {"feed": [], "facebook": [], "linkedin": [], "story": [], **lade("stand.json", {})}, sys.argv[1:]
+    zeit = {k: [datetime.fromisoformat(x) for x in v] for k, v in lade("termine.json", {"instagram": [], "facebook": []}).items()}
     if arg[0] == "fertig":
+        ziel = {"ig": ("feed", ["instagram"]), "fb": ("facebook", ["facebook"]), "li": ("linkedin", []), "story": ("story", ["instagram", "facebook"]),
+                "story-ig": ("story", ["instagram"]), "reel": (None, None)}
         for i in arg[1:]:
-            art, i = ("story", i[6:]) if i.startswith("story:") else ("linkedin", i[3:]) if i.startswith("li:") else ("feed", i)
-            if i not in stand[art]:
-                stand[art].append(i)
+            art, i = i.split(":", 1)
+            i, _, wann = i.partition("@")
+            liste, kanaele = ziel[art]
+            if art == "reel":
+                kanaele = [{"ig": "instagram", "fb": "facebook"}[i]]
+            elif i not in stand[liste]:
+                stand[liste].append(i)
+            for k in kanaele:
+                zeit[k].append(datetime.fromisoformat(wann) if wann else jetzt())
+        alt = jetzt() - timedelta(hours=30)
+        zeit = {k: [x.isoformat(timespec="minutes") for x in sorted(v) if x > alt] for k, v in zeit.items()}
         (P / "stand.json").write_text(json.dumps(stand, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        (P / "termine.json").write_text(json.dumps(zeit, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        return
+    if arg[0] == "frei":
+        for k, v in zeit.items():
+            n, v = 0, list(v)
+            while n < 20 and passt(v, jetzt(), k):
+                n, v = n + 1, v + [jetzt()]
+            print(k, n, "sofort möglich,", sum(x > jetzt() - TAG and x <= jetzt() for x in zeit[k]), "in den letzten 24 Stunden,", sum(x > jetzt() for x in zeit[k]), "geplant")
         return
     f, s = [x for x in feed() if x["id"] not in stand["feed"]], [x for x in stories() if x["id"] not in stand["story"]]
     if arg[0] == "rest":
-        print(len(f), "Feed-Posts,", len(s), "Stories,", len([x for x in feed() if x["id"] not in stand["linkedin"]]), "für LinkedIn")
+        print(len(f), "für Instagram,", len([x for x in feed() if x["id"] not in stand["facebook"]]), "für Facebook,", len(s), "Stories,", len([x for x in feed() if x["id"] not in stand["linkedin"]]), "für LinkedIn")
     elif arg[0] == "linkedin":
         t = datetime.fromisoformat(arg[2])
         for x in [x for x in feed() if x["id"] not in stand["linkedin"]][:int(arg[1])]:
@@ -91,15 +137,17 @@ def main():
         for x in s[:int(arg[1])]:
             print(json.dumps(x, ensure_ascii=False))
     else:
-        t = datetime.fromisoformat(arg[1]) if len(arg) > 1 else None
-        for x in f[:int(arg[0])]:
-            if t:
-                if t.hour * 60 + t.minute > 15 and t.hour * 60 + t.minute < 390:
-                    t = t.replace(hour=6, minute=30)
-                x = {"dueAt": t.isoformat() + "+01:00", **x}
-                t += timedelta(minutes=30)
-            x["andere"] = x["andere"].replace("{netz}", "facebook")
-            print(json.dumps(x, ensure_ascii=False))
+        k = arg[0]
+        f = [x for x in feed() if x["id"] not in stand["feed" if k == "instagram" else "facebook"]]
+        v = zeit[k]
+        for x in f[:int(arg[1])]:
+            t = termin(v, max([y + TAKT for y in v if y > jetzt()] + [jetzt() + timedelta(minutes=10)]) if not v or max(v) > jetzt() else jetzt() + timedelta(minutes=10), k)
+            v = v + [t]
+            x["text"] = x["instagram"] if k == "instagram" else x["andere"].replace("{netz}", "facebook")
+            x["bild"] = x["bild_ig"] if k == "instagram" else x["bild_fl"] or x["bild_ig"]
+            for y in ("instagram", "andere", "bild_ig", "bild_fl", "pdf"):
+                x.pop(y, None)
+            print(json.dumps({"dueAt": t.isoformat(timespec="seconds") + "+01:00", **x}, ensure_ascii=False))
 
 
 if __name__ == "__main__":
