@@ -2,10 +2,11 @@
 """Was kommt als Nächstes in Buffer? Reihenfolge und Stand für Tezgel.
 
   python3 tools/naechste.py 6 2026-12-26T06:30     nächste 6 Feed-Posts mit Terminen im 30-Minuten-Takt (Nachtpause 00:15 bis 06:30)
+  python3 tools/naechste.py linkedin 3 2026-12-28T08:00   nächste 3 für LinkedIn (nur 5 pro Tag: 08, 11, 14, 17, 20 Uhr, mehr lehnt LinkedIn ab)
   python3 tools/naechste.py story 4                nächste 4 Stories
-  python3 tools/naechste.py fertig EA-01 TZ-060    als angelegt eintragen (Feed), „story:EA-02“ für Stories
+  python3 tools/naechste.py fertig EA-01 TZ-060    als angelegt eintragen (Feed), „story:EA-02“ für Stories, „li:EA-02“ für LinkedIn
   python3 tools/naechste.py rest                   Vorrat zählen
-Texte: {netz} durch facebook oder linkedin ersetzen; Instagram hat einen eigenen Text.
+Der Feed-Takt gilt für Instagram und Facebook. WA-Posts haben mehrere Bilder (Reihenfolge einhalten), auf LinkedIn als PDF.
 """
 import json
 import sys
@@ -35,12 +36,16 @@ def feed():
     heute = datetime.now(timezone(timedelta(hours=1))).date().isoformat()
     if heute >= "2027-01-01":
         b = [tz["TZ-" + i] for i in JAHR] + b
-    reihe = []
-    while a or b:
-        reihe += a[:1] + b[:1]
-        a, b = a[1:], b[1:]
+    reihe, w = [], lade("wissen.json", [])
+    while a or b or w:
+        reihe += w[:1] + a[:2] + b[:2]
+        a, b, w = a[2:], b[2:], w[1:]
     for p in reihe:
         t = p["texte"]
+        if p["id"].startswith("WA"):
+            yield {"id": p["id"], "echt": True, "instagram": t["instagram"], "andere": t["facebook"].replace("utm_source=facebook", "utm_source={netz}"),
+                   "bild_ig": [ZWEIG + x for x in p["bilder"]], "bild_fl": None, "alt": p["alt"], "pdf": ZWEIG + p["pdf"], "titel": p["titel"]}
+            continue
         echt = p["id"].startswith("EA")
         yield {"id": p["id"], "echt": echt, "instagram": t["instagram"], "andere": t["facebook"].replace("utm_source=facebook", "utm_source={netz}"),
                "bild_ig": [ZWEIG + p["bild"]] if echt else [RAW + "main/" + x.split("/main/")[-1] for x in p["bilder_instagram"]],
@@ -61,17 +66,27 @@ def stories():
 
 
 def main():
-    stand, arg = lade("stand.json", {"feed": [], "story": []}), sys.argv[1:]
+    stand, arg = {"feed": [], "linkedin": [], "story": [], **lade("stand.json", {})}, sys.argv[1:]
     if arg[0] == "fertig":
         for i in arg[1:]:
-            art, i = ("story", i[6:]) if i.startswith("story:") else ("feed", i)
+            art, i = ("story", i[6:]) if i.startswith("story:") else ("linkedin", i[3:]) if i.startswith("li:") else ("feed", i)
             if i not in stand[art]:
                 stand[art].append(i)
         (P / "stand.json").write_text(json.dumps(stand, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         return
     f, s = [x for x in feed() if x["id"] not in stand["feed"]], [x for x in stories() if x["id"] not in stand["story"]]
     if arg[0] == "rest":
-        print(len(f), "Feed-Posts,", len(s), "Stories")
+        print(len(f), "Feed-Posts,", len(s), "Stories,", len([x for x in feed() if x["id"] not in stand["linkedin"]]), "für LinkedIn")
+    elif arg[0] == "linkedin":
+        t = datetime.fromisoformat(arg[2])
+        for x in [x for x in feed() if x["id"] not in stand["linkedin"]][:int(arg[1])]:
+            x["text"] = x.pop("andere").replace("{netz}", "linkedin")
+            x["bild"] = x.pop("bild_fl") or x["bild_ig"]
+            if "pdf" in x:
+                x.pop("bild"), x.pop("alt")
+            x.pop("instagram"), x.pop("bild_ig")
+            print(json.dumps({"dueAt": t.isoformat() + "+01:00", **x}, ensure_ascii=False))
+            t = t + timedelta(hours=3) if t.hour < 20 else (t + timedelta(days=1)).replace(hour=8)
     elif arg[0] == "story":
         for x in s[:int(arg[1])]:
             print(json.dumps(x, ensure_ascii=False))
@@ -83,6 +98,7 @@ def main():
                     t = t.replace(hour=6, minute=30)
                 x = {"dueAt": t.isoformat() + "+01:00", **x}
                 t += timedelta(minutes=30)
+            x["andere"] = x["andere"].replace("{netz}", "facebook")
             print(json.dumps(x, ensure_ascii=False))
 
 
