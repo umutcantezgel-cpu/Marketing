@@ -3,5 +3,20 @@
  "story:TZ-120": "6b2eb6b5514d5c2662e393fc",
  "EA-07": "6b2eba2ec070b81a60d2f1f5",
  "EA-08": "6b2ee35010d868e3ebd4b4bf",
- "li:WA-01": "6b2ee3517a06cb8c3980880c"
+ "li:WA-01": "6b2ee3517a06cb8c3980880c",
+ "ig:TZ-101": "6b2ef962514d5c2662e3e260",
+ "fl:TZ-101": "6b2ef963c070b81a60d33ce0",
+ "ig:TZ-075": "6b2ef9647a06cb8c3980a160",
+ "fl:TZ-075": "6b2ef965514d5c2662e3e261",
+ "WA-05": [
+  "6b2ef96610d868e3ebd4cddf",
+  "6b2ef967c070b81a60d33ce6",
+  "6b2ef9671f019993af96a2ec",
+  "6b2ef9681d8c8e1d2d315603",
+  "6b2ef96910d868e3ebd4cde3",
+  "6b2ef96a7a06cb8c3980a167",
+  "6b2ef96b1d8c8e1d2d315604"
+ ],
+ "EA-09": "6b2ef96c37cd74197966caa1",
+ "EA-10": "6b2ef96d10d868e3ebd4cdea"
 }
