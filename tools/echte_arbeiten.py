@@ -76,6 +76,40 @@ DATEN = """
 58|nb-105|Rinne vor der Sitzbank|Die Duschrinne verläuft direkt vor der gefliesten Bank mit Mosaikfront. Der Boden in brauner Marmoroptik liegt in einer Fläche.|/bad/barrierefreies-bad|bad
 59|bad-beleg-3|Landhausbad mit Ornamentboden|Dunkles Holz, goldener Spiegel und Ornamentfliesen in Schwarz und Beige. Zusammen ein Bad mit Charakter.|/bad/badsanierung|bad
 60|entstehung-dusche-1|Duschboden im Bau|Große Fliesen, schräg zum Ablauf geschnitten und mit Klemmen gesichert. Hier entscheidet sich, ob das Wasser später richtig abläuft.|/bad/barrierefreies-bad|bad
+61|start-galerie-3|Anthrazit auf dem Balkon|Rechteckige Fliesen in Anthrazit, jede Reihe um eine halbe Fliese versetzt. Die hellen Fugen zeichnen das Muster nach.|/balkon-terrasse/balkonsanierung|balkon
+62|nb-119>nb-117|Vom Auslegen zur fertigen Dusche|Links liegen Fliesen und Mosaikband zur Probe aus. Rechts das Ergebnis: Dusche mit Mosaikstreifen, Mosaikboden und Duschrinne hinter Glas.|/bad/badsanierung|bad
+63|nb-086|Wanne vorn, Dusche hinten|Eine Trennwand mit zwei Nischen teilt das Bad: vorn die eingeflieste Wanne, dahinter die Dusche mit Glaswand.|/bad/badsanierung|bad
+64|leistungen-untergrund|Erst abdichten, dann fliesen|Das blaue Dichtband an den Rändern sieht später niemand mehr. Es schützt die Ecken zwischen Boden und Wand vor Wasser, bevor die erste Fliese liegt.|/untergrund-abdichtung|balkon
+65|nb-024>nb-023|Vom rohen Boden zur Betonoptik|Links die Gewebebahnen auf dem Untergrund, rechts der neue Boden in dunkler Betonoptik. Derselbe Raum, kurz nach dem Verlegen.|/fliesen/grossformat|fliesen
+66|nb-007|Das lag unter den alten Fliesen|Rote Fliesen auf dickem Mörtelbett. Erst wenn alles heraus ist, sieht man den echten Untergrund und kann den neuen Boden richtig aufbauen.|/untergrund-abdichtung|treppe
+67|nb-014|Taupe, Holzoptik und Licht am Spiegel|Große Wandfliesen in Taupe in der Dusche, dazu ein Boden in Holzoptik. Warme Farben machen das Bad wohnlich.|/bad/badsanierung|bad
+68|nb-079|Dachterrasse von oben|Graue Fliesen im versetzten Verband, rundherum das weiße Geländer. Von oben sieht man, wie gleichmäßig das Muster läuft.|/balkon-terrasse|balkon
+69|nb-030|WC und Dusche, ein Boden|Links Platz für das WC, rechts die Dusche ohne Stufe mit Rinne und Nische. Große Fliesen in Betonoptik verbinden beides. Hier noch vor dem Einbau der Sanitärteile.|/bad/barrierefreies-bad|bad
+70|nb-126|Travertin über der Wanne|Naturstein, diagonal verlegt und dunkel eingerahmt. Bei Stein ist jedes Stück anders, deshalb wird vorher sortiert und ausgelegt.|/naturstein|naturstein
+71|nb-046|Die Rinne sitzt an der Wand|So fällt der Duschboden nur in eine Richtung, und große graue Fliesen laufen ohne schräge Schnitte durch. Die Armaturen fehlen hier noch.|/blog/duschrinne-oder-punktablauf|bad
+72|start-lage-treppe|Hauseingang in Beige|Stufen und Podest aus einem Guss, mit beigen Fliesen bis an die Haustür. Der erste Eindruck zählt.|/treppen/aussentreppe|treppe
+73|nb-010|So fängt ein neues WC an|Altes heraus, Estrich frei, Leitungen an ihrem Platz. Man sieht noch den Abdruck des alten WCs. Ab hier wird neu aufgebaut.|/blog/gaeste-wc-fliesen|bad
+74|nb-065|Ablage über der Badewanne|Eine Nische in der Wand statt Flaschen auf dem Wannenrand. Metallprofile fassen die Kanten sauber ein.|/blog/wandnischen-dusche-planen|bad
+75|nb-073|Balkon in Steinoptik|Beige Fliesen, ein Sockel aus derselben Fliese und ein Kantenprofil am Übergang zur Treppe. Solche Details entscheiden, wie sauber es am Ende aussieht.|/balkon-terrasse/balkonsanierung|balkon
+76|nb-053|Fugen, die durchlaufen|Helle Wandfliesen im Querformat, jede Fuge trifft die nächste. Dazu ein ruhiger grauer Boden.|/bad/fliesen|bad
+77|nb-109|Rauten im Bad|Beige Fliesen, diagonal verlegt, mit Rautenbordüre und gefliester Fensterbank. Das kostet mehr Schnitte und lohnt sich.|/fliesen/verlegemuster|bad
+78|nb-063|Heller Flur mit großen Fliesen|Helle Bodenfliesen im Großformat, passend bis an die Treppe geschnitten. Die Treppe bleibt während der Arbeit abgedeckt.|/fliesen/grossformat|fliesen
+79|badsanierung-beleg-2|Dunkles Bad mit Mosaikboden|Wanne mit dunkler Verkleidung, daneben die Dusche mit Glaswand. Der Mosaikboden gibt Halt, auch wenn es nass ist.|/bad/badsanierung|bad
+80|nb-091|So bleibt jede Platte auf einer Höhe|Dusche im Bau mit großen Fliesen in Anthrazit. Das Nivelliersystem hält die Kanten gleich hoch, bis der Kleber fest ist.|/fliesen/verlegetechnik|bad
+81|ort-terrasse-erdtoene|Terrasse in Erdtönen|Rustikale Fliesen in warmen Farben, direkt am Pflanzbeet. Passt zum Garten und bleibt pflegeleicht.|/balkon-terrasse|balkon
+82|nb-031|Vier Schnitte, ein Ablauf|Der Duschboden fällt von allen Seiten zum Ablauf. Deshalb laufen die Schnitte diagonal genau auf ihn zu. Graue Fliesen in Betonoptik an Wand und Boden.|/bad/barrierefreies-bad|bad
+83|badsanierung-beleg-1|Streifen auf der Badewanne|Ein dunkler Streifen läuft über Wand und Wannenverkleidung. Kleine Idee, große Wirkung.|/bad/fliesen|bad
+84|nb-054|Neuer Boden mit Blick ins Feld|Große helle Fliesen in einem Raum im Ausbau. Der Sockel kommt noch, dann ist der Boden fertig.|/fliesen/neubau|fliesen
+85|nb-127|Ein Fenster im Rahmen aus Stein|Travertin diagonal verlegt, dunkler Stein als Rahmen und eine Fensterbank aus demselben Material.|/naturstein|naturstein
+86|nb-020|Dunkler Boden, helle Wände|Ein klarer Kontrast: große dunkle Bodenfliesen, helle Wandfliesen und eine Dusche mit Rinne. Hier vor dem Einbau der Sanitärteile.|/bad/fliesen|bad
+87|nb-096|Holzoptik, quer verlegt|Fliesen in Holzoptik an der Wand, sauber an die weiße Wand daneben angeschlossen. Sieht warm aus und verträgt Wasser.|/fliesen/holzoptik|fliesen
+88|nb-060|Dusche in der Nische|Ohne Stufe, mit Duschrinne und gefliester Trennwand. Die großen Wandfliesen in Steinoptik sind hier noch nicht verfugt.|/bad/barrierefreies-bad|bad
+89|balkon-beleg-2|Balkon in warmem Rosébraun|Gerade verlegt, Fuge auf Fuge. Eine Farbe, die auch an grauen Tagen freundlich wirkt.|/balkon-terrasse/balkonsanierung|balkon
+90|nb-018|Blauer Boden im Bad|Mut zur Farbe: Boden in blauer Marmoroptik, dazu weiße Wände und eine schlichte Duschecke.|/bad/fliesen|bad
+91|ort-gaeste-wc|Gäste-WC mit Metrofliesen|Kleine weiße Metrofliesen, WC und Bidet an der Wand. Auch ein kleiner Raum kann etwas hermachen.|/blog/gaeste-wc-fliesen|bad
+92|nb-092|Nische mit Profil|Duschecke mit beigen Wandfliesen. Die Metallprofile an Nische und Kanten sind schon drin, die Armatur kommt noch.|/blog/wandnischen-dusche-planen|bad
+93|nb-111|Badewanne mit Bordüre|Geflieste Wannenschürze, Rautenbordüre und halbhohe Wände, diagonal verlegt. Klassisch und zeitlos.|/bad/badsanierung|bad
+94|nb-118|Glastür, Nische und halbhohe Wand|Links die Dusche mit Glastür und Nische, daneben eine halbhohe Vorwand mit schmalen Fliesen in Anthrazit als Akzent.|/bad/badsanierung|bad
 """.strip()
 
 TAGS = {
@@ -86,7 +120,7 @@ TAGS = {
     "naturstein": "#naturstein #mosaik #marmor #travertin #fliesenleger",
 }
 # Fotos, bei denen der Boden wichtig ist: Ausschnitt unten statt mittig
-UNTEN = {"barrierefrei-einstieg", "leistungen-einstieg", "nb-101", "nb-071", "nb-022"}
+UNTEN = {"nb-063", "nb-046", "barrierefrei-einstieg", "leistungen-einstieg", "nb-101", "nb-071", "nb-022"}
 ORT_TAGS = ["#aßlar #wetzlar #lahndill #mittelhessen", "#gießen #wetzlar #mittelhessen #hessen",
             "#herborn #dillenburg #solms #lahndill", "#braunfels #limburg #wetzlar #mittelhessen"]
 RUF = ["Haben Sie etwas Ähnliches vor? Der Termin vor Ort ist kostenfrei", "Kostenfreier Termin vor Ort und Angebot mit festem Preis",
@@ -144,7 +178,8 @@ def main():
     if "bilder" in sys.argv:
         tmp = Path(sys.argv[sys.argv.index("bilder") + 1])
         tmp.mkdir(parents=True, exist_ok=True)
-        for e in out:
+        ab = sys.argv[sys.argv.index("bilder") + 2] if len(sys.argv) > sys.argv.index("bilder") + 2 else ""  # nur ab dieser Nummer, z. B. EA-61
+        for e in [e for e in out if e["id"] >= ab]:
             (tmp / f"{e['id']}.html").write_text(html(e, kat), encoding="utf-8")
         js = tmp / "r.js"
         js.write_text("""const {chromium}=require('playwright');const fs=require('fs');(async()=>{const[,,d,o]=process.argv;
