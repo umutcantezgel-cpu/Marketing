@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-24T20:42+01:00",
+ "stand": "2026-12-25T10:42+01:00",
  "eintraege": [
   {
    "id": "TT-T01",
@@ -76,7 +76,7 @@
   {
    "id": "TT-S09",
    "datum": "2026-12-28",
-   "status": "offen",
+   "status": "geplant",
    "zeit": "19:15",
    "titel": "Boutique-Website",
    "slides": 6
