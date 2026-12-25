@@ -1,7 +1,6 @@
 {
  "hinweis": "Schon in Buffer hochgeladene Bilder (Asset-IDs), noch nicht unbedingt gepostet. ig = Instagram, fl = Facebook/LinkedIn, ohne Zusatz = alle Kanäle.",
  "story:TZ-120": "6b2eb6b5514d5c2662e393fc",
- "EA-03": "6b2eb97b7a06cb8c398055c8",
  "TZ-068": {
   "ig": "6b2eba2537cd741979667fdb",
   "fl": "6b2eba26c070b81a60d2f1eb"
@@ -15,5 +14,21 @@
   "fl": "6b2eba30514d5c2662e39831"
  },
  "EA-06": "6b2eba2937cd741979667fe5",
- "EA-07": "6b2eba2ec070b81a60d2f1f5"
+ "EA-07": "6b2eba2ec070b81a60d2f1f5",
+ "TZ-010": {
+  "ig": "6b2ed14f37cd741979669bab",
+  "fl": "6b2ed150c070b81a60d30dfb"
+ },
+ "story:EA-10": "6b2ed151c070b81a60d30dfc",
+ "story:EA-12": "6b2ed15210d868e3ebd49f4b",
+ "story:EA-13": "6b2ed15237cd741979669bb0",
+ "WA-03": [
+  "6b2ed1536744d51de7458c74",
+  "6b2ed1546744d51de7458c77",
+  "6b2ed155514d5c2662e3b434",
+  "6b2ed15637cd741979669bb2",
+  "6b2ed15710d868e3ebd49f4e",
+  "6b2ed15837cd741979669bb5",
+  "6b2ed1596744d51de7458c7b"
+ ]
 }
