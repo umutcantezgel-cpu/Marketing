@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25T10:42+01:00",
+ "stand": "2026-12-25T20:41+01:00",
  "eintraege": [
   {
    "id": "TT-T01",
@@ -52,7 +52,7 @@
   {
    "id": "TT-T07",
    "datum": "2026-12-25",
-   "status": "geplant",
+   "status": "veroeffentlicht",
    "zeit": "11:45",
    "titel": "Welche Website braucht dein Betrieb?",
    "slides": 6
