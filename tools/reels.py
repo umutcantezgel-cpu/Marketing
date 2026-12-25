@@ -25,6 +25,15 @@ REELS = {
     "R6": ("Mosaik und Naturstein von Hand gesetzt", ["nb-102|Ofenwand aus Bruchmosaik", "nb-123|Kamin mit weißem Marmor", "nb-125|Travertin an der Wanne", "nb-110|Runde Mosaikwand", "nb-103|Türrahmen aus Mosaik"]),
     "R7": ("Mut zur Farbe im Bad", ["nb-001|Grüne Marmoroptik", "nb-045|Grüne Stäbchen", "nb-047|Altrosa", "nb-017|Blauer Boden", "badsanierung-einstieg|Blaue Ornamente"]),
     "R8": ("So sieht es vor der Fuge aus", ["nb-093|Klemmen halten alles eben", "nb-098|Nischen in der Duschwand", "entstehung-dusche-1|Schnitte zum Ablauf", "nb-095|Ausschnitte fürs WC", "nb-094|Fischgrät an der Wand"]),
+    # Tipp-Reels: Foto|Überschrift|Satz (Aussagen von tezgel.de)
+    "R9": ("Nische in der Dusche: fünf Tipps", ["nb-098|Früh entscheiden|Am einfachsten geht es in einer Vorwand.", "nb-026|Auf die Fugen abstimmen|So bleiben keine schmalen Reststücke.", "nb-048|Nicht unter die Kopfbrause|Sonst stehen die Flaschen im Wasser.", "nb-082|Gut erreichbar|Zwischen Hüfte und Schulter.", "nb-090|Die Kante schützen|Zum Beispiel mit einem Metallprofil."]),
+    "R10": ("Treppe fliesen: fünf Tipps", ["start-beleg-treppe|Jede Stufe einzeln messen|Treppen haben Maßabweichungen.", "kontakt-eingang|Die Kante schützen|Ein Profil beugt Abplatzungen vor.", "nb-076|Stufen gut sichtbar machen|Zum Beispiel mit dunklen Profilen.", "ref-nachher|Matt statt glänzend|Matte Fliesen geben mehr Halt.", "nb-008|Draußen: frostfest|Und das Wasser muss ablaufen können."]),
+    "R11": ("Große Fliesen: darauf kommt es an", ["nb-093|Der Boden muss eben sein|Große Platten gleichen nichts aus.", "nb-091|Klemmen halten die Höhe|Bis der Kleber fest ist.", "nb-061|Weniger Fugen|Der Raum wirkt ruhiger.", "nb-046|Auch in der Dusche|Weniger Fugen heißt weniger putzen.", "nb-058|Ganz ohne Fugen geht es nicht|Am Rand müssen sie bleiben."]),
+    "R12": ("Welches Muster passt zu Ihnen?", ["nb-054|Gerade Fugen|Ruhig und klar.", "start-galerie-3|Versetzt|Klassisch und lebendig.", "nb-094|Fischgrät|Ausdrucksstark, auch an der Wand.", "nb-112|Römischer Verband|Mehrere Formate, ein Muster.", "nb-038|Schräg verlegt|Lässt schmale Räume breiter wirken."]),
+    "R13": ("Duschrinne oder Punktablauf?", ["nb-085|Punktablauf|Gefälle von allen Seiten.", "nb-031|Diagonale Schnitte|So findet das Wasser zum Ablauf.", "nb-038|Mosaik passt gut dazu|Kleine Steine folgen dem Gefälle.", "nb-048|Duschrinne|Gefälle in eine Richtung.", "nb-026|Große Fliesen laufen durch|Die Fläche wirkt ruhiger."]),
+    "R14": ("Marmor oder Marmoroptik?", ["nb-123|Echter Marmor|Jeder Stein ist ein Unikat.", "referenzen-einstieg|Marmoroptik in Weiß|Eine Fliese, einfacher zu pflegen.", "nb-070|In Schwarz|Dunkel mit heller Äderung.", "nb-001|In Grün|Eine Wand als Blickfang.", "nb-017|In Blau|Hier auf dem Boden."]),
+    "R15": ("Kleines Bad: fünf Ideen", ["nb-064|Größere Fliesen nehmen|Weniger Fugen, mehr Ruhe.", "nb-082|Nischen statt Regal|Platz fürs Shampoo, der nicht stört.", "nb-101|Eine Wand betonen|Hier mit kleinen Stäbchen.", "start-dusche|Glas statt Vorhang|So bleibt der Raum offen.", "nb-022|Die Dachschräge nutzen|Hier passt die Badewanne darunter."]),
+    "R16": ("Terrasse und Balkon: fünf Tipps", ["balkon-einstieg-hell|Nur frostfeste Platten|Lassen Sie sich den Nachweis zeigen.", "nb-088|Offene Fugen|Der Regen läuft sofort ab.", "balkon-stelzlager|Platten auf Stelzlagern|Das geht ganz ohne Mörtel.", "nb-078|Auf die Ränder achten|Undicht wird es meist dort.", "start-beleg-terrasse|Griffig bei Regen|Raue Fliesen geben mehr Halt."]),
 }
 CSS = """@font-face{font-family:A;src:url(%s);font-weight:100 900}*{margin:0;box-sizing:border-box}
 body{width:1080px;height:1920px;font-family:A;color:#0f172a;position:relative;overflow:hidden}
@@ -32,6 +41,8 @@ body{width:1080px;height:1920px;font-family:A;color:#0f172a;position:relative;ov
 .t img{height:96px;display:block;margin-left:-6px}h1{font-size:74px;line-height:1.05;font-weight:740;letter-spacing:-.02em;margin-top:22px;text-wrap:balance}
 .c{position:absolute;left:48px;top:548px;background:#fff;padding:16px 26px 18px;font-size:44px;font-weight:650;border-radius:5px}
 .c.r{background:#dc2626;color:#fff}.u{position:absolute;left:48px;bottom:360px;background:#0f172a;color:#fff;padding:18px 28px 20px;font-size:46px;font-weight:650;border-radius:5px}
+.k{position:absolute;left:48px;right:150px;bottom:370px;background:#fff;border-left:14px solid #dc2626;padding:34px 40px 38px;border-radius:5px}
+.k h2{font-size:66px;line-height:1.08;font-weight:740;letter-spacing:-.02em;text-wrap:balance}.k h2 i{font-style:normal;color:#dc2626;margin-right:.32em}.k p{font-size:44px;line-height:1.3;margin-top:14px;font-weight:520;color:#1e2a44}
 .e{position:absolute;inset:0;background:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 90px 160px;border-top:24px solid #dc2626}
 .e img{width:760px;margin-left:-12px}.e h1{font-size:92px;margin-top:70px}.e p{font-size:58px;line-height:1.4;margin-top:44px;font-weight:560}.e b{color:#dc2626;font-weight:740}"""
 
@@ -79,7 +90,14 @@ def reel(args):
     titel, teile = REELS[rid]
     kat, tmp = katalog(), Path(ziel) / f"_{rid}"
     szenen, seiten = [], {"ende": f'<div class=e><img src="{(WEB / "public/images/logo/tezgel-logo.png").as_uri()}"><h1>Termin vor Ort, kostenfrei</h1><p><b>tezgel.de</b><br>06441 / 44 83 567</p></div>'}
-    for t in teile:
+    for nr, t in enumerate(teile, 1):
+        if t.count("|") == 2:  # Tipp mit Überschrift und Satz
+            b, h, satz = t.split("|")
+            key = f"s{len(szenen)}"
+            zahl = f"<i>{nr}</i>" if "fünf" in titel else ""
+            seiten[key] = f"{kopf(titel)}<div class=k><h2>{zahl}{h}</h2><p>{satz}</p></div>"
+            szenen.append((foto(kat[b][0]), key, 2.7, 0.4))
+            continue
         b, txt = t.split("|")
         q = b.split(">")
         for n, x in enumerate(q):
