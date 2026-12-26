@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25T20:41+01:00",
+ "stand": "2026-12-26T20:42+01:00",
  "eintraege": [
   {
    "id": "TT-T01",
@@ -60,7 +60,7 @@
   {
    "id": "TT-S03",
    "datum": "2026-12-26",
-   "status": "geplant",
+   "status": "veroeffentlicht",
    "zeit": "11:45",
    "titel": "Von der Visitenkarte zur Terminbuchung",
    "slides": 7
@@ -84,7 +84,7 @@
   {
    "id": "TT-T06",
    "datum": "2026-12-29",
-   "status": "offen",
+   "status": "geplant",
    "zeit": "19:15",
    "titel": "So entsteht eine Website",
    "slides": 6

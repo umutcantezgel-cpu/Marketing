@@ -17,9 +17,9 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 
 | Kanal | Posts | erster Termin | letzter Termin | eingeplant oder veröffentlicht |
 | --- | --- | --- | --- | --- |
-| linkedin | 93 | 2026-12-15 18:00 | 2027-01-07 10:30 | 46 |
-| twitter | 93 | 2026-12-15 17:45 | 2027-01-02 08:30 | 69 |
-| tiktok | 77 | 2026-12-15 21:30 | 2027-01-06 21:30 | 33 |
+| linkedin | 93 | 2026-12-15 18:00 | 2027-01-07 10:30 | 50 |
+| twitter | 93 | 2026-12-15 17:45 | 2027-01-02 08:30 | 75 |
+| tiktok | 77 | 2026-12-15 21:30 | 2027-01-06 21:30 | 38 |
 
 | Termin | Kanal | Post | Titel | Status |
 | --- | --- | --- | --- | --- |
@@ -66,13 +66,13 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 | 2026-12-25 10:00 | linkedin | CD-073 | Montag, 8 Uhr | veroeffentlicht |
 | 2026-12-25 15:00 | linkedin | CD-056 | Website von 2015? | veroeffentlicht |
 | 2026-12-25 17:30 | linkedin | CD-W008 | Bad & Energie: Wärmepumpen-Jobs | veroeffentlicht |
-| 2026-12-26 10:00 | linkedin | CD-066 | Einzugsgebiet | geplant |
-| 2026-12-26 15:00 | linkedin | CD-059 | 30 Plugins zu 0 | geplant |
-| 2026-12-26 17:30 | linkedin | CD-W011 | AKAN Dienstleistung: Leistungen | geplant |
-| 2026-12-27 10:00 | linkedin | CD-K5 | Was der Website-Check prüft | offen |
-| 2026-12-27 15:00 | linkedin | CD-020 | Boutique | offen |
-| 2026-12-27 17:30 | linkedin | CD-047 | Notfall: Ruhe bewahren | offen |
-| 2026-12-28 08:00 | linkedin | CD-076 | Humor: PHP 8.2 nach Silvester | offen |
+| 2026-12-26 10:00 | linkedin | CD-066 | Einzugsgebiet | veroeffentlicht |
+| 2026-12-26 15:00 | linkedin | CD-059 | 30 Plugins zu 0 | veroeffentlicht |
+| 2026-12-26 17:30 | linkedin | CD-W011 | AKAN Dienstleistung: Leistungen | veroeffentlicht |
+| 2026-12-27 10:00 | linkedin | CD-K5 | Was der Website-Check prüft | geplant |
+| 2026-12-27 15:00 | linkedin | CD-020 | Boutique | geplant |
+| 2026-12-27 17:30 | linkedin | CD-047 | Notfall: Ruhe bewahren | geplant |
+| 2026-12-28 08:00 | linkedin | CD-076 | Humor: PHP 8.2 nach Silvester | geplant |
 | 2026-12-28 10:30 | linkedin | CD-W014 | Batherm Haustechnik: Kostenlose Erstberatung | offen |
 | 2026-12-28 14:30 | linkedin | CD-051 | Lokal gefunden werden | offen |
 | 2026-12-28 16:15 | linkedin | CD-107 | Wem gehört deine Domain? | offen |
@@ -178,19 +178,19 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 | 2026-12-25 15:15 | twitter | CD-052 | Website und Profil im Einklang | veroeffentlicht |
 | 2026-12-25 17:45 | twitter | CD-W024 | Talia Boutique: Journal | veroeffentlicht |
 | 2026-12-25 20:15 | twitter | CD-108 | Strukturierte Daten | veroeffentlicht |
-| 2026-12-26 08:30 | twitter | CD-W029 | Memo BauT: Leistung Landschaftsbau | geplant |
-| 2026-12-26 10:15 | twitter | CD-060 | Café: gut sichtbar auf der Karte | geplant |
-| 2026-12-26 13:30 | twitter | CD-081 | Wer macht die Updates? | geplant |
-| 2026-12-26 15:15 | twitter | CD-053 | Jede Seite führt zur Anfrage | geplant |
-| 2026-12-26 17:45 | twitter | CD-W003 | Fliesenverlegung Tezgel: Fliesen-Konfigurator | geplant |
-| 2026-12-26 20:15 | twitter | CD-109 | Zu große Fotos | geplant |
+| 2026-12-26 08:30 | twitter | CD-W029 | Memo BauT: Leistung Landschaftsbau | veroeffentlicht |
+| 2026-12-26 10:15 | twitter | CD-060 | Café: gut sichtbar auf der Karte | veroeffentlicht |
+| 2026-12-26 13:30 | twitter | CD-081 | Wer macht die Updates? | veroeffentlicht |
+| 2026-12-26 15:15 | twitter | CD-053 | Jede Seite führt zur Anfrage | veroeffentlicht |
+| 2026-12-26 17:45 | twitter | CD-W003 | Fliesenverlegung Tezgel: Fliesen-Konfigurator | veroeffentlicht |
+| 2026-12-26 20:15 | twitter | CD-109 | Zu große Fotos | veroeffentlicht |
 | 2026-12-27 08:30 | twitter | CD-061 | Branche Handwerk: Konfigurator | geplant |
-| 2026-12-27 10:15 | twitter | CD-W006 | Rêve Pur: Preise und Zeiten | offen |
-| 2026-12-27 13:30 | twitter | CD-082 | WordPress gepflegt weiterbetreiben | offen |
-| 2026-12-27 15:15 | twitter | CD-098 | FAQ für Kunden und KI | offen |
-| 2026-12-27 17:45 | twitter | CD-110 | Alt-Text erklärt | offen |
-| 2026-12-27 20:15 | twitter | CD-W009 | Bad & Energie: Bewerbung | offen |
-| 2026-12-28 08:30 | twitter | CD-062 | Branche Makler | offen |
+| 2026-12-27 10:15 | twitter | CD-W006 | Rêve Pur: Preise und Zeiten | geplant |
+| 2026-12-27 13:30 | twitter | CD-082 | WordPress gepflegt weiterbetreiben | geplant |
+| 2026-12-27 15:15 | twitter | CD-098 | FAQ für Kunden und KI | geplant |
+| 2026-12-27 17:45 | twitter | CD-110 | Alt-Text erklärt | geplant |
+| 2026-12-27 20:15 | twitter | CD-W009 | Bad & Energie: Bewerbung | geplant |
+| 2026-12-28 08:30 | twitter | CD-062 | Branche Makler | geplant |
 | 2026-12-28 10:15 | twitter | CD-083 | Backup zurückspielen | offen |
 | 2026-12-28 13:30 | twitter | CD-W012 | AKAN Dienstleistung: Referenzen (Vorher/Nachher) | offen |
 | 2026-12-28 15:15 | twitter | CD-099 | Anfahrt und Parken | offen |
@@ -238,15 +238,15 @@ im Branch `claude/social-media-posting-setup-b4ochg`; dieses Werkzeug fasst nur 
 | 2026-12-25 14:30 | tiktok | CD-076 | Humor: PHP 8.2 nach Silvester | veroeffentlicht |
 | 2026-12-25 17:30 | tiktok | CD-W002 | Fliesenverlegung Tezgel: Termin vereinbaren | veroeffentlicht |
 | 2026-12-25 20:30 | tiktok | CD-116 | Story: Umfrage Backup | veroeffentlicht |
-| 2026-12-26 09:00 | tiktok | CD-021 | Kanzlei/Praxis | geplant |
-| 2026-12-26 14:30 | tiktok | CD-048 | 3 Fragen an deinen Hoster | geplant |
-| 2026-12-26 17:30 | tiktok | CD-W005 | Rêve Pur: Terminanfrage | geplant |
-| 2026-12-26 20:30 | tiktok | CD-108 | Strukturierte Daten | geplant |
-| 2026-12-27 09:00 | tiktok | CD-117 | Story: In KI-Antworten genannt? | offen |
-| 2026-12-27 14:30 | tiktok | CD-W008 | Bad & Energie: Wärmepumpen-Jobs | offen |
-| 2026-12-27 17:30 | tiktok | CD-W011 | AKAN Dienstleistung: Leistungen | offen |
-| 2026-12-27 20:30 | tiktok | CD-081 | Wer macht die Updates? | offen |
-| 2026-12-28 08:15 | tiktok | CD-123 | Story: PHP 8.2 Support-Ende | offen |
+| 2026-12-26 09:00 | tiktok | CD-021 | Kanzlei/Praxis | veroeffentlicht |
+| 2026-12-26 14:30 | tiktok | CD-048 | 3 Fragen an deinen Hoster | veroeffentlicht |
+| 2026-12-26 17:30 | tiktok | CD-W005 | Rêve Pur: Terminanfrage | veroeffentlicht |
+| 2026-12-26 20:30 | tiktok | CD-108 | Strukturierte Daten | veroeffentlicht |
+| 2026-12-27 09:00 | tiktok | CD-117 | Story: In KI-Antworten genannt? | geplant |
+| 2026-12-27 14:30 | tiktok | CD-W008 | Bad & Energie: Wärmepumpen-Jobs | geplant |
+| 2026-12-27 17:30 | tiktok | CD-W011 | AKAN Dienstleistung: Leistungen | geplant |
+| 2026-12-27 20:30 | tiktok | CD-081 | Wer macht die Updates? | geplant |
+| 2026-12-28 08:15 | tiktok | CD-123 | Story: PHP 8.2 Support-Ende | geplant |
 | 2026-12-28 12:30 | tiktok | CD-118 | Story: Umfrage Branche | offen |
 | 2026-12-28 16:30 | tiktok | CD-053 | Jede Seite führt zur Anfrage | offen |
 | 2026-12-28 21:30 | tiktok | CD-W014 | Batherm Haustechnik: Kostenlose Erstberatung | offen |
