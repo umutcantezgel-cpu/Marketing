@@ -223,13 +223,117 @@ Alles aus einer Charge|Der Farbton kann je nach Produktion leicht abweichen. Die
 Gleiches Kaliber|Das Kaliber steht für die genaue Größe. Gemischt laufen die Fugen nicht mehr gerade.
 Abriebklasse 1 bis 5|Sie gilt für glasierte Bodenfliesen. Flur und Eingang brauchen eine höhere Klasse.
 Ein paar Fliesen aufheben|Nach Jahren ist dieselbe Serie oft nicht mehr zu bekommen.
+
+30|/fliesen/holzoptik|Holzoptik aus Keramik: Was spricht dafür?|nb-097|Der Dielenlook, der Wasser verträgt
+Auch in Küche, Flur und Bad|Feinsteinzeug nimmt kaum Wasser auf. Echtes Holz würde bei Nässe quellen.
+Weniger Kratzer|Stuhlbeine, Straßenschuhe und Krallen hinterlassen deutlich weniger Spuren als auf Parkett.
+Gut mit Fußbodenheizung|Keramik leitet Wärme gut und arbeitet nicht wie Holz.
+Kein Schleifen, kein Ölen|Im Alltag genügt feuchtes Wischen. Gepflegt werden vor allem die Fugen.
+Lange Dielen brauchen Ebenheit|Auf unebenem Boden stehen die Enden schnell über. Deshalb gleichen wir vorher aus.
+
+31|/fliesen/renovierung|Wann lohnt sich ein neuer Boden?|nb-007|Fünf Zeichen, dass Ausbessern nicht mehr reicht
+Risse oder hohle Stellen|Mehrere Fliesen sind gerissen, lose oder klingen beim Klopfen hohl.
+Fugen bleiben verfärbt|Sie sind ausgewaschen oder werden auch nach dem Putzen nicht mehr sauber.
+Der Stil passt nicht mehr|Format, Farbe und Oberfläche gehören zu einer anderen Zeit.
+Ein Boden für mehrere Räume|Sie wünschen sich eine durchgehende Fläche ohne Übergänge.
+Küche oder Flur wird ohnehin neu|Dann lässt sich der Boden gleich mitplanen.
+Gut zu wissen|Trifft nur ein Punkt zu, reicht oft eine Reparatur oder eine neue Fuge.
+
+32|/fliesen/neubau|Neubau: Was vor den Fliesen fertig sein muss|start-lage-neubau|Die Liste für Bauherren
+Estrich drin und trocken|Vor dem Fliesen wird die Restfeuchte gemessen.
+Wände verputzt|Oder beplankt, dazu gerade und im Lot.
+Leitungen verlegt und geprüft|Auch die Elemente für WC und Waschtisch sind montiert.
+Abläufe auf richtiger Höhe|Bodenabläufe und Duschrinnen sitzen so, wie es geplant ist.
+Fenster eingebaut|Die Räume sind vor Regen und Frost geschützt.
+Höhe angezeichnet|Der Meterriss an der Wand zeigt allen Firmen dieselbe Höhe.
+Gut zu wissen|Lassen Sie den Randstreifen am Estrich stehen. Er wird erst nach dem Verfugen abgeschnitten.
+
+33|/untergrund-abdichtung/din-18534|Was im Bad unter den Fliesen steckt|entstehung-dusche-1|Die Abdichtung, kurz erklärt
+Fliesen allein sind nicht dicht|Wasser kann über Fugen und Anschlüsse nach hinten gelangen. Dafür gibt es die Abdichtung darunter.
+Eine Regel für innen|Die DIN 18534 beschreibt, wie Wand und Boden in Bad und Dusche geschützt werden.
+Jede Fläche zählt einzeln|Die Wand über dem Waschtisch bekommt weniger Wasser ab als der Boden der Dusche.
+Drei Wege zum Ziel|Flüssig gestrichen, als Bahn geklebt oder als fertige Platte. Alle drei sind erlaubt.
+Balkon ist anders|Für Balkone und Terrassen gilt eine eigene Norm.
+Gut zu wissen|Abgedichtet wird immer vor dem Fliesen. Später sieht man davon nichts mehr.
+
+34|/untergrund-abdichtung/entkopplung|Fliesen auf Holzboden: Geht das?|bad-einstieg|Ja, wenn der Aufbau stimmt
+Holz arbeitet|Es quillt und schwindet mit der Luftfeuchte. Fliesen sind hart und geben kaum nach.
+Eine Matte dazwischen hilft|Die Entkopplungsmatte nimmt kleine Bewegungen auf, damit sie nicht in der Fliese ankommen.
+Der Boden muss steif sein|Federt er beim Gehen, wird er zuerst verstärkt und fest verschraubt.
+Auch bei gemischtem Untergrund|Wo Estrich auf Holz trifft, überbrückt die Matte den Übergang.
+Alte Risse im Estrich|Sie werden zuerst mit Harz geschlossen, dann kommt die Matte darüber.
+Gut zu wissen|Ob Ihr Holzboden geeignet ist, prüfen wir vor Ort. Der Termin ist kostenfrei.
+
+35|/untergrund-abdichtung/ausgleich-gefaelle|Ist Ihr Boden eben genug?|nb-093|Warum das bei großen Fliesen zählt
+So wird gemessen|Eine lange, gerade Latte auf den Boden legen und den größten Spalt darunter messen.
+Große Fliese, großer Anspruch|Je länger die Kante, desto deutlicher sieht man jede Welle im Boden.
+Kleine Mulden|Sie werden mit Spachtelmasse gefüllt.
+Ganze Flächen|Hier hilft Ausgleichsmasse, die sich fast von selbst eben verteilt.
+Klemmen sind kein Ersatz|Sie halten Kanten auf einer Höhe. Einen schiefen Boden gleichen sie nicht aus.
+
+36|/naturstein/granit|Granit oder Marmor?|nb-126|Der Unterschied im Alltag
+Granit verträgt Säure|Essig und Zitrone greifen Granit praktisch nicht an. Marmor bekommt davon matte Stellen.
+Flecken gibt es bei beiden|Öl oder Rotwein können in die Poren ziehen. Eine Imprägnierung hilft.
+Granit für den Eingang|Er ist sehr hart und dicht. Gut für viel genutzte Böden und Treppen.
+Nicht alles ist Granit|Im Handel heißen auch andere harte Steine so. Entscheidend sind die Prüfwerte.
+Für draußen nachfragen|Viele Sorten vertragen Frost, aber nicht jede. Lassen Sie es sich bestätigen.
+
+37|/treppen/treppenhaus|Treppenhaus sanieren, ohne das Haus zu sperren|nb-004|Für Eigentümer und Hausverwaltungen
+Abschnitt für Abschnitt|Wir arbeiten nach Absprache Geschoss für Geschoss. So bleibt ein Weg frei.
+Kanten, die man sieht|Matte, rutschhemmende Stufen mit klarer Kante sind im Gemeinschaftsflur besonders wichtig.
+Belag, der viel aushält|Splitt und Straßenschmutz schleifen. Gefragt sind harte, durchgefärbte Fliesen.
+Leicht zu reinigen|Volle Fugen und ein Sockel halten das Wischwasser von der Wand fern.
+Angebot für die Versammlung|Es ist so gegliedert, dass Eigentümer und Verwaltung es gut besprechen können.
+
+38|/schadensanalyse|Was Ihnen Ihre Fliesen verraten|nb-080|Fünf Schäden und was dahintersteckt
+Ein Riss über mehrere Fliesen|Das deutet fast immer auf Bewegung im Untergrund hin, nicht auf einen Stoß.
+Hohler Klang|Die Fliese liegt nicht mehr voll auf. Später brechen Kanten oder sie löst sich.
+Weiße Ränder draußen|Kalk zeigt: Durch Fugen oder Mörtel wandert Wasser. Typisch auf Balkon und Außentreppe.
+Dunkle Fugen im Bad|Bleiben sie feucht, kann Wasser hinter die Fliesen laufen.
+Abgeplatzte Kanten|Oft fehlt an Stufe oder Übergang ein schützendes Profil.
+Gut zu wissen|Erst die Ursache klären, dann reparieren. Sonst kommt der Schaden wieder.
+
+39|/fliesenreparatur|Eine Fliese ist gesprungen. Was nun?|bad-beleg-3|So tauschen wir eine einzelne Fliese
+Fugen öffnen|Rundherum werden die Fugen vorsichtig ausgekratzt. Das schützt die Nachbarfliesen.
+Von der Mitte aus lösen|Die kaputte Fliese wird innen zerlegt, nie von der Kante her.
+Abdichtung schützen|Im Bad liegt sie oft direkt darunter. Sie bleibt heil oder wird ergänzt.
+Neue Fliese setzen|Voll im Kleber, bündig zu den Nachbarn, danach verfugt.
+Gut zu wissen|Schauen Sie in Keller und Garage nach Restfliesen. Dieselbe Serie sieht nach Jahren oft anders aus.
+
+40|/fliesenreparatur|Wasserschaden im Bad? Das zuerst|nb-010|Speichern, bevor Sie es brauchen
+Hahn zu|Absperrventil schließen, notfalls den Haupthahn hinter dem Wasserzähler.
+Vorsicht mit Strom|Geräte im nassen Bereich nur ausschalten, wenn das gefahrlos geht.
+Fotos machen|Wasser aufnehmen und den Schaden für die Versicherung fotografieren.
+Installateur rufen|Er repariert die Leitung. Das ist nicht unser Handwerk.
+Gut zu wissen|Ist die Leitung dicht und alles trocken, erneuern wir Abdichtung und Fliesen.
+
+41|/fliesen/festpreisangebot|Was Fliesenlegen teurer macht|nb-094|Vier Dinge, die den Preis bestimmen
+Viele Ecken und Nischen|Kleine, verwinkelte Flächen brauchen je Quadratmeter mehr Arbeit als große, offene.
+Sehr groß oder sehr klein|Riesenplatten brauchen Hebetechnik, Mosaik viel Handarbeit. Normale Größen liegen dazwischen.
+Das Muster|Diagonal und Fischgrät bedeuten mehr Schnitte als eine gerade Verlegung.
+Der Untergrund|Ein guter Boden spart Geld. Ein schiefer braucht Vorarbeit.
+Gut zu wissen|Nach dem kostenfreien Termin vor Ort bekommen Sie ein Angebot mit festem Preis.
+
+42|/bad/badsanierung|Aus der Wanne wird eine Dusche|nb-083|So läuft der Umbau
+Die Wanne kommt raus|Danach wird der Boden vorbereitet.
+Der Boden bekommt Gefälle|Er neigt sich leicht zum Ablauf. Der Einstieg bleibt eben.
+Abdichten|Eine wasserdichte Schicht kommt direkt unter die Fliesen.
+Rutschfeste Fliesen|Je nach Raum mit R10 oder R11. Je höher die Zahl, desto sicherer.
+Fertig und sauber|Wohnen Sie weiter zu Hause, schützen wir Ihre Räume vor Staub.
+
+43|/fliesen/verlegetechnik|Was bedeutet C2 TE S1?|nb-119|Der Code auf dem Klebersack, einfach erklärt
+C heißt Zement|Der Kleber ist auf Zementbasis. Das ist im Haus der Normalfall.
+2 heißt: haftet stärker|Mindestens doppelt so fest wie Klasse 1. Standard für Feinsteinzeug und große Fliesen.
+T heißt: rutscht nicht|Fliesen an der Wand bleiben beim Ansetzen dort, wo sie sollen.
+E heißt: mehr Zeit|Der Kleber bleibt länger offen. Das hilft bei großen Platten.
+S1 heißt: verformbar|Er gibt etwas nach, zum Beispiel auf der Fußbodenheizung.
 """.strip()
 
 TAGS = {"01": "#handwerkerbonus #steuertipp #renovieren #badsanierung", "02": "#dusche #wasserschaden #abdichtung #badsanierung", "03": "#fliesen #bodenbelag #wohnen #renovieren",
         "04": "#schimmel #badezimmer #fugen #putztipps", "05": "#duschrinne #begehbaredusche #badsanierung #dusche", "06": "#gästewc #kleinesbad #badfliesen #badideen",
         "07": "#duschnische #badideen #badsanierung #dusche", "08": "#rutschfest #bodenfliesen #barrierefrei #treppe", "09": "#putztipps #haushaltstipps #fliesen #fugen",
         "10": "#naturstein #feinsteinzeug #marmor #fliesen", "11": "#balkon #barrierefrei #balkonsanierung #terrasse", "12": "#allergie #hausstauballergie #bodenbelag #fliesen",
-        "13": "#großformat #bodenfliesen #wohnzimmer #neubau", "14": "#fischgrät #bodenfliesen #wohnideen #mosaik", "15": "#fußbodenheizung #neubau #hausbau #bodenbelag", "16": "#küche #küchenboden #küchenplanung #renovieren", "17": "#flur #diele #eingangsbereich #bodenfliesen", "18": "#außentreppe #hauseingang #frostschaden #sanierung", "19": "#treppe #treppensanierung #innentreppe #renovieren", "20": "#terrasse #stelzlager #terrassenbau #garten", "21": "#balkon #balkonsanierung #altbau #sanierung", "22": "#renovieren #badsanierung #altbau #fliesen", "23": "#silikonfuge #badezimmer #fugen #putztipps", "24": "#marmor #travertin #naturstein #wohnideen", "25": "#terrasse #terrassenplatten #garten #feinsteinzeug", "26": "#neubau #estrich #hausbau #bauherr", "27": "#bauherr #hausbau #fliesen #handwerk", "28": "#barrierefrei #pflegegrad #pflegekasse #badumbau", "29": "#fliesenkauf #feinsteinzeug #renovieren #hausbau"}
+        "13": "#großformat #bodenfliesen #wohnzimmer #neubau", "14": "#fischgrät #bodenfliesen #wohnideen #mosaik", "15": "#fußbodenheizung #neubau #hausbau #bodenbelag", "16": "#küche #küchenboden #küchenplanung #renovieren", "17": "#flur #diele #eingangsbereich #bodenfliesen", "18": "#außentreppe #hauseingang #frostschaden #sanierung", "19": "#treppe #treppensanierung #innentreppe #renovieren", "20": "#terrasse #stelzlager #terrassenbau #garten", "21": "#balkon #balkonsanierung #altbau #sanierung", "22": "#renovieren #badsanierung #altbau #fliesen", "23": "#silikonfuge #badezimmer #fugen #putztipps", "24": "#marmor #travertin #naturstein #wohnideen", "25": "#terrasse #terrassenplatten #garten #feinsteinzeug", "26": "#neubau #estrich #hausbau #bauherr", "27": "#bauherr #hausbau #fliesen #handwerk", "28": "#barrierefrei #pflegegrad #pflegekasse #badumbau", "29": "#fliesenkauf #feinsteinzeug #renovieren #hausbau", "30": "#holzoptik #bodenbelag #wohnideen #feinsteinzeug", "31": "#renovieren #bodenfliesen #altbau #bodenbelag", "32": "#neubau #hausbau #bauherr #estrich", "33": "#abdichtung #badsanierung #dusche #hausbau", "34": "#holzboden #altbau #renovieren #dachausbau", "35": "#großformat #bodenfliesen #estrich #renovieren", "36": "#granit #marmor #naturstein #wohnideen", "37": "#treppenhaus #hausverwaltung #mehrfamilienhaus #treppensanierung", "38": "#fliesen #wasserschaden #sanierung #hausbesitzer", "39": "#fliesenreparatur #reparieren #fliesen #hausbesitzer", "40": "#wasserschaden #haushaltstipps #badezimmer #hausbesitzer", "41": "#festpreis #renovieren #badsanierung #hausbau", "42": "#badsanierung #wannezurdusche #barrierefrei #dusche", "43": "#fliesenkleber #handwerk #heimwerken #fliesen"}
 CSS = """@font-face{font-family:A;src:url(%s);font-weight:100 900}*{margin:0;box-sizing:border-box}
 body{width:1080px;height:1350px;font-family:A;color:#0f172a;background:#fff;position:relative;overflow:hidden}
 .k{height:760px;position:relative;overflow:hidden;border-bottom:8px solid #dc2626}.k>img{width:100%%;height:100%%;object-fit:cover}
