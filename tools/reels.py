@@ -13,6 +13,7 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).parent))
 from echte_arbeiten import WEB, eintraege, katalog  # noqa: E402
+from reels_daten import REELS_NEU  # noqa: E402
 
 W, H, TOP, FPS = 1080, 1920, 500, 30
 # Paare (a>b) sind Vorher und Nachher derselben Baustelle.
@@ -35,6 +36,7 @@ REELS = {
     "R15": ("Kleines Bad: fünf Ideen", ["nb-064|Größere Fliesen nehmen|Weniger Fugen, mehr Ruhe.", "nb-082|Nischen statt Regal|Platz fürs Shampoo, der nicht stört.", "nb-101|Eine Wand betonen|Hier mit kleinen Stäbchen.", "start-dusche|Glas statt Vorhang|So bleibt der Raum offen.", "nb-022|Die Dachschräge nutzen|Hier passt die Badewanne darunter."]),
     "R16": ("Terrasse und Balkon: fünf Tipps", ["balkon-einstieg-hell|Nur frostfeste Platten|Lassen Sie sich den Nachweis zeigen.", "nb-088|Offene Fugen|Der Regen läuft sofort ab.", "balkon-stelzlager|Platten auf Stelzlagern|Das geht ganz ohne Mörtel.", "nb-078|Auf die Ränder achten|Undicht wird es meist dort.", "start-beleg-terrasse|Griffig bei Regen|Raue Fliesen geben mehr Halt."]),
 }
+REELS.update(REELS_NEU)
 CSS = """@font-face{font-family:A;src:url(%s);font-weight:100 900}*{margin:0;box-sizing:border-box}
 body{width:1080px;height:1920px;font-family:A;color:#0f172a;position:relative;overflow:hidden}
 .t{position:absolute;inset:0 0 auto 0;height:500px;background:#fff;border-bottom:8px solid #dc2626;padding:130px 64px 0}
@@ -94,7 +96,7 @@ def reel(args):
         if t.count("|") == 2:  # Tipp mit Überschrift und Satz
             b, h, satz = t.split("|")
             key = f"s{len(szenen)}"
-            zahl = f"<i>{nr}</i>" if "fünf" in titel else ""
+            zahl = f"<i>{nr}</i>" if any(z in titel.lower() for z in ("fünf", "vier dinge")) else ""
             seiten[key] = f"{kopf(titel)}<div class=k><h2>{zahl}{h}</h2><p>{satz}</p></div>"
             szenen.append((foto(kat[b][0]), key, 2.7, 0.4))
             continue

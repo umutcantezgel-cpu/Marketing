@@ -27,6 +27,7 @@ TZ = ("014 008 068 095 099 010 101 075 003 045 072 076 057 005 013 015 016 009 0
 GRENZE = {"instagram": 45, "facebook": 34}
 TAG, TAKT = timedelta(hours=24), timedelta(minutes=30)
 JAHR = ["111", "109", "059"]  # erst ab 1. Januar 2027
+REELS = ["R" + i for i in ("4 5 37 31 6 24 7 30 9 19 8 18 42 10 17 43 11 22 39 12 20 38 13 21 34 14 25 44 15 23 40 16 27 41 35 45 33 46 36 47 29 48 26 49 28 50 32").split()]
 STORY_TZ = "119 118 120 122 065 121 114 123 126 115 124 113 116 125 117".split()
 
 
@@ -44,15 +45,15 @@ def feed():
     if heute >= "2027-01-01":
         b = [tz["TZ-" + i] for i in JAHR] + b
     reihe, w, o, runde = [], lade("wissen.json", []), lade("orte.json", []), 0
-    reels = [{"id": k, **v} for k, v in lade("reels.json", {}).items() if "instagram" in v]
-    while a or b or w or o or reels:
+    while a or b or w or o:
         runde += 1
         reihe += w[:1] + a[:2] + b[:2]
         a, b, w = a[2:], b[2:], w[1:]
-        if runde >= 5 and runde % 2:  # ab der fünften Runde alle zehn Posts ein Reel
-            reihe, reels = reihe + reels[:1], reels[1:]
-        elif runde >= 4 and not runde % 2:  # dazwischen ein Ort
+        if runde >= 4 and not runde % 2:  # ab der vierten Runde alle zehn Posts ein Ort
             reihe, o = reihe + o[:1], o[1:]
+    reels = [{"id": k, **v} for k, v in lade("reels.json", {}).items() if "instagram" in v and "buffer" in v]
+    reels.sort(key=lambda r: (REELS + [r["id"]]).index(r["id"]))
+    reihe += reels
     for p in reihe:
         if p["id"].startswith("R"):
             yield {"id": p["id"], "echt": True, "reel": p["buffer"], "titel": p["titel"], "instagram": p["instagram"],
@@ -68,6 +69,23 @@ def feed():
                "bild_ig": [ZWEIG + p["bild"]] if echt else [RAW + "main/" + x.split("/main/")[-1] for x in p["bilder_instagram"]],
                "bild_fl": None if echt else [RAW + "main/" + x.split("/main/")[-1] for x in p["bilder_andere"]],
                "alt": p["alt"] if echt else alt[p["id"]] + ". Text im Bild: " + t["facebook"].split("\n")[0]}
+
+
+def offen(erledigt):
+    """Offene Posts für einen Kanal. Jeder vierte ist ein Reel: Reels hatten am 26.12. auf Instagram mit Abstand die meisten Aufrufe."""
+    alle = [x for x in feed() if x["id"] not in erledigt]
+    r, p, seit = [x for x in alle if "reel" in x], [x for x in alle if "reel" not in x], 0
+    for i in reversed(erledigt):
+        if i.startswith("R") or seit == 3:
+            break
+        seit += 1
+    while r or p:
+        if r and (seit >= 3 or not p):
+            yield r.pop(0)
+            seit = 0
+        else:
+            yield p.pop(0)
+            seit += 1
 
 
 def stories():
@@ -131,12 +149,12 @@ def main():
                 n, v = n + 1, v + [jetzt()]
             print(k, n, "sofort möglich,", sum(x > jetzt() - TAG and x <= jetzt() for x in zeit[k]), "in den letzten 24 Stunden,", sum(x > jetzt() for x in zeit[k]), "geplant")
         return
-    f, s = [x for x in feed() if x["id"] not in stand["feed"]], [x for x in stories() if x["id"] not in stand["story"]]
+    f, s = list(offen(stand["feed"])), [x for x in stories() if x["id"] not in stand["story"]]
     if arg[0] == "rest":
         print(len(f), "für Instagram,", len([x for x in feed() if x["id"] not in stand["facebook"]]), "für Facebook,", len(s), "Stories,", len([x for x in feed() if x["id"] not in stand["linkedin"]]), "für LinkedIn")
     elif arg[0] == "linkedin":
         t = datetime.fromisoformat(arg[2])
-        for x in [x for x in feed() if x["id"] not in stand["linkedin"]][:int(arg[1])]:
+        for x in list(offen(stand["linkedin"]))[:int(arg[1])]:
             x["text"] = x.pop("andere").replace("{netz}", "linkedin")
             x["bild"] = x.pop("bild_fl") or x["bild_ig"]
             if "pdf" in x:
@@ -151,7 +169,7 @@ def main():
             print(json.dumps(x, ensure_ascii=False))
     else:
         k = arg[0]
-        f = [x for x in feed() if x["id"] not in stand["feed" if k == "instagram" else "facebook"]]
+        f = list(offen(stand["feed" if k == "instagram" else "facebook"]))
         v = zeit[k]
         for x in f[:int(arg[1])]:
             t = termin(v, max([y + TAKT for y in v if y > jetzt()] + [jetzt() + timedelta(minutes=10)]) if not v or max(v) > jetzt() else jetzt() + timedelta(minutes=10), k)
