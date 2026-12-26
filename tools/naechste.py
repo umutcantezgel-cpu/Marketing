@@ -11,7 +11,7 @@
   python3 tools/naechste.py rest                   Vorrat zählen
 Buffer lässt in 24 Stunden höchstens 35 Posts auf Facebook und 50 auf Instagram zu, Stories und Reels zählen mit. Wir bleiben darunter (GRENZE).
 Steht statt „bild“ ein „reel“ da, ist es die Buffer-ID eines Videos: als Reel posten (Instagram, Facebook), auf LinkedIn als normales Video. Eintragen wie jeden Post (ig:R4@…).
-posting/termine.json hält alle gesendeten und geplanten Zeiten je Kanal. WA-Posts haben mehrere Bilder (Reihenfolge einhalten), auf LinkedIn als PDF.
+posting/termine.json hält alle gesendeten und geplanten Zeiten je Kanal. WA- und OR-Posts (Wissen, Orte) haben mehrere Bilder (Reihenfolge einhalten), auf LinkedIn als PDF.
 """
 import json
 import sys
@@ -43,21 +43,23 @@ def feed():
     heute = datetime.now(timezone(timedelta(hours=1))).date().isoformat()
     if heute >= "2027-01-01":
         b = [tz["TZ-" + i] for i in JAHR] + b
-    reihe, w, runde = [], lade("wissen.json", []), 0
+    reihe, w, o, runde = [], lade("wissen.json", []), lade("orte.json", []), 0
     reels = [{"id": k, **v} for k, v in lade("reels.json", {}).items() if "instagram" in v]
-    while a or b or w or reels:
+    while a or b or w or o or reels:
         runde += 1
         reihe += w[:1] + a[:2] + b[:2]
         a, b, w = a[2:], b[2:], w[1:]
         if runde >= 5 and runde % 2:  # ab der fünften Runde alle zehn Posts ein Reel
             reihe, reels = reihe + reels[:1], reels[1:]
+        elif runde >= 4 and not runde % 2:  # dazwischen ein Ort
+            reihe, o = reihe + o[:1], o[1:]
     for p in reihe:
         if p["id"].startswith("R"):
             yield {"id": p["id"], "echt": True, "reel": p["buffer"], "titel": p["titel"], "instagram": p["instagram"],
                    "andere": p["facebook"].replace("utm_source=facebook", "utm_source={netz}"), "bild_ig": None, "bild_fl": None}
             continue
         t = p["texte"]
-        if p["id"].startswith("WA"):
+        if p["id"].startswith(("WA", "OR")):
             yield {"id": p["id"], "echt": True, "instagram": t["instagram"], "andere": t["facebook"].replace("utm_source=facebook", "utm_source={netz}"),
                    "bild_ig": [ZWEIG + x for x in p["bilder"]], "bild_fl": None, "alt": p["alt"], "pdf": ZWEIG + p["pdf"], "titel": p["titel"]}
             continue
