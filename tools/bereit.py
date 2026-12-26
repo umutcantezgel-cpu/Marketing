@@ -29,7 +29,7 @@ def zeige(kanal, rest):
         print(f"=== {pid}  {d['dueAt']}")
         print(d["text"])
         if "reel" in d:
-            assets = [{"video": {"id": d["reel"], "metadata": {"thumbnailOffset": 2200, "title": d["titel"]}}}]
+            assets = [{"video": {"id": d["reel"], "metadata": {**({} if kanal == "linkedin" else {"thumbnailOffset": 2200}), "title": d["titel"]}}}]
         else:
             liste = ids(hoch, kanal, pid)
             if not liste:
