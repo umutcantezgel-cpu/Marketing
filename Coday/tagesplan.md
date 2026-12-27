@@ -1,15 +1,12 @@
 # Tagesplan Coday
 
-Stand 26.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
+Stand 27.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
 
 ⚠️ Wartet auf Freigabe (Gründe unten): Der Termin ist vorläufig. Der Post geht erst raus, wenn seine ID in `posting/geprueft.txt` steht, und rückt bis dahin jeden Tag nach.  
 ✋ Story mit Sticker (Umfrage, Quiz, Link): Metricool erinnert in der App, der Sticker kommt von Hand dazu.
 
 | Datum | Feed-Post | Text | Story |
 | --- | --- | --- | --- |
-| So 27.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-085.jpg" width="90"><br>[CD-085](prompts.md#cd-085) Spam übers Kontaktformular | Ständiger Spam über dein Kontaktformular kostet Zeit und verdeckt echte Anfragen. Unauffällige Schutzfunktionen filtern viel davon heraus, ohne deine Kundschaft mit Rätseln zu nerven. Kostenloser Check: Link in Bio. |  |
-| So 27.12.2026 (2. Post) | 🎬 CD-W021 Lindener Ratsstuben: Tisch reservieren ([Case Study](https://www.codayweb.de/de/work/lindener-ratsstuben), Textvariante 1) | Reservierungsseite für die Lindener Ratsstuben: der Weg zum Tisch mit einem Klick Vorher gingen Reservierungen nur telefonisch. Jetzt führt die Schaltfläche „Tisch reservieren“ von der Startseite direkt auf eine eigene Reservierungsseite. |  |
-| So 27.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-064.jpg" width="90"><br>[CD-064](prompts.md#cd-064) Branche Kanzlei | Ich baue Websites für Kanzleien. Kostenloser Check: Link in Bio. |  |
 | Mo 28.12.2026 | <img src="bilder/facebook-linkedin-4x5/CD-086.jpg" width="90"><br>[CD-086](prompts.md#cd-086) Zwei-Faktor-Anmeldung | Mit Zwei-Faktor-Anmeldung reicht ein erratenes oder gestohlenes Passwort allein nicht mehr, um in den Verwaltungsbereich deiner Website zu kommen. Ob dein Login das schon kann, schaue ich mir im kostenlosen Check an: Link in Bio. |  |
 | Mo 28.12.2026 (2. Post) | 🎬 CD-W030 Memo BauT: Standort Aßlar-Werdorf ([Case Study](https://www.codayweb.de/de/work/memobaut), Textvariante 1) | Standortseite für Memo BauT: Sitz in Aßlar-Werdorf und Einsatzgebiet auf der Karte Die Standortseite zeigt den Sitz in Aßlar-Werdorf, das Einsatzgebiet auf der Karte und die Kontaktwege, für die Sichtbarkeit bei lokalen Suchanfragen. |  |
 | Mo 28.12.2026 (3. Post) | <img src="bilder/facebook-linkedin-4x5/CD-103.jpg" width="90"><br>[CD-103](prompts.md#cd-103) Dienstleister: Winterdienst | Hausmeister- und Gartenbaubetriebe aufgepasst: Eine eigene Seite für deinen Winterdienst mit Einsatzgebiet und direktem Kontakt macht es Kundinnen und Kunden leicht, dich rechtzeitig zu finden (KI-generiertes Symbolbild). Kostenloser Check: Link in Bio. |  |
@@ -134,6 +131,7 @@ Stand 26.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochene
 | Fr 23.04.2027 | 🎬 CD-W020 Lindener Ratsstuben: Speisekarte ([Case Study](https://www.codayweb.de/de/work/lindener-ratsstuben), Textvariante 2) (Wiederholung) | Speisekarte für die Lindener Ratsstuben: lesbar auf jedem Handy, ohne PDF Eine responsive Speisekarte mit Kategorien, Preisen und Allergeninformationen. So ist schon vor dem Besuch klar, was es gibt. |  |
 | Sa 24.04.2027 | 🎬 CD-W024 Talia Boutique: Journal ([Case Study](https://www.codayweb.de/de/work/talia-boutique), Textvariante 2) (Wiederholung) | Journal für die Talia Boutique: Beiträge direkt aus der Boutique Ein Journal mit Beiträgen aus der Boutique, im selben ruhigen Stil wie der Rest der Website: große Bilder, minimalistische Typografie. |  |
 | So 25.04.2027 | 🎬 CD-W029 Memo BauT: Leistung Landschaftsbau ([Case Study](https://www.codayweb.de/de/work/memobaut), Textvariante 2) (Wiederholung) | Leistungsseite für Memo BauT: Landschaftsbau mit großen Bildern Von der Gartengestaltung über Pflasterarbeiten bis zur Pflege: Die Leistungen haben eigene Seiten, mit viel Raum für Bilder. |  |
+| Mo 26.04.2027 | 🎬 CD-W003 Fliesenverlegung Tezgel: Fliesen-Konfigurator ([Case Study](https://www.codayweb.de/de/work/fliesen-tezgel), Textvariante 2) (Wiederholung) | Fliesen-Konfigurator für Fliesenverlegung Tezgel: Materialbedarf ausrechnen statt raten Rechnen statt raten: Wer ein Bad oder einen Boden plant, sieht vorab, wie viel Material samt Verschnitt nötig ist. Laut Seite speichert die Website dabei nichts. |  |
 
 ## Wartet auf Freigabe
 
@@ -155,7 +153,7 @@ Zum Freigeben die ID in `posting/geprueft.txt` eintragen, sobald der Kunde zuges
 
 ## Leere Slots
 
-233 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-29 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
+235 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-29 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
 
 ## Nicht eingeplant
 
