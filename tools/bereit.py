@@ -43,7 +43,7 @@ def zeige(kanal, rest):
                     alt = TZ076
                     if kanal != "instagram":
                         liste = liste[:5]
-                assets = [{"image": {"id": i, "metadata": {"altText": a}}} for i, a in zip(liste, alt)]
+                assets = [{"image": {"id": i, "metadata": {"altText": a.replace("?.", "?")}}} for i, a in zip(liste, alt)]
         meta = {}
         if kanal == "instagram":
             meta = {"instagram": {"type": "reel" if "reel" in d else "post", "shouldShareToFeed": True}}
