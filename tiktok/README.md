@@ -35,7 +35,7 @@ im Posting-Branch.
 | So 27.12. | 11:45 | [TT-T05](slides/TT-T05/) | Lokal gefunden werden | 6 | geplant |
 | Mo 28.12. | 19:15 | [TT-S09](slides/TT-S09/) | Boutique-Website | 6 | geplant |
 | Di 29.12. | 19:15 | [TT-T06](slides/TT-T06/) | So entsteht eine Website | 6 | geplant |
-| Mi 30.12. | 19:15 | [TT-S06](slides/TT-S06/) | Zwei Fragen bis zur passenden Massage | 7 | offen |
+| Mi 30.12. | 19:15 | [TT-S06](slides/TT-S06/) | Zwei Fragen bis zur passenden Massage | 7 | geplant |
 | Do 31.12. | 11:45 | [TT-T08](slides/TT-T08/) | Was moderne Websites können | 6 | offen |
 | Fr 01.01. | 11:45 | [TT-S05](slides/TT-S05/) | Sauberkeit zeigen statt beschreiben | 7 | offen |
 | Sa 02.01. | 11:45 | [TT-T02](slides/TT-T02/) | PHP 8.2: Ab 1. Januar ohne Sicherheitsupdates | 7 | offen |

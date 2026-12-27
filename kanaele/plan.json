@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26T20:45+01:00",
+ "stand": "2026-12-27T10:44+01:00",
  "kanaele": {
   "linkedin": {
    "eintraege": [
@@ -282,7 +282,7 @@
     {
      "post": "CD-K5",
      "zeit": "2026-12-27T10:00+01:00",
-     "status": "geplant",
+     "status": "veroeffentlicht",
      "buffer_id": "6b3019059150bd720ad4d2b6"
     },
     {
@@ -306,26 +306,26 @@
     {
      "post": "CD-W014",
      "zeit": "2026-12-28T10:30+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b30ddb7cd21efd2627d4ce4"
     },
     {
      "post": "CD-051",
      "zeit": "2026-12-28T14:30+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b30ddbc7ef1858d850714f3"
     },
     {
      "post": "CD-107",
      "zeit": "2026-12-28T16:15+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b30ddc23e18cd50049c65ac"
     },
     {
      "post": "CD-W017",
      "zeit": "2026-12-28T18:00+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b30ddc8cd21efd2627d5632"
     },
     {
      "post": "CD-112",
@@ -978,13 +978,13 @@
     {
      "post": "CD-061",
      "zeit": "2026-12-27T08:30+01:00",
-     "status": "geplant",
+     "status": "veroeffentlicht",
      "buffer_id": "6b2ec71d3b7750b7eaae7590"
     },
     {
      "post": "CD-W006",
      "zeit": "2026-12-27T10:15+01:00",
-     "status": "geplant",
+     "status": "veroeffentlicht",
      "buffer_id": "6b30191d08ffecf39e9ab20d"
     },
     {
@@ -1020,32 +1020,32 @@
     {
      "post": "CD-083",
      "zeit": "2026-12-28T10:15+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b30ddce7ef1858d850717e3"
     },
     {
      "post": "CD-W012",
      "zeit": "2026-12-28T13:30+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b30ddd3cd21efd2627d5800"
     },
     {
      "post": "CD-099",
      "zeit": "2026-12-28T15:15+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b30ddd93e18cd50049c69fd"
     },
     {
      "post": "CD-111",
      "zeit": "2026-12-28T17:45+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b30dddfd03096894370ed47"
     },
     {
      "post": "CD-063",
      "zeit": "2026-12-28T20:15+01:00",
-     "status": "offen",
-     "buffer_id": ""
+     "status": "geplant",
+     "buffer_id": "6b30dde67ef1858d850718fa"
     },
     {
      "post": "CD-W015",
@@ -1330,12 +1330,6 @@
      "buffer_id": "6b2ec73120526577bb7946ef"
     },
     {
-     "post": "CD-117",
-     "zeit": "2026-12-27T09:00+01:00",
-     "status": "geplant",
-     "buffer_id": "6b30194108ffecf39e9aba8a"
-    },
-    {
      "post": "CD-W008",
      "zeit": "2026-12-27T14:30+01:00",
      "status": "geplant",
@@ -1360,115 +1354,115 @@
      "buffer_id": "6b30195e3b7750b7ea222232"
     },
     {
-     "post": "CD-118",
+     "post": "CD-117",
      "zeit": "2026-12-28T12:30+01:00",
-     "status": "offen",
+     "status": "gescheitert",
      "buffer_id": ""
     },
     {
-     "post": "CD-053",
+     "post": "CD-118",
      "zeit": "2026-12-28T16:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-W014",
+     "post": "CD-053",
      "zeit": "2026-12-28T21:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-109",
+     "post": "CD-W014",
      "zeit": "2026-12-29T08:15+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-W017",
+     "post": "CD-109",
      "zeit": "2026-12-29T12:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-120",
+     "post": "CD-W017",
      "zeit": "2026-12-29T16:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-082",
+     "post": "CD-120",
      "zeit": "2026-12-29T21:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-W020",
+     "post": "CD-082",
      "zeit": "2026-12-30T08:15+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-098",
+     "post": "CD-W020",
      "zeit": "2026-12-30T12:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-110",
+     "post": "CD-098",
      "zeit": "2026-12-30T16:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-122",
+     "post": "CD-110",
      "zeit": "2026-12-30T21:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-W024",
+     "post": "CD-122",
      "zeit": "2026-12-31T09:00+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-062",
+     "post": "CD-W024",
      "zeit": "2026-12-31T14:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-W029",
+     "post": "CD-062",
      "zeit": "2026-12-31T17:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-083",
+     "post": "CD-W029",
      "zeit": "2026-12-31T20:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-099",
+     "post": "CD-083",
      "zeit": "2027-01-01T09:00+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-W003",
+     "post": "CD-099",
      "zeit": "2027-01-01T14:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-111",
+     "post": "CD-W003",
      "zeit": "2027-01-01T17:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-W006",
+     "post": "CD-111",
      "zeit": "2027-01-01T20:30+01:00",
      "status": "offen",
      "buffer_id": ""
@@ -1480,116 +1474,122 @@
      "buffer_id": ""
     },
     {
-     "post": "CD-063",
+     "post": "CD-W006",
      "zeit": "2027-01-02T14:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-124",
+     "post": "CD-063",
      "zeit": "2027-01-02T17:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-W009",
+     "post": "CD-124",
      "zeit": "2027-01-02T20:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-084",
+     "post": "CD-W009",
      "zeit": "2027-01-03T09:00+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-064",
+     "post": "CD-084",
      "zeit": "2027-01-03T14:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-W012",
+     "post": "CD-064",
      "zeit": "2027-01-03T17:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-125",
+     "post": "CD-W012",
      "zeit": "2027-01-03T20:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-085",
+     "post": "CD-125",
      "zeit": "2027-01-04T08:15+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-W015",
+     "post": "CD-085",
      "zeit": "2027-01-04T12:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-103",
+     "post": "CD-W015",
      "zeit": "2027-01-04T16:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-126",
+     "post": "CD-103",
      "zeit": "2027-01-04T21:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-086",
+     "post": "CD-126",
      "zeit": "2027-01-05T08:15+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-W018",
+     "post": "CD-086",
      "zeit": "2027-01-05T12:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-104",
+     "post": "CD-W018",
      "zeit": "2027-01-05T16:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-W021",
+     "post": "CD-104",
      "zeit": "2027-01-05T21:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-087",
+     "post": "CD-W021",
      "zeit": "2027-01-06T08:15+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-127",
+     "post": "CD-087",
      "zeit": "2027-01-06T12:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-W030",
+     "post": "CD-127",
      "zeit": "2027-01-06T16:30+01:00",
      "status": "offen",
      "buffer_id": ""
     },
     {
-     "post": "CD-106",
+     "post": "CD-W030",
      "zeit": "2027-01-06T21:30+01:00",
+     "status": "offen",
+     "buffer_id": ""
+    },
+    {
+     "post": "CD-106",
+     "zeit": "2027-01-07T08:15+01:00",
      "status": "offen",
      "buffer_id": ""
     }

@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26T20:42+01:00",
+ "stand": "2026-12-27T10:42+01:00",
  "eintraege": [
   {
    "id": "TT-T01",
@@ -92,7 +92,7 @@
   {
    "id": "TT-S06",
    "datum": "2026-12-30",
-   "status": "offen",
+   "status": "geplant",
    "zeit": "19:15",
    "titel": "Zwei Fragen bis zur passenden Massage",
    "slides": 7
