@@ -28,6 +28,7 @@ GRENZE = {"instagram": 45, "facebook": 34}
 TAG, TAKT = timedelta(hours=24), timedelta(minutes=30)
 JAHR = ["111", "109", "059"]  # erst ab 1. Januar 2027
 REELS = ["R" + i for i in ("4 5 37 31 6 24 7 30 9 19 8 18 42 10 17 43 11 22 39 12 20 38 13 21 34 14 25 44 15 23 40 16 27 41 35 45 33 46 36 47 29 48 26 49 28 50 32").split()]
+REELS[20:20] = ["R" + i for i in ("68 51 70 72 76 74 67 62 54 78 83 52 69 63 53 82 56 65 73 58 84 64 59").split()]
 STORY_TZ = "119 118 120 122 065 121 114 123 126 115 124 113 116 125 117".split()
 
 
@@ -72,15 +73,15 @@ def feed():
 
 
 def offen(erledigt):
-    """Offene Posts für einen Kanal. Jeder vierte ist ein Reel: Reels hatten am 26.12. auf Instagram mit Abstand die meisten Aufrufe."""
+    """Offene Posts für einen Kanal. Jeder zweite ist ein Reel: Bis 28.12. hatten Reels auf Instagram im Schnitt 143 Aufrufe, Karussells 31, Einzelbilder 18."""
     alle = [x for x in feed() if x["id"] not in erledigt]
     r, p, seit = [x for x in alle if "reel" in x], [x for x in alle if "reel" not in x], 0
     for i in reversed(erledigt):
-        if i.startswith("R") or seit == 3:
+        if i.startswith("R") or seit == 1:
             break
         seit += 1
     while r or p:
-        if r and (seit >= 3 or not p):
+        if r and (seit >= 1 or not p):
             yield r.pop(0)
             seit = 0
         else:

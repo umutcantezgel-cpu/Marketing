@@ -1,4 +1,4 @@
-"""Weitere Reels (R17 bis R51) mit Texten. Nur echte Fotos, Aussagen von tezgel.de. Wird von reels.py eingelesen.
+"""Weitere Reels (R17 bis R84) mit Texten. Nur echte Fotos, Aussagen von tezgel.de. Wird von reels.py eingelesen.
 
 Je Block: Nr|Titel|Zielseite|Satz im Text|Frage|Hashtags, danach je Szene Foto|Zeile oder Foto|Überschrift|Satz (Paar a>b = vorher und nachher).
 Tipp-Reels beginnen ab R37.
@@ -235,6 +235,153 @@ nb-125|Travertin an der Wanne
 nb-126|Diagonal mit dunklem Rahmen
 nb-127|Rahmen am Fenster
 nb-123|Kamin aus weißem Marmor
+
+R51|Undichte Dusche? Fünf Warnzeichen|/blog/undichte-dusche-warnzeichen|Fünf Zeichen, dass Wasser hinter die Fliesen läuft. Die Bilder zeigen Bäder während unserer Arbeit.|Haben Sie eines davon bei sich entdeckt?|#undichtedusche #wasserschaden #badsanierung #fugen
+nb-043|Fugen bleiben dunkel|Tagelang nass? Dann ist die Wand dahinter vermutlich feucht.
+nb-010|Schimmel im Silikon|Kommt er schnell zurück, steckt oft Wasser dahinter.
+sanierung-weg-1|Fliesen klingen hohl|Vorsichtig mit dem Knöchel klopfen.
+nb-006|Flecken im Nachbarraum|Auch an der Decke darunter nachsehen.
+sanierung-weg-3|Es riecht muffig|Trotz Lüften? Dann die Ursache klären lassen.
+
+R52|Warum Außentreppen kaputtgehen|/treppen/aussentreppe|Meist steckt Wasser dahinter. Alle Bilder sind echte Fotos von unserer Arbeit.|Wie sieht Ihre Treppe nach dem Winter aus?|#außentreppe #treppensanierung #frostschaden #hauseingang
+ref-vorher|Wasser dringt ein|Oft fehlt ihm der Weg nach draußen.
+nb-080|Frost sprengt Kanten|Gefriert das Wasser, dehnt es sich aus.
+nb-077|Erst die Ursache klären|Dann hält die neue Treppe.
+ref-nachher|So sieht es danach aus|Terrakotta mit heller Kante.
+
+R53|Flur fliesen: fünf Tipps|/fliesen/flur-diele|Fünf Dinge, die Sie vor dem Verlegen klären sollten.|Wie groß ist Ihr Flur?|#flur #diele #bodenfliesen #wohnideen
+nb-063|Eine robuste Fliese|Feinsteinzeug ist dicht und kratzfest.
+nb-097|Die Richtung|Quer lässt einen schmalen Flur breiter wirken.
+nb-112|Gleich breite Ränder|Links und rechts möglichst gleiche Stücke.
+start-lage-treppe|Platz für die Fußmatte|Die Aussparung muss vorher feststehen.
+nb-009|Der Übergang|Höhen früh planen, dann stolpert niemand.
+
+R54|Terrasse ganz ohne Mörtel|/balkon-terrasse/stelzlager|Platten auf Stelzlagern: So funktioniert es. Darunter muss eine dichte Abdichtung mit Gefälle liegen.|Kannten Sie diese Bauweise?|#terrasse #stelzlager #terrassenplatten #balkon
+balkon-stelzlager|Platten auf Füßen|Die Höhe lässt sich genau einstellen.
+nb-088|Regen läuft durch|Er fließt unter den Platten ab.
+nb-089|Sofort begehbar|Nichts muss trocknen.
+balkon-stelzlager|Alles bleibt erreichbar|Einzelne Platten lassen sich anheben.
+
+R56|Neubau: fünf Dinge vor den Fliesen|/fliesen/neubau|Das muss fertig sein, bevor im Neubau gefliest wird.|Bauen Sie gerade?|#neubau #hausbau #bauherren #estrich
+nb-024|Estrich drin und trocken|Die Restfeuchte wird vorher gemessen.
+nb-006|Wände verputzt|Gerade und im Lot.
+nb-045|Leitungen geprüft|Auch die Elemente für WC und Waschtisch sitzen.
+nb-020|Abläufe auf richtiger Höhe|So wie es geplant ist.
+nb-054|Fenster eingebaut|Die Räume sind vor Regen und Frost geschützt.
+
+R58|Fliesen auf Holzboden: Geht das?|/untergrund-abdichtung/entkopplung|Ja, wenn der Untergrund stimmt. Ob Ihr Holzboden geeignet ist, prüfen wir vor Ort.|Haben Sie Holzdielen im Haus?|#holzboden #altbau #altbausanierung #bodenfliesen
+nb-097|Holz arbeitet|Es quillt und schwindet. Fliesen geben kaum nach.
+nb-005|Der Boden muss steif sein|Federt er, wird er zuerst verstärkt.
+nb-024|Eine Matte dazwischen|Sie nimmt kleine Bewegungen auf.
+nb-004|Dann kommt die Fliese|Der Termin vor Ort ist kostenfrei.
+
+R59|Ist Ihr Boden eben genug?|/untergrund-abdichtung/ausgleich-gefaelle|So prüfen Sie Ihren Boden, bevor große Fliesen kommen.|Welche Größe soll Ihre Fliese haben?|#estrich #großformatfliesen #renovierung #bodenfliesen
+nb-006|So wird gemessen|Lange Latte auflegen, größten Spalt messen.
+nb-061|Große Fliese, großer Anspruch|Lange Kanten zeigen jede Welle.
+nb-024|Mulden ausgleichen|Mit Spachtelmasse oder Ausgleichsmasse.
+nb-093|Klemmen sind kein Ersatz|Einen schiefen Boden gleichen sie nicht aus.
+
+R62|Wasserschaden im Bad: fünf Schritte|/fliesenreparatur|Was zuerst zu tun ist. Die Leitung repariert der Installateur, danach erneuern wir Abdichtung und Fliesen.|Speichern Sie das Video für den Notfall.|#wasserschaden #notfall #badsanierung #hausbesitzer
+nb-010|Hahn zu|Notfalls den Haupthahn am Wasserzähler.
+nb-043|Vorsicht mit Strom|Geräte nur ausschalten, wenn es gefahrlos geht.
+nb-006|Fotos machen|Für Ihre Versicherung.
+sanierung-weg-1|Installateur rufen|Er repariert die Leitung.
+nb-021|Danach kommen wir|Mit neuer Abdichtung und neuen Fliesen.
+
+R63|Fliesenkleber: Was heißt C2 TE S1?|/fliesen/verlegetechnik|Das steht auf fast jedem Sack Fliesenkleber. Hier ist die Übersetzung.|Haben Sie das schon mal gelesen?|#fliesenkleber #heimwerken #handwerk #bauwissen
+nb-093|C heißt Zement|Im Haus der Normalfall.
+nb-091|2 heißt: haftet stärker|Mindestens doppelt so fest.
+nb-094|T heißt: rutscht nicht|Wichtig an der Wand.
+entstehung-dusche-1|E heißt: mehr Zeit|Der Kleber bleibt länger offen.
+nb-061|S1 heißt: verformbar|Gut auf der Fußbodenheizung.
+
+R64|Hausstauballergie? Tipps zum Boden|/blog/fliesen-fuer-allergiker|Ein Boden heilt keine Allergie, aber er kann das Putzen leichter machen. Was in Ihrem Fall hilft, sagt Ihnen Ihre Ärztin oder Ihr Arzt.|Teppich oder Fliese?|#hausstauballergie #allergie #wohnen #bodenfliesen
+nb-097|Keine Fasern|Staub und Tierhaare bleiben oben liegen.
+nb-013|Feucht wischen|Fliesen vertragen das regelmäßig.
+nb-062|Große Fliesen, schmale Fugen|Weniger Stellen für Schmutz.
+start-lage-treppe|Matte am Eingang|Sie hält Pollen und Straßenstaub draußen.
+
+R65|Ohne Stufe auf den Balkon?|/blog/barrierefreier-balkonaustritt|Was an der Balkontür möglich ist und warum man es früh planen muss.|Haben Sie eine Stufe an der Balkontür?|#balkon #barrierefrei #terrasse #balkonsanierung
+start-beleg-terrasse|Die Tür ist die Schwachstelle|Regen darf nicht nach innen drücken.
+balkon-beleg-aluprofil|Normal: etwa 15 cm|So hoch reicht die Abdichtung an der Tür.
+balkon-beleg-anthrazit|Mit Rinne: etwa 5 cm|Die Rinne liegt direkt vor der Tür.
+start-lage-balkon|Ganz ohne Schwelle|Geht als Sonderlösung, früh geplant.
+
+R67|Vier Böden in Holzoptik|/fliesen/holzoptik|Sieht aus wie Holz und ist doch Fliese: kein Schleifen, kein Ölen. Alles echte Fotos von unserer Arbeit.|Hätten Sie es erkannt?|#holzoptik #holzoptikfliesen #bodenfliesen #wohnideen
+bad-einstieg|Warm und hell im Bad
+nb-097|Wie lange Dielen
+sanierung-weg-2|Dunkel, neben der Wanne
+nb-009|Bis an die Zimmertür
+
+R68|Vom Abbruch zum neuen Boden|/treppen/treppenhaus|Ein Treppenhaus in vier Bildern, alles echte Fotos von unserer Arbeit.|Wie gefällt Ihnen das Sternmuster?|#vorhernachher #treppenhaus #altbau #renovierung
+nb-007|Der alte Boden
+nb-005|Alles muss raus
+nb-003|Der Untergrund liegt frei
+nb-004|Der neue Boden
+
+R69|Drei Nischen an der Badewanne|/bad/badsanierung|Platz für Shampoo und Seife, direkt neben der Wanne. Alles echte Fotos von unserer Arbeit.|Wanne oder Dusche, was nutzen Sie öfter?|#badewanne #badnische #badideen #badezimmer
+nb-086|Zwei in der Trennwand
+nb-065|Lang über der Wanne
+start-beleg-bad|Dunkel gerahmt
+
+R70|Fliesen und Stein am Ofen|/naturstein|Warm und besonders: drei Ansichten rund um Ofen und Kamin, alles echte Fotos von unserer Arbeit.|Mosaik oder Marmor?|#kaminofen #kamin #naturstein #mosaik
+nb-102|Bruchmosaik hinter dem Holzofen
+nb-103|Passend um die Tür
+nb-123|Weißer Marmor am Kamin
+
+R72|Gut verlegt? Fünf Tests für Ihre Fliesen|/fliesen/abnahme|So prüfen Sie einen neuen Boden selbst, bevor Sie ihn abnehmen.|Speichern Sie das Video für die Abnahme.|#abnahme #hausbau #fliesenverlegung #bauherren
+nb-044|Kanten fühlen|Steht eine spürbar über? Nachfragen.
+nb-053|Fugen ansehen|Gleich breit, gerade und ganz gefüllt.
+nb-062|Lange Latte auflegen|Sie zeigt Mulden und Buckel.
+nb-063|Klopfen|Hohler Klang ist ein Hinweis, kein Urteil.
+nb-085|Silikonfugen prüfen|Glatt und an beiden Seiten fest.
+
+R73|Zeit für einen neuen Boden?|/fliesen/renovierung|Vier Zeichen, dass sich ein neuer Boden lohnt.|Welcher Raum ist bei Ihnen dran?|#renovierung #bodenfliesen #altbau #wohnideen
+nb-007|Fliesen lose oder gerissen|Mehrere klingen beim Klopfen hohl.
+nb-005|Der Stil passt nicht mehr|Farbe und Format aus einer anderen Zeit.
+nb-058|Ein Boden für mehrere Räume|Eine Fläche, keine Übergänge.
+nb-013|Die Küche wird ohnehin neu|Dann den Boden gleich mitplanen.
+nb-004|Nur ein Punkt trifft zu?|Dann reicht oft eine Reparatur.
+
+R74|Silikonfuge erneuern: fünf Schritte|/fliesen/fugensanierung|So hält die neue Fuge an Wanne und Dusche. Wird sie schnell wieder dunkel, kann Wasser dahinter stecken.|Selbst machen oder machen lassen?|#silikonfuge #fugen #heimwerken #badezimmer
+nb-042|Altes Silikon ganz raus|Neues hält nicht auf altem.
+nb-086|Reinigen und trocknen|Sauber, fettfrei und trocken.
+nb-022|Tiefe Fugen füllen|Mit Einlage reißt die Fuge nicht so schnell.
+nb-065|Einbringen und glätten|Ohne Blasen, glatt abgezogen.
+nb-083|Aushärten lassen|Erst danach wieder duschen.
+
+R76|Eine Dusche ohne Stufe entsteht|/bad/barrierefreies-bad|Vom Umbau bis zur fertigen Dusche. Echte Fotos von mehreren unserer Baustellen.|Wäre das etwas für Ihr Bad?|#duscheohnestufe #badsanierung #baustelle #barrierefreiesbad
+nb-043|Der alte Belag ist raus|Untergrund und Ablauf sind neu.
+nb-031|Gefälle zum Ablauf|Schräge Schnitte führen das Wasser.
+entstehung-dusche-1|Alles auf einer Höhe|Laschen halten die Kanten bündig.
+nb-056|Kurz vor dem Verfugen|Die Rinne sitzt an der Wand.
+start-dusche|Fertig|Ohne Stufe, mit Glaswand.
+
+R78|Fünf Duschen mit Streifen|/bad/fliesen|Ein Streifen macht aus einer weißen Dusche etwas Eigenes. Alles echte Fotos von unserer Arbeit.|Senkrecht oder waagerecht?|#dusche #mosaik #badideen #badfliesen
+nb-100|Mosaik hinter der Brause
+start-lage-dusche|Dunkel auf Weiß
+bad-beleg-4|Schmal bis zur Decke
+start-beleg-dusche|Mosaik neben der Glastür
+nb-117|Hinter Glastüren
+
+R82|Rund ums Badfenster: fünf Ideen|/bad/fliesen|So wird das Fenster Teil des Bades. Alles echte Fotos von unserer Arbeit.|Wo ist das Fenster in Ihrem Bad?|#badfenster #badideen #badfliesen #badezimmer
+nb-082|Laibung mitgefliest
+nb-109|Geflieste Fensterbank
+nb-127|Rahmen aus dunklerem Stein
+nb-026|Rinne direkt darunter
+nb-022|Wanne unter dem Dachfenster
+
+R83|Holzoptik oder Parkett?|/fliesen/holzoptik|Was für Holzoptik aus Keramik spricht und worauf es beim Verlegen ankommt.|Was liegt bei Ihnen?|#holzoptik #parkett #bodenfliesen #wohnideen
+bad-einstieg|Auch im Bad|Feinsteinzeug nimmt kaum Wasser auf.
+nb-009|Weniger Kratzer|Auch mit Hund, Stuhl und Straßenschuh.
+nb-097|Kein Schleifen, kein Ölen|Feuchtes Wischen genügt.
+sanierung-weg-2|Der Boden muss eben sein|Deshalb gleichen wir vorher aus.
+
+R84|Estrich: Wann darf gefliest werden?|/untergrund-abdichtung/estrich-belegreife|Warum wir messen, bevor die erste Fliese liegt.|Wie alt ist Ihr Estrich?|#estrich #neubau #hausbau #bauwissen
+nb-006|Trocken aussehen reicht nicht|Innen kann noch Wasser stecken.
+nb-010|Wir messen nach|Eine kleine Probe zeigt die Feuchte.
+nb-024|Zu früh gefliest?|Dann drohen Risse und hohle Stellen.
+nb-023|Abwarten lohnt sich|Ein Boden hält so gut wie sein Untergrund.
 """
 
 
