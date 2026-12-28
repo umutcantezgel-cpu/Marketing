@@ -1,4 +1,4 @@
-"""Weitere Reels (R17 bis R84) mit Texten. Nur echte Fotos, Aussagen von tezgel.de. Wird von reels.py eingelesen.
+"""Weitere Reels (R17 bis R107) mit Texten. Nur echte Fotos, Aussagen von tezgel.de. Wird von reels.py eingelesen.
 
 Je Block: Nr|Titel|Zielseite|Satz im Text|Frage|Hashtags, danach je Szene Foto|Zeile oder Foto|Überschrift|Satz (Paar a>b = vorher und nachher).
 Tipp-Reels beginnen ab R37.
@@ -382,6 +382,151 @@ nb-006|Trocken aussehen reicht nicht|Innen kann noch Wasser stecken.
 nb-010|Wir messen nach|Eine kleine Probe zeigt die Feuchte.
 nb-024|Zu früh gefliest?|Dann drohen Risse und hohle Stellen.
 nb-023|Abwarten lohnt sich|Ein Boden hält so gut wie sein Untergrund.
+
+R85|Braucht Ihr Balkon Hilfe? Fünf Zeichen|/balkon-terrasse/balkonsanierung|Wer früh hinschaut, kann größere Schäden vermeiden. Die Fotos zeigen fertige Balkone von uns.|Was sehen Sie auf Ihrem Balkon?|#balkon #balkonsanierung #eigenheim #bauwissen
+start-lage-balkon|Weiße Krusten|Kalk zeigt: Hier wandert Wasser durch.
+balkon-beleg-aluprofil|Abgeplatzte Kanten|Oft ist Wasser eingedrungen und gefroren.
+balkon-beleg-2|Hohler Klang|Die Fliese hat sich vom Untergrund gelöst.
+nb-074|Pfützen und dunkle Fugen|Die Abdichtung kann fehlen oder undicht sein.
+nb-079|Risse|Durch sie kommt noch mehr Wasser hinein.
+
+R86|Balkon: Wohin mit dem Regenwasser?|/balkon-terrasse/balkonsanierung|Ein Balkon bleibt nur heil, wenn das Wasser weg kann. Darauf achten wir.|Bleiben bei Ihnen Pfützen stehen?|#balkon #terrasse #abdichtung #bauwissen
+nb-078|Weg vom Haus|Wir planen 1,5 bis 2 cm Gefälle pro Meter.
+ueber-einstieg|Dicht bis zum Rand|Undicht werden Balkone meist an den Rändern.
+balkon-stelzlager|Das Wasser braucht ein Ziel|Eine Rinne oder ein Ablauf nimmt es auf.
+balkon-beleg-aluprofil|An der Kante abtropfen|Ein Profil schließt den Rand sauber ab.
+
+R87|Eine Fliese ist gesprungen. Was nun?|/fliesenreparatur|So tauschen wir eine einzelne Fliese, ohne gleich alles neu zu machen.|Haben Sie noch Restfliesen im Keller?|#fliesenreparatur #reparatur #heimwerken #bauwissen
+nb-053|Fugen öffnen|Das schützt die Fliesen daneben.
+nb-044|Von der Mitte aus lösen|Nie von der Kante her.
+nb-093|Neue Fliese setzen|Voll im Kleber und auf einer Höhe.
+nb-062|Tipp: Restfliesen aufheben|Nach Jahren gibt es die Serie oft nicht mehr.
+
+R88|Fünf Zeichen, die Ihre Fliesen geben|/schadensanalyse|Erst die Ursache klären, dann reparieren. Sonst kommt der Schaden wieder. Die Fotos zeigen fertige Arbeiten von uns.|Welches Zeichen kennen Sie?|#schadensanalyse #bauwissen #eigenheim #fliesenreparatur
+nb-058|Ein Riss über mehrere Fliesen|Oft bewegt sich der Untergrund.
+nb-061|Hohler Klang|Die Fliese liegt nicht mehr voll auf.
+nb-077|Weiße Ränder draußen|Durch Fugen oder Mörtel wandert Wasser.
+nb-085|Dunkle Fugen im Bad|Wasser kann hinter die Fliesen laufen.
+nb-008|Abgeplatzte Kanten|Oft fehlt ein Profil, das schützt.
+
+R89|Sind Fliesen wasserdicht?|/untergrund-abdichtung/din-18534|Die Antwort überrascht viele: Fliesen allein halten das Bad nicht trocken.|Hätten Sie das gewusst?|#abdichtung #badsanierung #bauwissen #badezimmer
+nb-082|Nein, nicht allein|Wasser kann durch Fugen und Anschlüsse dringen.
+nb-043|Darunter liegt die Abdichtung|Sie kommt immer vor den Fliesen.
+nb-026|Drei Wege sind erlaubt|Gestrichen, als Bahn oder als Platte.
+nb-048|Die Dusche braucht mehr Schutz|Am Waschtisch kommt weniger Wasser an.
+
+R90|Kleines WC, große Wirkung: fünf Tipps|/blog/gaeste-wc-fliesen|So wirkt ein kleiner Raum ruhiger und größer. Alles echte Fotos von unserer Arbeit.|Wie groß ist Ihr Gäste-WC?|#gästewc #kleinesbad #badideen #wohnideen
+nb-030|Größere Fliesen nehmen|Weniger Fugen, ruhigere Flächen.
+nb-053|Fugenfarbe anpassen|Dann wirkt die Wand wie eine Fläche.
+nb-064|Boden und Wand gleich|So wirkt der Raum weniger eng.
+nb-101|Halbhoch oder raumhoch?|Raumhoch ist besonders pflegeleicht.
+nb-095|Drückerplatte früh planen|Mittig in der Fliese oder auf der Fuge.
+
+R91|Außentreppe im Winter: fünf Punkte|/treppen/aussentreppe|Wasser und Frost sind für Stufen draußen die größte Prüfung. Darauf kommt es an.|Wie geht es Ihrer Treppe nach dem Winter?|#außentreppe #winter #hauseingang #frostschutz
+nb-077|Wasser muss ablaufen|Jede Stufe braucht ein leichtes Gefälle.
+ref-nachher|Frostfeste Fliesen|Das muss der Hersteller angeben.
+nb-076|Kanten gut sichtbar|Zum Beispiel mit dunklen Profilen.
+start-beleg-treppe|Griffig, auch bei Nässe|Als Richtwert gilt draußen R11.
+kontakt-eingang|Fugen dicht halten|Offene Fugen lassen Wasser unter die Fliesen.
+
+R92|Fliesenkarton lesen: fünf Angaben|/fliesen/fliesenarten|Ein Blick auf den Karton erspart Ärger beim Verlegen.|Welche Angabe war Ihnen neu?|#fliesenkaufen #fliesen #hausbau #bauwissen
+nb-062|Farbcharge|Alles aus einer Charge bestellen.
+nb-061|Kaliber|Nur ein Kaliber je Fläche, sonst verlaufen die Fugen.
+nb-063|Rektifiziert|Die Kanten sind geschliffen. Schmale Fugen sind möglich.
+nb-112|Abriebklasse|Im Flur darf sie höher sein.
+nb-088|Frostbeständig|Wichtig für Balkon und Terrasse.
+
+R93|Feinsteinzeug oder Naturstein?|/blog/feinsteinzeug-oder-naturstein-vergleich|Beides ist schön. Im Alltag gibt es Unterschiede.|Was passt besser zu Ihnen?|#naturstein #feinsteinzeug #marmor #travertin
+nb-125|Naturstein: ein Unikat|Jede Platte sieht anders aus.
+nb-062|Feinsteinzeug: gleichmäßig|Und mit riesiger Auswahl.
+nb-123|Marmor mag keine Säure|Essig und Zitrone machen matte Stellen.
+nb-084|Feinsteinzeug ist pflegeleicht|Wasser und Reiniger genügen.
+
+R94|Terrassenplatten: vier Dinge vor dem Kauf|/balkon-terrasse/terrassenplatten|Was drinnen gut ist, hält draußen nicht immer. Darauf sollten Sie achten.|Was liegt bei Ihnen auf der Terrasse?|#terrasse #terrassenplatten #garten #terrassengestaltung
+start-galerie-4|Frostfest|Lassen Sie sich den Nachweis zeigen.
+nb-089|Griffig bei Regen|Raue Platten geben mehr Halt.
+balkon-stelzlager|Zwei Zentimeter dick|Für Stelzlager oder Splitt.
+nb-088|Keramik macht wenig Arbeit|Rotwein und Grillfett ziehen kaum ein.
+
+R95|Fünf Duschen mit Duschwanne|/bad/fliesen|Es muss nicht immer ohne Stufe sein. Fünf Beispiele, alles echte Fotos von unserer Arbeit.|Welche gefällt Ihnen am besten?|#dusche #duschwanne #badideen #badfliesen
+nb-001|Grüne Marmoroptik
+nb-092|Mit Nische
+nb-042|Extra lang
+nb-071|Rückwand in Holzoptik
+nb-087|Helle Marmoroptik
+
+R96|Fünf Bäder in Weiß|/bad/fliesen|Weiß muss nicht langweilig sein. Fünf Beispiele, alles echte Fotos von unserer Arbeit.|Weiß oder Farbe: Was mögen Sie lieber?|#weißesbad #badideen #badezimmer #badfliesen
+barrierefrei-einstieg|Metrofliesen
+start-lage-dusche|Mit dunklem Streifen
+bad-beleg-2|Im Landhausstil
+nb-011|Weiße Marmoroptik
+nb-018|Mit blauem Boden
+
+R97|Fünf Muster für die Wand|/fliesen/verlegemuster|Nicht nur der Boden kann Muster tragen. Alles echte Fotos von unserer Arbeit.|Welches Muster wäre Ihres?|#fischgrät #verlegemuster #wandfliesen #wohnideen
+fliesen-fischgraet|Fischgrät mit hellen Fugen
+nb-094|Fischgrät in Holzoptik
+nb-120|Römischer Verband
+nb-126|Schräg verlegt
+nb-101|Stäbchenmosaik
+
+R98|Saubere Kanten: fünf Beispiele|/fliesen/verlegemuster|An der Kante sieht man gute Arbeit. Alles echte Fotos von uns.|Achten Sie auf solche Details?|#handwerk #details #fliesenverlegung #badideen
+nb-065|Nische an der Wanne
+nb-068|Nische in Schwarz
+nb-120|Trennwand aus Travertin
+kontakt-eingang|Stufen am Eingang
+balkon-beleg-aluprofil|Rand der Terrasse
+
+R99|Dusche ohne Stufe: fünf gute Gründe|/bad/barrierefreies-bad|Schön für alle und eine Hilfe, wenn der Wannenrand zu hoch wird.|Wer in Ihrer Familie hätte etwas davon?|#duscheohnestufe #barrierefreiesbad #badsanierung #wohnenimalter
+start-dusche|Kein Rand zum Stolpern|Sie gehen einfach hinein.
+nb-085|Wasser läuft von selbst ab|Ein leichtes Gefälle führt zum Ablauf.
+start-galerie-1|Platz für eine Sitzbank|Im Sitzen duschen ist bequem.
+bad-beleg-4|Griffiger Boden|Mit rutschhemmenden Fliesen, je nach Raum.
+nb-082|Auch später gut nutzbar|Heute schön, morgen eine Hilfe.
+
+R100|Riss im Estrich: Was jetzt?|/untergrund-abdichtung/entkopplung|Ein Riss im Boden muss nicht das Ende sein. So gehen wir vor.|Haben Sie so einen Riss entdeckt?|#estrich #bauwissen #renovierung #neubau
+nb-006|Erst die Ursache klären|Arbeitet der Riss noch oder ruht er?
+nb-010|Ruhende Risse verharzen|Dann wirkt der Estrich wieder wie eine Platte.
+nb-024|Eine Matte dazwischen|Sie nimmt kleine Bewegungen auf.
+nb-023|Dann kommen die Fliesen|Große Setzungen gleicht keine Matte aus.
+
+R101|Angebote vergleichen: fünf Fragen|/fliesen/festpreisangebot|Der niedrigste Preis ist nicht immer das beste Angebot. Diese Fragen helfen beim Vergleich.|Speichern Sie das Video für später.|#angebot #hausbau #renovierung #bauherren
+nb-054|Sind es gleiche Leistungen?|Gleiche Flächen, gleiche Vorarbeiten?
+nb-063|Sind die Fliesen dabei?|Oder kaufen Sie das Material selbst?
+nb-026|Steht die Abdichtung drin?|Und nach welcher Norm?
+nb-005|Wer entfernt das Alte?|Sind Entsorgung und Staubschutz dabei?
+nb-083|Gibt es Termine?|Für Beginn und Fertigstellung?
+
+R102|Neuer Boden im bewohnten Haus?|/fliesen/renovierung|Ja, das geht. Mit guter Planung bleibt der Alltag möglich.|Welcher Raum wäre bei Ihnen zuerst dran?|#renovierung #altbau #fliesenboden #wohnen
+nb-063|Alles auf einmal|Meist schneller, aber alles muss leer sein.
+nb-009|Oder Raum für Raum|Ein Teil bleibt benutzbar.
+nb-005|Staubschutz gehört dazu|Wir schützen Wege und Räume daneben.
+nb-004|Türen mitdenken|Der neue Boden kann höher liegen.
+
+R103|Wie viele Fliesen brauchen Sie?|/fliesen/verlegemuster|Beim Schneiden bleibt immer etwas übrig. Richtwerte für die Bestellung, die genaue Menge ergibt das Aufmaß.|Speichern Sie das Video für den Einkauf.|#fliesenkaufen #verlegemuster #hausbau #heimwerken
+nb-054|Gerade verlegt|Etwa 5 bis 10 % mehr bestellen.
+start-galerie-3|Versetzt verlegt|Auch etwa 5 bis 10 % mehr.
+nb-038|Schräg verlegt|Etwa 10 bis 15 % mehr.
+nb-094|Fischgrät|Auch etwa 10 bis 15 % mehr.
+nb-061|Plus ein paar Reservefliesen|Für spätere Reparaturen.
+
+R104|Welche Fugenfarbe passt?|/fliesen/verlegemuster|Die Fuge ist schmal, verändert aber den ganzen Raum. Alles echte Fotos von unserer Arbeit.|Hell oder dunkel: Was ist Ihr Geschmack?|#fugen #fugenfarbe #wohnideen #badideen
+nb-046|Ton in Ton|Die Fläche wirkt ruhig.
+fliesen-fischgraet|Mit Kontrast|Dann sieht man das Muster.
+start-galerie-3|Sehr hell am Boden|Schmutz fällt schneller auf.
+nb-112|Ganz ohne Fuge?|Geht nicht. Sie gleicht kleine Unterschiede aus.
+
+R106|Küchenboden: Was muss er aushalten?|/fliesen/kueche|Fett, Wasser, ein Topf, der herunterfällt: In der Küche ist viel los.|Was ist Ihnen schon heruntergefallen?|#küche #küchenboden #bodenfliesen #wohnideen
+nb-013|Fett und Rotwein|Feinsteinzeug nimmt kaum etwas auf.
+nb-044|Ein Topf fällt herunter|Ohne Hohlstellen hält der Boden mehr aus.
+nb-062|Wasser auf dem Boden|Eine leicht raue Oberfläche gibt Halt.
+nb-097|Tägliches Wischen|Matte Fliesen sind schnell sauber.
+
+R107|Fünf Badewannen mit Muster|/bad/fliesen|Die Wanne muss nicht weiß verkleidet sein. Alles echte Fotos von unserer Arbeit.|Welche hätten Sie gern?|#badewanne #mosaik #badideen #badezimmer
+badsanierung-einstieg|Blaue Ornamente
+badsanierung-beleg-1|Dunkler Streifen
+nb-111|Rautenbordüre
+start-beleg-bad|Dunkles Mosaik
+nb-125|Travertin mit Rauten
 """
 
 
