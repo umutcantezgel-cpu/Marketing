@@ -26,7 +26,7 @@ TZ = ("014 008 068 095 099 010 101 075 003 045 072 076 057 005 013 015 016 009 0
       "082 083 084 070 085 088 094 071 086 098 096 073 100 107 097 074 108 112").split()
 GRENZE = {"instagram": 45, "facebook": 34}
 TAG, TAKT = timedelta(hours=24), timedelta(minutes=30)
-JAHR = ["111", "109", "059"]  # erst ab 1. Januar 2027
+JAHR = ["111", "109", "059"]  # nur auf Termine ab 1. Januar 2027
 REELS = ["R" + i for i in ("4 5 37 31 6 24 7 30 9 19 8 18 42 10 17 43 11 22 39 12 20 85 38 97 13 101 21 95 34 99 14 88 25 90 44 107 15 86 23 103 40 96 16 89 27 92 41 98 35 94 45 87 33 102 46 93 36 100 47 104 29 106 48 26 91 49 28 50 32").split()]
 REELS[20:20] = ["R" + i for i in ("68 51 70 72 76 74 67 62 54 78 83 52 69 63 53 82 56 65 73 58 84 64 59").split()]
 STORY_TZ = "119 118 120 122 065 121 114 123 126 115 124 113 116 125 117".split()
@@ -42,9 +42,6 @@ def feed():
     d = d if isinstance(d, list) else d["posts"]
     tz, ea, alt = {p["id"]: p for p in d}, lade("echte-arbeiten.json", []), lade("alt-texte.json", {})
     a, b = [e for e in ea], [tz["TZ-" + i] for i in TZ]
-    heute = datetime.now(timezone(timedelta(hours=1))).date().isoformat()
-    if heute >= "2027-01-01":
-        b = [tz["TZ-" + i] for i in JAHR] + b
     reihe, w, o, runde = [], lade("wissen.json", []), lade("orte.json", []), 0
     while a or b or w or o:
         runde += 1
@@ -54,7 +51,7 @@ def feed():
             reihe, o = reihe + o[:1], o[1:]
     reels = [{"id": k, **v} for k, v in lade("reels.json", {}).items() if "instagram" in v and "buffer" in v]
     reels.sort(key=lambda r: (REELS + [r["id"]]).index(r["id"]))
-    reihe += reels
+    reihe += reels + [tz["TZ-" + i] for i in JAHR]
     for p in reihe:
         if p["id"].startswith("R"):
             yield {"id": p["id"], "echt": True, "reel": p["buffer"], "titel": p["titel"], "instagram": p["instagram"],
@@ -74,7 +71,7 @@ def feed():
 
 def offen(erledigt):
     """Offene Posts für einen Kanal. Jeder zweite ist ein Reel: Bis 28.12. hatten Reels auf Instagram im Schnitt 143 Aufrufe, Karussells 31, Einzelbilder 18."""
-    alle = [x for x in feed() if x["id"] not in erledigt]
+    alle = [x for x in feed() if x["id"] not in erledigt and x["id"][3:] not in JAHR]
     r, p, seit = [x for x in alle if "reel" in x], [x for x in alle if "reel" not in x], 0
     for i in reversed(erledigt):
         if i.startswith("R") or seit == 1:
@@ -87,6 +84,20 @@ def offen(erledigt):
         else:
             yield p.pop(0)
             seit += 1
+
+
+def auswahl(erledigt, anzahl, naechster):
+    """Paare aus Post und Termin. Neujahrsposts kommen erst dran, wenn der Termin selbst im neuen Jahr liegt, dann vor allen anderen Bildposts."""
+    f, jahr = list(offen(erledigt)), [x for x in feed() if x["id"][3:] in JAHR and x["id"] not in erledigt]
+    for _ in range(anzahl):
+        if not f and not jahr:
+            return
+        t = naechster()
+        if jahr and t.year >= 2027 and not (f and "reel" in f[0]):
+            posts = [jahr.pop(0)] + [y for y in f if "reel" not in y]  # die übrigen Bildposts rücken einen Platz weiter, der Wechsel mit den Reels bleibt
+            f = [y if "reel" in y else posts.pop(0) for y in f] + posts
+        if f:
+            yield f.pop(0), t
 
 
 def stories():
@@ -155,7 +166,11 @@ def main():
         print(len(f), "für Instagram,", len([x for x in feed() if x["id"] not in stand["facebook"]]), "für Facebook,", len(s), "Stories,", len([x for x in feed() if x["id"] not in stand["linkedin"]]), "für LinkedIn")
     elif arg[0] == "linkedin":
         t = datetime.fromisoformat(arg[2])
-        for x in list(offen(stand["linkedin"]))[:int(arg[1])]:
+        zeiten = [t]
+        while len(zeiten) < int(arg[1]):
+            t = t + timedelta(hours=3) if t.hour < 20 else (t + timedelta(days=1)).replace(hour=8)
+            zeiten.append(t)
+        for x, t in auswahl(stand["linkedin"], int(arg[1]), lambda i=iter(zeiten): next(i)):
             x["text"] = x.pop("andere").replace("{netz}", "linkedin")
             x["bild"] = x.pop("bild_fl") or x["bild_ig"]
             if "pdf" in x:
@@ -164,17 +179,18 @@ def main():
                 x.pop("bild")
             x.pop("instagram"), x.pop("bild_ig")
             print(json.dumps({"dueAt": t.isoformat() + "+01:00", **x}, ensure_ascii=False))
-            t = t + timedelta(hours=3) if t.hour < 20 else (t + timedelta(days=1)).replace(hour=8)
     elif arg[0] == "story":
         for x in s[:int(arg[1])]:
             print(json.dumps(x, ensure_ascii=False))
     else:
         k = arg[0]
-        f = list(offen(stand["feed" if k == "instagram" else "facebook"]))
         v = zeit[k]
-        for x in f[:int(arg[1])]:
-            t = termin(v, max([y + TAKT for y in v if y > jetzt()] + [jetzt() + timedelta(minutes=10)]) if not v or max(v) > jetzt() else jetzt() + timedelta(minutes=10), k)
-            v = v + [t]
+
+        def naechster():
+            v.append(termin(v, max([y + TAKT for y in v if y > jetzt()] + [jetzt() + timedelta(minutes=10)]), k))
+            return v[-1]
+
+        for x, t in auswahl(stand["feed" if k == "instagram" else "facebook"], int(arg[1]), naechster):
             x["text"] = x["instagram"] if k == "instagram" else x["andere"].replace("{netz}", "facebook")
             x["bild"] = x["bild_ig"] if k == "instagram" else x["bild_fl"] or x["bild_ig"]
             for y in ("instagram", "andere", "bild_ig", "bild_fl", "pdf"):
