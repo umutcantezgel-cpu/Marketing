@@ -195,7 +195,6 @@
   "fl:TZ-047": "6b31ebbab732f321afa86e20",
   "fl:TZ-043": "6b31ebbbc2cd4dec1cd875c6",
   "fl:TZ-048": "6b31ebbc22c45fa4f1adfa31",
-  "story:TZ-114": "6b3223ba923432d2f63b8357",
   "ig:TZ-056": "6b3223bed1b0069b8e1a3f97",
   "ig:TZ-069": "6b3223bf38821d01ad232188",
   "EA-31": "6b3223c738821d01ad23219a",
@@ -313,5 +312,7 @@
   "fl:TZ-084": "6b333cf9ad5661ec9cd72bb8",
   "fl:TZ-070": "6b333cfa4fa709dd838899b6",
   "fl:TZ-075": "6b333cfb366ceb3c11b3fc30",
-  "EA-43": "6b333cfb174c323f51e3560a"
+  "EA-43": "6b333cfb174c323f51e3560a",
+  "story:EA-27": "6b333d2a366ceb3c11b3fc6a",
+  "story:EA-28": "6b333d2a4fa709dd838899f0"
 }
