@@ -71,13 +71,13 @@ def lade():
         yield slug, int(km), karte, satz, [x.split(":") for x in leist.split()], tags
 
 
-def karte_svg(ziel, km):
+def karte_svg(ziel, km, h=820, oben=0):
     """Lagekarte aus den Koordinaten der Website; nahe Orte werden größer gezeigt."""
     nah = km <= 10
     s = 3300 if nah else 1500  # Pixel je Breitengrad
     zx, zy = (8.468, 50.553) if nah else (8.44, 50.566)
     xy = lambda la, lo: (540 + (lo - zx) * math.cos(math.radians(50.56)) * s, 425 - (la - zy) * s)
-    fug = "".join(f'<path d="M{x} 0V820" />' for x in range(90, 1080, 180)) + "".join(f'<path d="M0 {y}H1080" />' for y in range(50, 820, 180))
+    fug = "".join(f'<path d="M{x} {-oben}V{h}" />' for x in range(90, 1080, 180)) + "".join(f'<path d="M0 {y}H1080" />' for y in range(50 - 180 * (oben // 180 + 1), h, 180))
     ax, ay = xy(*KARTE["asslar"][1:3])
     zxp, zyp = xy(*KARTE[ziel][1:3])
     teile = [f'<g stroke="#fff" stroke-width="5">{fug}</g>']
@@ -85,7 +85,7 @@ def karte_svg(ziel, km):
         teile.append(f'<path d="M{ax} {ay}L{zxp} {zyp}" stroke="#dc2626" stroke-width="7" stroke-dasharray="4 16" stroke-linecap="round"/>')
     for k, (name, la, lo, seite) in KARTE.items():
         x, y = xy(la, lo)
-        if not (-40 < x < 1120 and -40 < y < 800):
+        if not (-40 < x < 1120 and -40 - oben < y < h - oben - 20):
             continue
         gross, sitz = k == ziel, k == "asslar"
         r, f, fs, w = (22, "#dc2626", 62, 750) if gross else (15, "#0f172a", 38, 680) if sitz else (9, "#8a93a5", 28, 520)
@@ -95,7 +95,7 @@ def karte_svg(ziel, km):
         anker, tx = ("start", x + d) if seite == "r" else ("end", x - d)
         teile.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{f}" stroke="#fff" stroke-width="{6 if gross or sitz else 0}"/>')
         teile.append(f'<text x="{tx}" y="{y + fs * .34}" text-anchor="{anker}" font-family="A" font-size="{fs}" font-weight="{w}" fill="{f if gross or sitz else "#69748a"}" stroke="#eef0f3" stroke-width="8" paint-order="stroke">{name}</text>')
-    return f'<svg viewBox="0 0 1080 820" width="1080" height="820" fill="none">{"".join(teile)}</svg>'
+    return f'<svg viewBox="0 {-oben} 1080 {h}" width="1080" height="{h}" fill="none">{"".join(teile)}</svg>'
 
 
 def main():

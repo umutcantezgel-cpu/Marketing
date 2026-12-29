@@ -1,8 +1,10 @@
-"""Weitere Reels (R17 bis R107) mit Texten. Nur echte Fotos, Aussagen von tezgel.de. Wird von reels.py eingelesen.
+"""Weitere Reels (R17 bis R144) mit Texten. Nur echte Fotos, Aussagen von tezgel.de. Wird von reels.py eingelesen.
 
 Je Block: Nr|Titel|Zielseite|Satz im Text|Frage|Hashtags, danach je Szene Foto|Zeile oder Foto|Überschrift|Satz (Paar a>b = vorher und nachher).
 Tipp-Reels beginnen ab R37.
 """
+from orte import KARTE, LEISTUNG, lade
+
 STANDARD = "#fliesenleger #wetzlar #gießen #lahndill #mittelhessen"
 DATEN = """
 R31|Noch fünf Duschen ohne Stufe|/bad/barrierefreies-bad|Fünf Duschen ohne Stufe, alles echte Fotos von unserer Arbeit.|Welche passt zu Ihrem Bad?|#duscheohnestufe #bodengleichedusche #walkindusche #badsanierung
@@ -527,7 +529,195 @@ badsanierung-beleg-1|Dunkler Streifen
 nb-111|Rautenbordüre
 start-beleg-bad|Dunkles Mosaik
 nb-125|Travertin mit Rauten
+
+R108|A, B, C oder D: Welches Bad?|/bad/badsanierung|Vier Bäder, vier Richtungen, alles echte Fotos von unserer Arbeit.|A, B, C oder D? Schreiben Sie es in die Kommentare.|#badezimmer #badideen #badfliesen #badsanierung
+nb-001|A: Grün|Große Fliesen in Marmoroptik.
+nb-083|B: Beige|Warm, hell und ruhig.
+nb-070|C: Schwarz|Dunkel mit heller Äderung.
+badsanierung-einstieg|D: Gemustert|Blaue und beige Ornamente.
+
+R109|Was kostet Fliesenlegen? Fünf Teile|/preise|Der Preis setzt sich aus fünf Teilen zusammen. Den festen Preis bekommen Sie nach dem kostenfreien Termin vor Ort.|Welcher Raum ist bei Ihnen dran?|#kosten #renovierung #fliesenverlegen #badsanierung
+nb-006|Boden und Wand vorbereiten|Prüfen, schleifen, ausgleichen.
+leistungen-untergrund|Abdichten|Im Bad nach DIN 18534. Hier ein Balkon.
+nb-093|Verlegen|Große Platten machen mehr Arbeit.
+nb-112|Verfugen|Dazu elastische Fugen am Rand.
+kontakt-eingang|Zuschnitt und Profile|Nur, wenn es nötig ist.
+
+R110|Echt oder Fliese? Raten Sie mit|/fliesen/fliesenarten|Holz, Marmor, Travertin oder Beton? Manches ist echt, manches ist eine Fliese. Alles Fotos von unserer Arbeit.|Wie viele hatten Sie richtig?|#feinsteinzeug #naturstein #holzoptik #quiz
+nb-009|Holz?|Nein, eine Fliese in Dielenform.
+nb-123|Marmor?|Ja, echter weißer Marmor.
+nb-070|Schwarzer Marmor?|Nein, eine Fliese in Marmoroptik.
+nb-125|Travertin?|Ja, echter Naturstein.
+nb-023|Beton?|Nein, eine Fliese in Betonoptik.
+
+R111|Zwei alte Treppen, neu gefliest|/treppen/aussentreppe|Zweimal vorher und nachher, alles echte Fotos von unserer Arbeit.|Wie sieht Ihre Treppe aus?|#vorhernachher #außentreppe #treppensanierung #renovierung
+ref-vorher>ref-nachher|Stufen am Haus
+start-galerie-5|Mit hellen Kanten
+nb-080>nb-077|Treppe zum Keller
+nb-076|Mit dunklen Kanten
+
+R112|Was passiert beim Termin vor Ort?|/termin|Meist dauert der Termin 30 bis 45 Minuten. Er ist für Sie kostenfrei.|Welcher Raum soll neu werden?|#beratung #badsanierung #renovierung #bauherren
+nb-006|Wir schauen uns den Raum an|Boden und Wände werden geprüft.
+nb-062|Wir messen aus|Jede Fläche genau.
+nb-064|Wir beraten Sie|Zu Fliesen, Größe und Fugenfarbe.
+nb-083|Danach kommt das Angebot|Mit festem Preis.
+
+R113|A, B, C oder D: Welche Dusche?|/bad/barrierefreies-bad|Vier Duschen, alles echte Fotos von unserer Arbeit.|A, B, C oder D? Schreiben Sie es in die Kommentare.|#dusche #badideen #walkindusche #badsanierung
+start-dusche|A: Große graue Fliesen|Mit Glaswand, ganz ohne Stufe.
+start-galerie-1|B: Mosaik und Sitzbank|Kleine Steine am Boden und an der Bank.
+barrierefrei-einstieg|C: Weiß und Muster|Weiße Wand, gemusterter Boden.
+nb-110|D: Runde Wand|Gebogen und mit Mosaik belegt.
+
+R114|Neues Bad planen: fünf Schritte|/bad/badplaner|So wird aus einer Idee ein Plan. Eine einfache Skizze und ein paar Fotos reichen für den Anfang.|Speichern Sie das Video für später.|#badplanung #badezimmer #badsanierung #hausbau
+nb-030|Raum ausmessen|Länge, Breite und Höhe.
+nb-026|Fenster und Türen eintragen|Auch Heizkörper und Dachschrägen.
+nb-053|Anschlüsse markieren|Wo kommt das Wasser her, wo läuft es ab?
+nb-084|Wünsche aufschreiben|Dusche, Wanne, Waschtisch, WC.
+start-bad|Farben und Licht aussuchen|Am besten alles zusammen.
+
+R115|Warum kosten große Fliesen mehr? Fünf Gründe|/preise|Große Platten sehen ruhig aus, machen beim Verlegen aber mehr Arbeit.|Groß oder klein: Was gefällt Ihnen?|#grossformat #großefliesen #fliesenverlegen #badsanierung
+nb-093|Schwere Platten|Sehr große wiegen oft 30 bis 50 kg.
+nb-091|Zwei Handwerker pro Platte|Dazu ein Heber mit Saugern.
+nb-024|Der Boden muss eben sein|Oft wird er vorher ausgeglichen.
+nb-095|Genaue Schnitte|Für Anschlüsse und Kanten.
+nb-046|Das bekommen Sie dafür|Weniger Fugen und eine ruhige Fläche.
+
+R116|A, B, C oder D: Welcher Boden?|/fliesen/fliesenarten|Vier Böden, alles echte Fotos von unserer Arbeit.|A, B, C oder D? Schreiben Sie es in die Kommentare.|#bodenfliesen #wohnideen #fliesenboden #interior
+nb-013|A: Achtecke|Grau und Weiß mit dunklem Rahmen.
+nb-049|B: Patchwork|Jede Fliese ein anderes Muster.
+nb-009|C: Holzoptik|Lange Dielen aus Keramik.
+nb-044|D: Hell und groß|Mit schmalen Fugen.
+
+R117|Staub beim Umbau? Das tun wir|/fliesen/renovierung|Sie wohnen während der Arbeiten im Haus? Dann schützen wir Ihre Räume.|Was stört Sie beim Umbau am meisten?|#renovierung #umbau #staubschutz #altbau
+nb-007|Wände gegen Staub|Sie trennen die Baustelle vom Rest.
+nb-005|Luftreiniger|Sie holen feinen Staub aus der Luft.
+nb-063|Wege abdecken|Folie schützt die Treppe.
+nb-004|Besenrein übergeben|Und alles gemeinsam ansehen.
+
+R118|Fünf Extras für Ihre Dusche|/bad/badsanierung|Kleine Dinge, die man jeden Tag merkt. Alles echte Fotos von unserer Arbeit.|Welches Extra hätten Sie gern?|#dusche #badideen #duschnische #badsanierung
+nb-082|Eine Nische|Platz fürs Shampoo, ganz ohne Regal.
+leistungen-einstieg|Licht in der Wand|Hier als zwei schmale Leisten.
+start-galerie-1|Eine Sitzbank|Mit Mosaik belegt wie der Boden.
+nb-048|Eine Duschrinne|Das Gefälle geht nur in eine Richtung.
+start-dusche|Eine Glaswand|Der Raum bleibt offen.
+
+R119|Fünf Wände mit schmalen Fliesen|/fliesen/verlegemuster|Grün, Altrosa oder Weiß: fünf Wände, alles echte Fotos von unserer Arbeit.|Mutige Farbe oder klassisch Weiß?|#metrofliesen #badfliesen #badideen #wandfliesen
+nb-045|Grüne Stäbchen
+fliesen-fischgraet|Graugrün im Fischgrät
+nb-047|Stäbchen in Altrosa
+barrierefrei-einstieg|Weiß in der Dusche
+ort-gaeste-wc|Weiß im Gäste-WC
+
+R120|A, B, C oder D: Welche Terrasse?|/balkon-terrasse/terrassenplatten|Vier Terrassen, alles echte Fotos von unserer Arbeit.|A, B, C oder D? Schreiben Sie es in die Kommentare.|#terrasse #terrassenplatten #gartenideen #balkon
+nb-088|A: Betonoptik|Graue Platten mit offenen Fugen.
+start-beleg-terrasse|B: Blaugrau|Passt gut zu Holz.
+ort-terrasse-erdtoene|C: Erdtöne|Rustikal, mit Beet am Rand.
+balkon-einstieg-hell|D: Hellgrau|Große Platten, viel Licht.
+
+R121|Geld zurück beim Umbau: zwei Wege|/foerderung|Steuerbonus und Zuschuss der Pflegekasse kurz erklärt. Allgemeine Übersicht, keine Steuerberatung. Über den Zuschuss entscheidet Ihre Pflegekasse.|Kannten Sie beide Wege?|#handwerkerbonus #zuschuss #badsanierung #barrierefreiesbad
+nb-083|Der Steuerbonus|20 % der Arbeitskosten, höchstens 1.200 € im Jahr.
+nb-061|Wichtig: überweisen|Bar bezahlt zählt beim Steuerbonus nicht.
+start-dusche|Der Zuschuss der Pflegekasse|Mit Pflegegrad bis zu 4.180 € pro Person.
+nb-085|Wichtig: erst der Antrag|Danach beginnt der Umbau.
+
+R122|Diagonal verlegt: fünf Beispiele|/fliesen/verlegemuster|Schräg verlegte Fliesen bringen Schwung in den Raum. Alles echte Fotos von unserer Arbeit.|Gerade oder schräg?|#verlegemuster #diagonal #badfliesen #travertin
+nb-038|Weiße Fliesen am Boden
+nb-109|Beige an der Wand
+nb-111|Halbhoch an der Wanne
+nb-126|Travertin mit Rahmen
+nb-127|Travertin am Fenster
+
+R123|Fünf Dinge, die Sie aufheben sollten|/fliesen/abnahme|Nach dem Fliesen ist vor der nächsten kleinen Reparatur. Diese fünf Dinge helfen später.|Haben Sie noch Reservefliesen im Keller?|#tipps #eigenheim #fliesen #renovierung
+nb-061|Ein paar Restfliesen|Für spätere Reparaturen.
+nb-092|Name und Farbe der Fliese|Beides steht auf dem Karton.
+nb-097|Die Chargennummer|So passt auch später der Farbton.
+nb-112|Fugenfarbe und Kleber|Am besten gleich notieren.
+nb-084|Die Pflegehinweise|Damit alles lange schön bleibt.
+
+R124|A, B, C oder D: Welche Wanne?|/bad/fliesen|Vier Badewannen, alles echte Fotos von unserer Arbeit.|A, B, C oder D? Schreiben Sie es in die Kommentare.|#badewanne #badideen #mosaik #badezimmer
+badsanierung-einstieg|A: Blaue Ornamente|Gemustert bis an die Wand.
+nb-125|B: Travertin|Naturstein mit Rautenbordüre.
+start-beleg-bad|C: Dunkles Mosaik|Rund um die Wanne.
+bad-beleg-1|D: Weiß mit Licht|Eine Lichtlinie am Rand.
+
+R125|So läuft Ihre Badsanierung: fünf Schritte|/referenzen/badsanierung-grossformat|Vom alten Bad zum neuen: So gehen wir meistens vor. Alles echte Fotos von unserer Arbeit.|Bei welchem Schritt würden Sie gern zusehen?|#badsanierung #baustelle #badezimmer #handwerk
+nb-010|Das Alte kommt raus|Mit möglichst wenig Staub.
+nb-043|Der Untergrund wird vorbereitet|Ausgleichen und grundieren.
+ueber-einstieg|Dann wird abgedichtet|Im Bad nach DIN 18534. Hier ein Balkon.
+nb-098|Jetzt kommen die Fliesen|Klemmen halten alles auf einer Höhe.
+nb-085|Fugen und fertig|Zum Schluss sehen wir alles gemeinsam an.
+
+R126|Fünf dunkle Böden|/fliesen/fliesenarten|Schiefer, Beton oder Anthrazit: fünf dunkle Böden, alles echte Fotos von unserer Arbeit.|Dunkler Boden: ja oder nein?|#bodenfliesen #dunklefliesen #badideen #wohnideen
+nb-020|Große Fliesen im Bad
+nb-019|Bis in die Dusche
+badsanierung-zweier-2|Schieferoptik
+nb-023|Dunkle Betonoptik
+nb-021|Vor weißer Wand
+
+R127|A, B, C oder D: Welche Treppe?|/treppen/aussentreppe|Vier Außentreppen, alles echte Fotos von unserer Arbeit.|A, B, C oder D? Schreiben Sie es in die Kommentare.|#außentreppe #hauseingang #treppe #fassade
+nb-008|A: Beige am Eingang|Große Fliesen, zwei Stufen.
+start-beleg-treppe|B: Anthrazit|Mit Handlauf bis zur Tür.
+start-galerie-5|C: Terrakotta|Mit hellen Kanten.
+nb-076|D: Beige und Schwarz|Dunkle Profile an jeder Stufe.
+
+R128|Termin vor Ort: fünf Dinge, die helfen|/beratung|Nichts davon ist Pflicht. Es hilft nur, schneller zum Angebot zu kommen.|Speichern Sie das Video für Ihren Termin.|#beratung #renovierung #badsanierung #bauherren
+nb-053|Ungefähre Maße|Dazu ein paar Fotos vom Raum.
+nb-003|Das Baujahr|Und was jetzt auf dem Boden liegt.
+nb-063|Eine einfache Skizze|Oder ein Grundriss, falls vorhanden.
+nb-094|Ideen zu Fliesen|Größe, Farbe oder ein Bild, das Ihnen gefällt.
+nb-044|Wunschtermin und Budget|Ein grober Rahmen genügt.
+
+R129|Fünf Bordüren im Bad|/fliesen/verlegemuster|Ein schmales Band verändert die ganze Wand. Alles echte Fotos von unserer Arbeit.|Bordüre: schön oder von gestern?|#bordüre #mosaik #badfliesen #badideen
+nb-109|Rauten rundherum
+nb-111|Rauten über der Wanne
+nb-099|Schmale Stäbchen oben
+start-beleg-dusche|Mosaikband in der Dusche
+nb-110|Rauten an der runden Wand
+
+R130|Balkon sanieren: So gehen wir vor|/referenzen/balkon-stelzlager|Platten auf Stelzlagern liegen ohne Mörtel. Regen läuft darunter ab. Alles echte Fotos von unserer Arbeit.|Wann waren Sie zuletzt gern auf Ihrem Balkon?|#balkonsanierung #stelzlager #balkon #terrassenplatten
+start-galerie-6|Abdichtung und Gefälle|Beides wird zuerst geprüft.
+balkon-stelzlager|Stelzlager setzen|Kleine Füße, in der Höhe verstellbar.
+nb-089|Platten auflegen|Mit offenen Fugen dazwischen.
+balkon-beleg-aluprofil|Der Rand|Ein Profil schließt sauber ab.
+
+R131|Ein ganzes Haus fliesen: fünf Räume|/referenzen/einfamilienhaus-komplett|Von der Dusche bis zum Flur: So passt am Ende alles zusammen. Beispiele aus unserer Arbeit.|Wie viele Räume sind es bei Ihnen?|#neubau #hausbau #einfamilienhaus #bodenfliesen
+nb-058|Wohnräume|Die Fugen laufen von Raum zu Raum.
+nb-063|Flur|Ein heller Boden bis zur Treppe.
+nb-013|Küche|Hier darf es gern gemustert sein.
+nb-064|Gäste-WC|Hier halbhoch gefliest.
+nb-060|Dusche|Mit Rinne und ohne Stufe.
 """
+
+# Orts-Reels R132 bis R144: erst die Karte, dann vier Beispiele. Kein Ortsname steht auf einem Foto (siehe orte.py).
+ORTE = """wetzlar bad:nb-084 dusche:nb-085 treppe:kontakt-eingang wohnen:nb-061
+giessen bad:start-bad dusche:nb-026 wohnen:nb-044 terrasse:balkon-einstieg-hell
+herborn bad:nb-083 gross:nb-054 balkon:balkon-beleg-2 dusche:nb-046
+asslar dusche:nb-082 bad:nb-022 treppe:ref-nachher balkon:nb-079
+marburg bad:badsanierung-beleg-2 dusche:nb-060 dicht:leistungen-untergrund terrasse:nb-088
+solms gross:nb-062 bad:nb-109 fugen:nb-053 terrasse:nb-089
+dillenburg dusche:bad-beleg-4 treppe:start-beleg-treppe fugen:nb-051 wohnen:nb-097
+limburg dusche:start-dusche gross:nb-058 stein:nb-120 balkon:start-lage-balkon
+braunfels bad:nb-086 stein:nb-127 dusche:nb-048 terrasse:start-galerie-4
+butzbach wohnen:nb-009 bad:nb-030 dusche:leistungen-einstieg terrasse:start-beleg-terrasse
+bad-nauheim bad:referenzen-einstieg stein:nb-125 dusche:nb-110 terrasse:nb-079
+haiger bad:bad-einstieg wohnen:nb-013 dusche:nb-011 balkon:nb-074
+friedberg bad:nb-045 grund:nb-006 dusche:barrierefrei-beleg-1 treppe:nb-008"""
+KURZ = {"bad": "Von der Abdichtung bis zur Fuge.", "dusche": "Flacher Einstieg, Gefälle zum Ablauf.", "gross": "Wenige Fugen, ruhige Fläche.",
+        "treppe": "Mit sauberen Kanten an jeder Stufe.", "terrasse": "Auf Wunsch auf Stelzlagern.", "balkon": "Gefälle, Abdichtung und neuer Belag.",
+        "stein": "Für Wand, Boden und Kamin.", "wohnen": "Hält viel aus und ist leicht zu wischen.", "fugen": "Fliesen tauschen, Fugen erneuern.",
+        "dicht": "Damit kein Wasser in Wand und Boden zieht.", "grund": "Erst prüfen, dann ausgleichen."}
+
+
+def orte():
+    daten = {s: (k, satz, tags) for s, _, k, satz, _, tags in lade()}
+    for nr, z in enumerate(ORTE.split("\n"), 132):
+        slug, *teile = z.split()
+        karte, satz, tags = daten[slug]
+        ort = KARTE[slug][0]
+        yield {"id": f"R{nr}", "titel": f"Fliesenleger in {ort}", "ziel": f"/standorte/{slug}", "satz": satz + " Die Fotos zeigen Beispiele unserer Arbeit.",
+               "frage": "Was möchten Sie neu fliesen lassen?", "tags": tags,
+               "szenen": [f"karte:{slug}|{karte.replace(': ', '|') if ': ' in karte else (karte + '|Von hier aus fahren wir zu Ihnen.' if slug == 'asslar' else karte.replace(' von', '|von'))}".replace("|unser", "|Unser").replace("|von", "|Von").rstrip(".") + "."]
+               + [f"{f}|{LEISTUNG[a][0]}|{KURZ[a]}" for a, f in (t.split(":") for t in teile)]}
 
 
 def bloecke():
@@ -535,6 +725,7 @@ def bloecke():
         kopf, *szenen = b.strip().split("\n")
         rid, titel, ziel, satz, frage, tags = kopf.split("|")
         yield {"id": rid, "titel": titel, "ziel": ziel, "satz": satz, "frage": frage, "tags": tags, "szenen": szenen}
+    yield from orte()
 
 
 REELS_NEU = {b["id"]: (b["titel"], b["szenen"]) for b in bloecke()}
@@ -543,7 +734,8 @@ REELS_NEU = {b["id"]: (b["titel"], b["szenen"]) for b in bloecke()}
 def texte():
     out = {}
     for b in bloecke():
+        tags = " ".join(dict.fromkeys(f"{b['tags']} {STANDARD}".split()))
         anfang = f"{b['titel']}\n\n{b['satz']}\n\n{b['frage']}\n\n"
-        out[b["id"]] = {"titel": b["titel"], "ziel": b["ziel"], "instagram": anfang + f"Kostenfreier Termin vor Ort: Link in Bio.\n\n{b['tags']} {STANDARD}",
+        out[b["id"]] = {"titel": b["titel"], "ziel": b["ziel"], "instagram": anfang + f"Kostenfreier Termin vor Ort: Link in Bio.\n\n{tags}",
                         "facebook": anfang + f"Mehr dazu und kostenfreier Termin vor Ort: https://www.tezgel.de{b['ziel']}?utm_source=facebook&utm_medium=social&utm_campaign=reel-{b['id'].lower()}"}
     return out

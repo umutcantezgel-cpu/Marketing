@@ -13,6 +13,7 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).parent))
 from echte_arbeiten import WEB, eintraege, katalog  # noqa: E402
+from orte import karte_svg, lade  # noqa: E402
 from reels_daten import REELS_NEU  # noqa: E402
 
 W, H, TOP, FPS = 1080, 1920, 500, 30
@@ -44,7 +45,7 @@ body{width:1080px;height:1920px;font-family:A;color:#0f172a;position:relative;ov
 .c{position:absolute;left:48px;top:548px;background:#fff;padding:16px 26px 18px;font-size:44px;font-weight:650;border-radius:5px}
 .c.r{background:#dc2626;color:#fff}.u{position:absolute;left:48px;bottom:360px;background:#0f172a;color:#fff;padding:18px 28px 20px;font-size:46px;font-weight:650;border-radius:5px}
 .k{position:absolute;left:48px;right:150px;bottom:370px;background:#fff;border-left:14px solid #dc2626;padding:34px 40px 38px;border-radius:5px}
-.k h2{font-size:66px;line-height:1.08;font-weight:740;letter-spacing:-.02em;text-wrap:balance}.k h2 i{font-style:normal;color:#dc2626;margin-right:.32em}.k p{font-size:44px;line-height:1.3;margin-top:14px;font-weight:520;color:#1e2a44}
+.k h2{font-size:66px;line-height:1.08;font-weight:740;letter-spacing:-.02em;text-wrap:balance}.k h2 i{font-style:normal;color:#dc2626;margin-right:.32em}.k p{font-size:44px;line-height:1.3;margin-top:14px;font-weight:520;color:#1e2a44;text-wrap:balance}
 .e{position:absolute;inset:0;background:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 90px 160px;border-top:24px solid #dc2626}
 .e img{width:760px;margin-left:-12px}.e h1{font-size:92px;margin-top:70px}.e p{font-size:58px;line-height:1.4;margin-top:44px;font-weight:560}.e b{color:#dc2626;font-weight:740}"""
 
@@ -91,11 +92,20 @@ def reel(args):
     rid, ziel = args
     titel, teile = REELS[rid]
     kat, tmp = katalog(), Path(ziel) / f"_{rid}"
-    szenen, seiten = [], {"ende": f'<div class=e><img src="{(WEB / "public/images/logo/tezgel-logo.png").as_uri()}"><h1>Termin vor Ort, kostenfrei</h1><p><b>tezgel.de</b><br>06441 / 44 83 567</p></div>'}
+    szenen, seiten = [], {"ende": f'<div class=e><img src="{(WEB / "public/images/logo/tezgel-logo.png").as_uri()}"><h1>{"A, B, C oder D? Schreiben Sie es uns" if titel.startswith("A, B") else "Termin vor Ort, kostenfrei"}</h1><p><b>tezgel.de</b><br>06441 / 44 83 567</p></div>'}
     for nr, t in enumerate(teile, 1):
         if t.count("|") == 2:  # Tipp mit Überschrift und Satz
             b, h, satz = t.split("|")
             key = f"s{len(szenen)}"
+            if b.startswith("karte:"):  # Orts-Reel: Der Ortsname steht nur über der Karte, nie über einem Foto
+                slug = b[6:]
+                km = next(x[1] for x in lade() if x[0] == slug)
+                rendern(tmp, {"karte": f'<div style="background:#eef0f3;position:absolute;inset:0">{karte_svg(slug, km, 1920, 310)}</div>'})
+                kat[b] = (tmp / "karte.png",)
+                seiten[key] = f"{kopf(titel)}<div class=k><h2>{h}</h2><p>{satz}</p></div>"
+                szenen.append((foto(kat[b][0]), key, 2.7, 0.4))
+                titel = "Das machen wir für Sie"
+                continue
             zahl = f"<i>{nr}</i>" if any(z in titel.lower() for z in ("fünf", "vier dinge")) else ""
             seiten[key] = f"{kopf(titel)}<div class=k><h2>{zahl}{h}</h2><p>{satz}</p></div>"
             szenen.append((foto(kat[b][0]), key, 2.7, 0.4))

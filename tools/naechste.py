@@ -29,6 +29,8 @@ TAG, TAKT = timedelta(hours=24), timedelta(minutes=30)
 JAHR = ["111", "109", "059"]  # nur auf Termine ab 1. Januar 2027
 REELS = ["R" + i for i in ("4 5 37 31 6 24 7 30 9 19 8 18 42 10 17 43 11 22 39 12 20 85 38 97 13 101 21 95 34 99 14 88 25 90 44 107 15 86 23 103 40 96 16 89 27 92 41 98 35 94 45 87 33 102 46 93 36 100 47 104 29 106 48 26 91 49 28 50 32").split()]
 REELS[20:20] = ["R" + i for i in ("68 51 70 72 76 74 67 62 54 78 83 52 69 63 53 82 56 65 73 58 84 64 59").split()]
+NEU = ("108 132 111 109 113 133 110 112 116 135 114 124 134 118 117 127 137 115 120 136 125 119 140 121 122 139 123 126 138 128 129 141 130 131 142 143 144").split()
+REELS = REELS[:REELS.index("R13")] + [x for a, b in zip(REELS[REELS.index("R13"):], ["R" + i for i in NEU]) for x in (b, a)] + REELS[REELS.index("R13") + len(NEU):]  # ab R13 abwechselnd neu und alt
 STORY_TZ = "119 118 120 122 065 121 114 123 126 115 124 113 116 125 117".split()
 
 
