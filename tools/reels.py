@@ -100,7 +100,7 @@ def reel(args):
             if b.startswith("karte:"):  # Orts-Reel: Der Ortsname steht nur über der Karte, nie über einem Foto
                 slug = b[6:]
                 km = next(x[1] for x in lade() if x[0] == slug)
-                rendern(tmp, {"karte": f'<div style="background:#eef0f3;position:absolute;inset:0">{karte_svg(slug, km, 1920, 310)}</div>'})
+                rendern(tmp, {"karte": f'<div style="background:#eef0f3;position:absolute;inset:0">{karte_svg(slug, km, 1920, 190 if slug == "friedberg" else 310)}</div>'})
                 kat[b] = (tmp / "karte.png",)
                 seiten[key] = f"{kopf(titel)}<div class=k><h2>{h}</h2><p>{satz}</p></div>"
                 szenen.append((foto(kat[b][0]), key, 2.7, 0.4))
