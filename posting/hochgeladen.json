@@ -530,5 +530,26 @@
   "EA-67": "6b34fefd35c3e84956542f5b",
   "EA-68": "6b34fefe8a0d3d9003de4f9e",
   "story:EA-33": "6b34feffe91b07b2f62f5813",
-  "story:EA-34": "6b34ff01e91b07b2f62f5816"
+  "story:EA-34": "6b34ff01e91b07b2f62f5816",
+  "WA-34": [
+    "6b3501d18a0d3d9003de55c4",
+    "6b3501d135c3e849565435ab",
+    "6b3501d2e91b07b2f62f5e6a",
+    "6b3501d3c0386f9d132f13f4",
+    "6b3501d4c0386f9d132f13f8",
+    "6b3501d52a84d7a2711f0fb9",
+    "6b3501d69f76bf9ccc532d9b",
+    "6b3501d735c3e849565435ba"
+  ],
+  "WA-35": [
+    "6b3501d89f76bf9ccc532da0",
+    "6b3501d8d4a4df948b03c3f0",
+    "6b3501dac0386f9d132f1402",
+    "6b3501da9f76bf9ccc532da4",
+    "6b3501dbd4a4df948b03c3f8",
+    "6b3501dce91b07b2f62f5e84",
+    "6b3501dd2a84d7a2711f0fcb"
+  ],
+  "EA-69": "6b3501de9f76bf9ccc532dab",
+  "story:EA-35": "6b3501df9f76bf9ccc532db0"
 }
