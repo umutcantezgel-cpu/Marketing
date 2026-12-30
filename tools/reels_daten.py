@@ -1,4 +1,4 @@
-"""Weitere Reels (R17 bis R144) mit Texten. Nur echte Fotos, Aussagen von tezgel.de. Wird von reels.py eingelesen.
+"""Weitere Reels (R17 bis R192) mit Texten. Nur echte Fotos, Aussagen von tezgel.de. Wird von reels.py eingelesen.
 
 Je Block: Nr|Titel|Zielseite|Satz im Text|Frage|Hashtags, danach je Szene Foto|Zeile oder Foto|Überschrift|Satz (Paar a>b = vorher und nachher).
 Tipp-Reels beginnen ab R37.
@@ -686,6 +686,60 @@ nb-063|Flur|Ein heller Boden bis zur Treppe.
 nb-013|Küche|Hier darf es gern gemustert sein.
 nb-064|Gäste-WC|Hier halbhoch gefliest.
 nb-060|Dusche|Mit Rinne und ohne Stufe.
+
+R184|A, B, C oder D: Welcher Balkon?|/balkon-terrasse/balkonsanierung|Vier Balkone, alles echte Fotos von unserer Arbeit.|A, B, C oder D? Schreiben Sie es in die Kommentare.|#balkon #balkonsanierung #balkonideen #bodenfliesen
+start-galerie-3|A: Anthrazit|Rechteckig und versetzt verlegt.
+start-lage-balkon|B: Hellgrau|Große Fliesen, weißes Geländer.
+balkon-beleg-2|C: Rosébraun|Mit geraden Fugen.
+nb-074|D: Beige|In Steinoptik, mit passendem Sockel.
+
+R185|A, B, C oder D: Welches Muster?|/fliesen/verlegemuster|Vier Muster, alles echte Fotos von unserer Arbeit.|A, B, C oder D? Schreiben Sie es in die Kommentare.|#verlegemuster #fischgrät #ornamentfliesen #wohnideen
+nb-004|A: Sterne|Braun und Rosé im Treppenhaus.
+fliesen-fischgraet|B: Fischgrät|Schmale grüne Fliesen an der Wand.
+nb-112|C: Römischer Verband|Mehrere Größen, ein Muster.
+nb-038|D: Schräg verlegt|Weiße Fliesen, daneben Mosaik.
+
+R186|A, B, C oder D: Welche Nische?|/blog/wandnischen-dusche-planen|Vier Wandnischen, alles echte Fotos von unserer Arbeit.|A, B, C oder D? Schreiben Sie es in die Kommentare.|#duschnische #badideen #badfliesen #badsanierung
+nb-082|A: Zwei nebeneinander|In großen grauen Fliesen.
+nb-068|B: Schwarz|Marmoroptik mit Metallkante.
+nb-099|C: Weiß|Oben ein Band aus Mosaik.
+nb-065|D: Über der Wanne|Beige mit Metallkante.
+
+R187|A, B, C oder D: Welche Duschwand?|/bad/fliesen|Vier Duschen, vier Wände, alles echte Fotos von unserer Arbeit.|A, B, C oder D? Schreiben Sie es in die Kommentare.|#dusche #wandfliesen #badideen #badfliesen
+nb-117|A: Mosaikstreifen|Von oben nach unten.
+nb-071|B: Holzoptik|Eine Fliese, die wie Holz aussieht.
+start-lage-dusche|C: Dunkler Streifen|Dazu große weiße Fliesen.
+nb-087|D: Marmoroptik|Hell und glänzend.
+
+R188|A, B, C oder D: Welches WC?|/blog/gaeste-wc-fliesen|Vier Ideen für die Wand am WC, alles echte Fotos von unserer Arbeit.|A, B, C oder D? Schreiben Sie es in die Kommentare.|#gästewc #badideen #wandfliesen #metrofliesen
+ort-gaeste-wc|A: Weiß|Schmale Fliesen, versetzt verlegt.
+nb-101|B: Mosaik|Kleine Stäbchen in Steinoptik.
+nb-064|C: Grau|Große Fliesen, halbhoch.
+nb-109|D: Beige|Schräg verlegt, mit Rauten.
+
+R189|Wozu ist das da? Raten Sie mit|/fliesen/verlegetechnik|Vier Dinge von unseren Baustellen. Alles echte Fotos von unserer Arbeit.|Was hätten Sie gewusst?|#quiz #handwerk #baustelle #fliesenverlegen
+nb-093|Wozu die Klemmen?|Sie halten alle Fliesen auf einer Höhe.
+balkon-stelzlager|Wozu die kleinen Füße?|Sie tragen die Platten. Regen läuft darunter ab.
+ueber-einstieg|Wozu das blaue Band?|Es macht die Ränder dicht.
+nb-024|Wozu der Streifen an der Wand?|Er lässt dem Boden Platz zum Dehnen.
+
+R190|Echt oder Fliese? Teil 2|/blog/feinsteinzeug-oder-naturstein-vergleich|Manches ist echter Stein, manches eine Fliese. Alles Fotos von unserer Arbeit.|Wie viele hatten Sie richtig?|#quiz #naturstein #feinsteinzeug #travertin
+nb-097|Echtes Holz?|Nein, eine Fliese in Dielenform.
+nb-120|Echter Travertin?|Ja, echter Naturstein.
+nb-105|Brauner Marmor?|Nein, eine Fliese in Marmoroptik.
+nb-112|Travertin im Flur?|Nein, eine Fliese in Travertinoptik.
+
+R191|Barrierefreie Dusche: Was gehört dazu?|/referenzen/barrierefreies-duschbad|Diese Punkte planen wir bei einer Dusche ohne Stufe immer mit. Alles echte Fotos von unserer Arbeit.|Für wen wäre so eine Dusche eine Hilfe?|#barrierefreiesbad #duscheohnestufe #wohnenimalter #badsanierung
+start-dusche|Kein Einstieg mehr|Der Boden läuft ohne Stufe durch.
+nb-085|Gefälle|Der Boden neigt sich zum Ablauf.
+barrierefrei-beleg-1|Halt für die Füße|Mosaik hat viele Fugen und ist griffiger.
+leistungen-untergrund|Abdichtung|Im Bad nach DIN 18534. Hier ein Balkon.
+
+R192|Fliesen im Wohnzimmer: So gehen wir vor|/referenzen/wohnbereich-fussbodenheizung|Vom Estrich bis zum fertigen Boden, auch mit Fußbodenheizung. Alles echte Fotos von unserer Arbeit.|Fliesen im Wohnzimmer: ja oder nein?|#wohnzimmer #bodenfliesen #fußbodenheizung #neubau
+nb-024|Feuchte messen|Erst muss der Boden trocken genug sein.
+nb-058|Fugen planen|Sie laufen von Raum zu Raum.
+nb-093|Verlegen|Klemmen halten alles auf einer Höhe.
+nb-061|Fertig|Ein heller Boden, leicht zu wischen.
 """
 
 # Orts-Reels R132 bis R144: erst die Karte, dann vier Beispiele. Kein Ortsname steht auf einem Foto (siehe orte.py).
@@ -720,12 +774,135 @@ def orte():
                + [f"{f}|{LEISTUNG[a][0]}|{KURZ[a]}" for a, f in (t.split(":") for t in teile)]}
 
 
+# Leistung und Ort R145 bis R183, passend zu den Seiten /leistungen/<bad|aussen|wohnen>/<ort>: Karte, dann vier Beispiele.
+# Je Leistung: Titel, Titel über den Fotos, Hashtags, Sätze, Fragen, danach Fotos (Blickfang | Einzelheit | Arbeitsschritt).
+LEISTUNG_ORT = [("bad", "Badsanierung in", "Unsere Bäder: echte Fotos", "#badsanierung #badezimmer #badideen",
+                 ["Wir erneuern Bäder und bauen Duschen ohne Stufe.", "Aus dem alten Bad wird ein neues, von der Abdichtung bis zur letzten Fuge.",
+                  "Statt der Wanne bauen wir auf Wunsch eine Dusche ohne Stufe.", "Wohnen Sie während der Arbeit im Haus? Dann schützen wir die Räume vor Staub."],
+                 ["Was stört Sie an Ihrem Bad am meisten?", "Wanne oder Dusche: Was hätten Sie gern?"], """
+nb-083|Dusche und Wanne|Beides in einem Bad.
+start-dusche|Dusche ohne Stufe|Mit Glaswand und großen Fliesen.
+nb-110|Runde Duschwand|Mit Mosaik belegt.
+start-bad|Bad im Dachgeschoss|Dusche hinter Glas, beige Fliesen.
+nb-070|Schwarze Marmoroptik|Dunkel mit heller Äderung.
+nb-026|Dusche unter dem Fenster|Mit Rinne und Nische.
+leistungen-einstieg|Licht in der Dusche|Zwei schmale Leisten in der Wand.
+nb-001|Grüne Marmoroptik|Eine Wand als Blickfang.
+badsanierung-einstieg|Blaue Ornamente|Rund um die Badewanne.
+referenzen-einstieg|Weiße Marmoroptik|Hell und ruhig.
+nb-125|Travertin an der Wanne|Echter Naturstein.
+bad-einstieg|Helles Bad|Mit Dusche hinter Glas.
+nb-045|Grüne Stäbchen|Schmale Fliesen an der Rückwand.
+--
+nb-085|Punktablauf|Der Boden neigt sich zum Ablauf.
+nb-098|Zwei Nischen|Platz fürs Shampoo, ganz ohne Regal.
+nb-048|Duschrinne|Das Gefälle geht nur in eine Richtung.
+nb-064|Gäste-WC|Hier halbhoch gefliest.
+start-galerie-1|Sitzbank in der Dusche|Mit Mosaik belegt.
+nb-109|Bordüre aus Rauten|Schräg verlegte Fliesen in Beige.
+nb-022|Wanne unter der Schräge|So wird der Platz genutzt.
+nb-046|Große Fliesen|Weniger Fugen, weniger putzen.
+nb-101|Eine Wand betonen|Mit Mosaik hinter dem WC.
+barrierefrei-einstieg|Muster am Boden|Dazu weiße Fliesen an der Wand.
+nb-082|Bis ans Fenster gefliest|Dazu zwei Nischen und ein Punktablauf.
+nb-099|Nische mit Metallkante|Oben ein Band aus Mosaik.
+nb-014|Boden in Holzoptik|Dazu große Fliesen in der Dusche.
+--
+ueber-einstieg|Abdichtung|Im Bad nach DIN 18534. Hier ein Balkon.
+nb-043|Vorbereiten|Erst der Untergrund, dann die Fliesen.
+nb-093|Eben verlegen|Klemmen halten alles auf einer Höhe.
+nb-031|Gefälle zum Ablauf|Mit schrägen Schnitten im Boden.
+nb-095|Genaue Ausschnitte|Für Spülung und Anschlüsse."""),
+                ("aussen", "Balkon und Terrasse in", "Balkon und Terrasse: echte Fotos", "#balkon #terrasse #balkonsanierung",
+                 ["Wir machen Balkone und Terrassen dicht und verlegen einen neuen Belag.", "Ein Balkon braucht Gefälle vom Haus weg. Das prüfen wir zuerst.",
+                  "Platten für die Terrasse legen wir auch auf Stelzlager. Regen läuft darunter ab.", "Auch Außentreppen und Eingänge fliesen wir neu."],
+                 ["Balkon oder Terrasse: Was ist bei Ihnen dran?", "Wann waren Sie zuletzt gern auf Ihrem Balkon?"], """
+balkon-einstieg-hell|Terrasse in Hellgrau|Große Platten, viel Licht.
+start-galerie-3|Balkon in Anthrazit|Versetzt verlegt.
+nb-078|Dachterrasse|Graue Fliesen, versetzt verlegt.
+start-beleg-terrasse|Terrasse in Blaugrau|Passt gut zu Holz.
+nb-088|Platten in Betonoptik|Regen läuft durch die offenen Fugen ab.
+ort-terrasse-erdtoene|Terrasse in Erdtönen|Mit Beet am Rand.
+start-lage-balkon|Balkon in Hellgrau|Große Fliesen, weißes Geländer.
+start-galerie-4|Terrasse mit Geländer|Große Platten in Hellgrau.
+balkon-beleg-2|Balkon in Rosébraun|Mit geraden Fugen.
+nb-074|Balkon in Steinoptik|Mit passendem Sockel.
+nb-089|Terrasse mit Podest|Graue Platten mit offenen Fugen.
+balkon-beleg-3|Rustikale Terrasse|Mit einem Rost für das Wasser.
+nb-079|Dachterrasse von oben|Graue Fliesen, weißes Geländer.
+--
+kontakt-eingang|Stufen am Eingang|Ein Profil schützt die Kante.
+start-beleg-treppe|Außentreppe|Anthrazit, bis zur Haustür.
+balkon-beleg-aluprofil|Sauberer Rand|Mit einem Profil aus Aluminium.
+ref-nachher|Treppe in Terrakotta|Mit hellen Kanten.
+nb-073|Übergang zur Treppe|Mit Kantenprofil und Sockel.
+nb-076|Treppe zum Keller|Dunkle Kanten, gut zu sehen.
+balkon-beleg-anthrazit|Balkon am Haus|Dunkle Fliesen bis an die Wand.
+nb-008|Hauseingang|Podest und Stufen aus großen Fliesen.
+nb-077|Ablauf an der Treppe|Damit kein Wasser stehen bleibt.
+--
+ueber-einstieg|Erst abdichten|Dichtband schließt die Ränder.
+balkon-stelzlager|Platten auf Stelzlagern|Ganz ohne Mörtel.
+start-galerie-6|Gefälle vom Haus weg|Mindestens 1,5 bis 2 %."""),
+                ("wohnen", "Fliesen verlegen in", "Böden und Wände: echte Fotos", "#fliesenverlegen #bodenfliesen #wohnideen",
+                 ["Wir verlegen Fliesen in Wohnräumen, Küchen, Fluren und auf Treppen.", "Große Fliesen haben weniger Fugen. Sie sind seit 2014 ein Schwerpunkt bei uns.",
+                  "Haben Sie eine Fußbodenheizung? Dann stimmen wir den Aufbau darauf ab.", "Vor dem Verlegen prüfen wir, ob der Boden eben und trocken genug ist."],
+                 ["Welcher Raum soll neu werden?", "Fliesen im Wohnzimmer: ja oder nein?"], """
+nb-061|Wohnraum|Große helle Fliesen bis zum Fenster.
+nb-013|Küche|Achtecke in Grau und Weiß.
+nb-009|Holzoptik|Dielen aus Keramik.
+nb-004|Treppenhaus|Sterne rund um die Treppe.
+nb-044|Große Fliesen|Schmale Fugen, ruhige Fläche.
+nb-049|Patchwork|Viele Muster, ein Boden.
+nb-112|Flur|Mehrere Größen, ein Muster.
+nb-058|Zwei Räume, ein Boden|Die Fugen laufen durch.
+nb-023|Betonoptik|Ein dunkler, ruhiger Boden.
+nb-063|Heller Flur|Große Fliesen bis zur Treppe.
+nb-054|Neubau|Große helle Fliesen, frisch verlegt.
+nb-097|Frisch verfugt|Boden in Holzoptik.
+nb-062|Gerade Fugen|Durch den ganzen Raum.
+--
+nb-102|Wand am Ofen|Aus Bruchmosaik, von Hand gesetzt.
+fliesen-fischgraet|Fischgrät|Schmale Fliesen an der Wand.
+nb-123|Kamin|Echter weißer Marmor.
+ort-gaeste-wc|Gäste-WC|Schmale weiße Fliesen.
+nb-103|Türrahmen|Eingefasst mit Mosaik.
+nb-096|Holz? Nein, Fliese|Hier an der Wand.
+kontakt-eingang|Treppe|Saubere Kanten an jeder Stufe.
+nb-127|Naturstein|Travertin rund ums Fenster.
+nb-064|Kleine Räume|Auch hier passen große Fliesen.
+--
+nb-006|Boden prüfen|Erst prüfen, dann ausgleichen.
+nb-093|Eben verlegen|Klemmen halten alles auf einer Höhe.
+nb-024|Vorbereiten|Mit Randstreifen an den Wänden.
+nb-005|Alter Boden raus|Mit möglichst wenig Staub.""")]
+FOLGE = {titel: folge for _, titel, folge, *_ in LEISTUNG_ORT}  # Titel über den Fotos, ohne Ortsnamen
+
+
+def leistung_ort():
+    daten, nr = {s: (k, tags) for s, _, k, _, _, tags in lade()}, 145
+    slugs = [z.split()[0] for z in ORTE.split("\n")]
+    for li, (kurz, titel, _, htags, saetze, fragen, fotos) in enumerate(LEISTUNG_ORT):
+        blick, einzel, arbeit = [t.strip().split("\n") for t in fotos.split("\n--\n")]
+        for i, slug in enumerate(slugs):
+            karte, tags = daten[slug]
+            weg = {"asslar": "Unser Betrieb sitzt hier in Aßlar.", "wetzlar": "Unser Betrieb sitzt gleich nebenan in Aßlar, unser Lager im Dillfeld."}.get(slug, f"Nach {KARTE[slug][0]} sind es {karte[0].lower() + karte[1:]}.")
+            tags = " ".join(h for h in tags.split() if h not in ("#naturstein", "#barrierefreiesbad", "#küchenboden", "#marmor", "#neubau") and (kurz == "bad" or "badsanierung" not in h))
+            j = i + li * 4  # je Leistung versetzt, damit ein Ort nicht dreimal dieselbe Stelle bekommt
+            yield {"id": f"R{nr}", "titel": f"{titel} {KARTE[slug][0]}", "ziel": f"/leistungen/{kurz}/{slug}", "satz": f"{saetze[i % 4]} {weg} Die Fotos zeigen Beispiele unserer Arbeit.",
+                   "frage": fragen[i % 2], "tags": f"{tags} {htags}",
+                   "szenen": [f"karte:{slug}|" + ("Hier ist unser Betrieb|Von hier aus fahren wir zu Ihnen." if slug == "asslar" else "Gleich nebenan|Unser Lager liegt im Dillfeld." if slug == "wetzlar" else karte.replace(" von", "|Von") + "."),
+                              blick[j % len(blick)], einzel[j % len(einzel)], arbeit[j % len(arbeit)], einzel[(j + 5) % len(einzel)]]}
+            nr += 1
+
+
 def bloecke():
     for b in DATEN.strip().split("\n\n"):
         kopf, *szenen = b.strip().split("\n")
         rid, titel, ziel, satz, frage, tags = kopf.split("|")
         yield {"id": rid, "titel": titel, "ziel": ziel, "satz": satz, "frage": frage, "tags": tags, "szenen": szenen}
     yield from orte()
+    yield from leistung_ort()
 
 
 REELS_NEU = {b["id"]: (b["titel"], b["szenen"]) for b in bloecke()}

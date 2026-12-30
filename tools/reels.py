@@ -14,7 +14,7 @@ from PIL import Image
 sys.path.insert(0, str(Path(__file__).parent))
 from echte_arbeiten import WEB, eintraege, katalog  # noqa: E402
 from orte import karte_svg, lade  # noqa: E402
-from reels_daten import REELS_NEU  # noqa: E402
+from reels_daten import FOLGE, REELS_NEU  # noqa: E402
 
 W, H, TOP, FPS = 1080, 1920, 500, 30
 # Paare (a>b) sind Vorher und Nachher derselben Baustelle.
@@ -104,7 +104,7 @@ def reel(args):
                 kat[b] = (tmp / "karte.png",)
                 seiten[key] = f"{kopf(titel)}<div class=k><h2>{h}</h2><p>{satz}</p></div>"
                 szenen.append((foto(kat[b][0]), key, 2.7, 0.4))
-                titel = "Das machen wir für Sie"
+                titel = next((v for k, v in FOLGE.items() if titel.startswith(k + " ")), "Das machen wir für Sie")
                 continue
             zahl = f"<i>{nr}</i>" if any(z in titel.lower() for z in ("fünf", "vier dinge")) else ""
             seiten[key] = f"{kopf(titel)}<div class=k><h2>{zahl}{h}</h2><p>{satz}</p></div>"
