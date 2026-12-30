@@ -1,6 +1,6 @@
 # Tagesplan Coday
 
-Stand 29.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
+Stand 30.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochenende 10:00, 14:00, 18:30), im Mittags-Slot ein Website-Showcase, solange freigegebene Showcase-Posts passen; zeitlose Bild-Posts kommen frühestens nach 90 Tagen wieder, ohne Stories. Die geplante Aufgabe in Claude Code baut den Plan jeden Morgen neu und stellt die Posts für heute und die nächsten 2 Tage in Buffer ein, siehe [posting/README.md](../posting/README.md).
 
 ⚠️ Wartet auf Freigabe (Gründe unten): Der Termin ist vorläufig. Der Post geht erst raus, wenn seine ID in `posting/geprueft.txt` steht, und rückt bis dahin jeden Tag nach.  
 ✋ Story mit Sticker (Umfrage, Quiz, Link): Metricool erinnert in der App, der Sticker kommt von Hand dazu.
@@ -129,6 +129,7 @@ Stand 29.12.2026: 3 Feed-Posts pro Tag (werktags 07:30, 12:30, 18:00, am Wochene
 | Mo 26.04.2027 | 🎬 CD-W003 Fliesenverlegung Tezgel: Fliesen-Konfigurator ([Case Study](https://www.codayweb.de/de/work/fliesen-tezgel), Textvariante 2) (Wiederholung) | Fliesen-Konfigurator für Fliesenverlegung Tezgel: Materialbedarf ausrechnen statt raten Rechnen statt raten: Wer ein Bad oder einen Boden plant, sieht vorab, wie viel Material samt Verschnitt nötig ist. Laut Seite speichert die Website dabei nichts. |  |
 | Di 27.04.2027 | 🎬 CD-W006 Rêve Pur: Preise und Zeiten ([Case Study](https://www.codayweb.de/de/work/reve-pur), Textvariante 2) (Wiederholung) | Preise und Zeiten für Rêve Pur: jede Behandlung mit Dauer und Preis Viele Behandlungen mit unterschiedlicher Dauer und unterschiedlichem Preis, übersichtlich auf einer Seite, damit die Wahl leicht fällt. |  |
 | Mi 28.04.2027 | 🎬 CD-W009 Bad & Energie: Bewerbung ([Case Study](https://www.codayweb.de/de/work/bad-energie-karriere), Textvariante 2) (Wiederholung) | Bewerbung für Bad & Energie: in 60 Sekunden, ohne Lebenslauf Ohne Lebenslauf und in vier Schritten, dazu WhatsApp mit vorbereitetem Text, Telefon und E-Mail. So gelingt die Bewerbung auch vom Handy aus. |  |
+| Do 29.04.2027 | 🎬 CD-W012 AKAN Dienstleistung: Referenzen (Vorher/Nachher) ([Case Study](https://www.codayweb.de/de/work/akan), Textvariante 2) (Wiederholung) | Referenzen für AKAN Dienstleistung: vorher und nachher per Schieberegler Vorher und nachher direkt vergleichen: fünf Beispiele mit Schieberegler, ergänzt durch eine Galerie mit Kategorienfilter. |  |
 
 ## Wartet auf Freigabe
 
@@ -150,7 +151,7 @@ Zum Freigeben die ID in `posting/geprueft.txt` eintragen, sobald der Kunde zuges
 
 ## Leere Slots
 
-239 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-29 um 18:00. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
+240 Slots ohne Post in den nächsten 120 Tagen, der erste am 2026-12-30 um 12:30. Dafür braucht es neue Posts oder freigegebene Showcase-Posts.
 
 ## Nicht eingeplant
 
