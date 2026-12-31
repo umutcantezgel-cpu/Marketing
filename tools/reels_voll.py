@@ -49,6 +49,12 @@ nb-063|Folie|.6|1
 nb-063|Flur|0|.35
 nb-120||.5|1
 leistungen-einstieg||0|.15""".splitlines()]
+# Orts-Reels (seit 31.12.): erst ein Foto mit einer Frage, noch ein Foto, dann die Karte. Mit der Karte am Anfang hatten sie in der Mitte 23 Aufrufe, alle anderen 112.
+FANG = {"Badsanierung in": ["Neues Bad geplant?", "So kann Ihr neues Bad aussehen", "Gefällt Ihnen dieses Bad?", "Altes Bad? Das geht schöner"],
+        "Balkon und Terrasse in": ["Balkon oder Terrasse neu?", "Gefällt Ihnen das für draußen?", "So kann es bei Ihnen draußen aussehen"],
+        "Fliesen verlegen in": ["Neue Fliesen geplant?", "Gefällt Ihnen das für zu Hause?", "So kann es bei Ihnen aussehen"],
+        "Fliesenleger in": ["Was dürfen wir für Sie fliesen?", "Neu fliesen? So kann es aussehen", "Gefällt Ihnen das für zu Hause?"]}
+BAUSTELLE = {'nb-063'}  # Foto zeigt noch einen Rohbau, dort passt nur „Neue Fliesen geplant?“
 FRAGE = "<span class='v r f'>Häufige Frage</span>"  # über den Titeln von R201 bis R240
 MEHR = """.f{margin:0 0 26px!important}.o{height:760px}h1{font-size:88px;margin-top:0}
 .b{position:absolute;left:64px;right:170px;bottom:440px;background:#fff;color:#0f172a;border-left:14px solid #dc2626;padding:28px 36px 32px;border-radius:5px}
@@ -101,6 +107,11 @@ def szenen_aus(rid):
                 r.append([x, f"<h1>{titel}</h1><span class='v {art}'>{chip}</span>", f"<h2>{q[1]}</h2>", d])
         else:
             r.append([q[0], f"<h1>{titel}</h1>", f"<h2>{q[1]}</h2>", 2.0])
+    if r[0][0].startswith("karte:"):
+        fang = next(v for k, v in FANG.items() if voll.startswith(k + " "))
+        karte, a, b, c = r[:4]
+        a[1] = f"<h1>{fang[0 if a[0] in BAUSTELLE else int(rid[1:]) % len(fang)]}</h1>"
+        r = [a, b, karte, c]
     r[0][3] = max(r[0][3], ERSTE)
     return voll, r
 
