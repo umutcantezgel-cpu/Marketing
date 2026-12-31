@@ -48,17 +48,19 @@ def ton(f, n, abfall, teile):
     return sum(a * np.sin(2 * np.pi * f * m * t) * np.exp(-t * abfall * (1 + .55 * (m - 1))) for m, a in teile)
 
 
-def musik(datei, nr):
+def musik(datei, nr, dauer=DAUER):
     """Ruhige Kalimba mit Fläche, leiser Bass und Besen. Vier Tonarten, zwei Muster, Schluss auf dem Grundton."""
     rng = np.random.default_rng(100 + nr)
     grund = [60, 57, 62, 55][nr % 4]
-    takt = DAUER / 6  # sechs Akkorde
+    anz = max(6, round(dauer / 1.2))  # sechs Akkorde, bei langen Videos mehr
+    takt = dauer / anz
     akk = [[0, 4, 7], [-5, -1, 2], [-3, 0, 4], [-7, -3, 0], [-5, -1, 2], [0, 4, 7]]
     if nr % 8 >= 4:
         akk[1], akk[2] = [-3, 0, 4], [-7, -3, 0]
         akk[3] = [2, 5, 9]
+    akk = (akk[:4] * anz)[:anz - 2] + akk[4:]
     hz = lambda m: 440 * 2 ** ((m - 69) / 12)  # noqa: E731
-    n = int(SR * (DAUER + 2))
+    n = int(SR * (dauer + 2))
     trocken, nass = np.zeros((n, 2)), np.zeros((n, 2))
 
     def dazu(ziel, x, t, laut, pan=0.0):
@@ -93,7 +95,7 @@ def musik(datei, nr):
     g = n + m
     echo = np.stack([np.fft.irfft(np.fft.rfft(nass[:, c], g) * np.fft.rfft(hall[:, c], g), g)[:n] for c in (0, 1)], 1)
     x = trocken + nass + echo * .035
-    x = x[:int(SR * DAUER)]
+    x = x[:int(SR * dauer)]
     aus = int(SR * .5)
     x[-aus:] *= np.linspace(1, 0, aus)[:, None] ** 1.5
     x *= .7 / np.abs(x).max()
