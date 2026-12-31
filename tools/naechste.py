@@ -58,8 +58,15 @@ def feed():
             reihe, o = reihe + o[:1], o[1:]
     reels = [{"id": k, **v} for k, v in lade("reels.json", {}).items() if "instagram" in v and "buffer" in v]
     reels.sort(key=lambda r: (REELS + [r["id"]]).index(r["id"]))
+    kurzvideos = lade("kurzvideos.json", {})
+    kv = [{"id": i, "reel": kurzvideos[i], "echt": True, "bild_ig": None, "bild_fl": None, **t} for i, t in lade("kurzvideo-texte.json", {}).items() if i in kurzvideos]
     reihe += reels + [tz["TZ-" + i] for i in JAHR]
+    for x, r in enumerate(kv):  # neue Kurzvideos gleichmäßig zwischen die Reels
+        reihe.insert(len(reihe) - len(JAHR) - len(reels) + min(2 * x + 1, len(reels) + x), r)
     for p in reihe:
+        if p["id"].startswith("KV"):
+            yield p
+            continue
         if p["id"].startswith("R"):
             yield {"id": p["id"], "echt": True, "reel": p["buffer"], "titel": p["titel"], "instagram": p["instagram"],
                    "andere": p["facebook"].replace("utm_source=facebook", "utm_source={netz}"), "bild_ig": None, "bild_fl": None}
@@ -96,10 +103,14 @@ def offen(erledigt, videos=1):
     """
     k = lade("kurzvideos.json", {}) if videos > 1 else {}
     alle = [kurz(x, k) for x in feed() if x["id"] not in erledigt and x["id"][3:] not in JAHR]
-    lang, kurze, p, seit = [x for x in alle if x["id"].startswith("R")], [x for x in alle if x["id"] in k], [x for x in alle if "reel" not in x], 0
-    r = [x for paar in zip(lang, kurze) for x in paar] + lang[len(kurze):] + kurze[len(lang):]
+    r, p, seit = [x for x in alle if "reel" in x], [x for x in alle if "reel" not in x], 0
+    if k:  # lange und kurze Videos abwechselnd, neue Kurzvideos (KV) erst nach den alten Fotoposts (EA)
+        lang, kurze = [x for x in r if x["id"].startswith("R")], sorted((x for x in r if not x["id"].startswith("R")), key=lambda x: x["id"][:2])
+        r = [x for paar in zip(lang, kurze) for x in paar] + lang[len(kurze):] + kurze[len(lang):]
+    else:  # LinkedIn: dort laufen dieselben Fotos noch als Bild, die Kurzvideos dazu kommen ganz am Schluss
+        r.sort(key=lambda x: x["id"].startswith("KV"))
     for i in reversed(erledigt):
-        if not i.startswith("R") and i not in k:
+        if not i.startswith(("R", "KV")) and i not in k:
             break
         seit += 1
     while r or p:

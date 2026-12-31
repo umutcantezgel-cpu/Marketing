@@ -2,7 +2,8 @@
 """Kurzvideos (1080x1920, etwa 7 Sekunden) aus den Fotos „Echte Arbeit“: Vollbild mit Kamerafahrt, kurzer Text, eigene Musik.
 
   python3 tools/kurzvideos.py <Zielordner> [EA-47 EA-48 ...]
-  python3 tools/kurzvideos.py eintragen EA-47=BUFFERID ...      nach posting/kurzvideos.json
+  python3 tools/kurzvideos.py eintragen EA-47=BUFFERID ...      nach posting/kurzvideos.json, neue Texte (KV) nach posting/kurzvideo-texte.json
+Texte in tools/kurzvideos_daten.py. EA = Fotopost läuft als Video statt als Bild, KV = Foto lief schon als Bild und bekommt neuen Text.
 
 Warum so: Instagram zeigt Reels seltener, die stumm sind, einen Rand haben, unscharf sind oder fast nur aus Text bestehen
 (about.instagram.com, „Instagram Ranking Explained“). Einzelbilder kamen bis 31.12. auf 18 Aufrufe, Videos auf 114.
@@ -11,6 +12,7 @@ Fotos: Ausschnitt wie auf tezgel.de. Gibt es das Original im Website-Repo, wird 
 Braucht numpy und opencv-python-headless.
 """
 import json
+import re
 import subprocess
 import sys
 import wave
@@ -21,68 +23,18 @@ import cv2
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).parent))
-from echte_arbeiten import ROOT, WEB, eintraege, katalog  # noqa: E402
+from echte_arbeiten import ORT_TAGS, ROOT, RUF, SITE, TAGS, WEB, eintraege, katalog  # noqa: E402
+from kurzvideos_daten import NEU, SATZ  # noqa: E402
 
 W, H, FPS, SR = 1080, 1920, 30, 48000
 DAUER, TEXT_AB, ENDE_AB = 7.2, 1.5, 5.4
 ORIG = WEB / "_werkstatt/bilder/neue-bilder-2026-10-31"
-SATZ = dict(z.split("|") for z in """
-47|Bruchmosaik fasst die Türöffnung ein. Fertig gibt es das in keinem Baumarkt.
-48|Rinne unter dem Fenster, weiße Nische in der Trennwand.
-49|Ein helles Aluprofil schützt die Plattenkanten.
-50|Wer Farbe mag, bekommt Farbe: Marmoroptik in Blau.
-51|Boden und Bank tragen dasselbe Mosaik.
-52|Graue Steinoptik bis zur halben Wand, darüber Putz.
-53|Wandfliesen in Metalloptik. Hier noch im Bau.
-54|Sauber bis in die schrägen Ecken geschnitten.
-55|Streifen, Boden und Sitzbank im selben Ton.
-56|Große beige Fliesen. Klein, aber jeden Tag im Blick.
-57|Dazu ein Boden in warmem Braun.
-58|Der Boden in brauner Marmoroptik liegt in einer Fläche.
-59|Ornamentfliesen in Schwarz und Beige geben dem Bad Charakter.
-60|Hier entscheidet sich, ob das Wasser später richtig abläuft.
-61|Jede Reihe ist um eine halbe Fliese versetzt.
-62|Mosaikstreifen, Mosaikboden und Duschrinne hinter Glas.
-63|Eine Trennwand mit zwei Nischen teilt das Bad.
-64|Das blaue Dichtband sieht später niemand mehr. Es schützt die Ecken vor Wasser.
-65|Derselbe Raum, kurz nach dem Verlegen.
-66|Erst wenn alles heraus ist, sieht man den echten Untergrund.
-67|Große Fliesen in Taupe, dazu ein Boden in Holzoptik.
-68|Von oben sieht man, wie gleichmäßig das Muster läuft.
-69|Große Fliesen in Betonoptik verbinden beides.
-70|Bei Stein ist jedes Stück anders. Deshalb wird vorher ausgelegt.
-71|So fällt der Duschboden nur in eine Richtung.
-72|Stufen und Podest aus einem Guss.
-73|Altes heraus, Estrich frei. Ab hier wird neu aufgebaut.
-74|Eine Nische in der Wand statt Flaschen auf dem Wannenrand.
-75|Der Sockel ist aus derselben Fliese.
-76|Jede Fuge trifft die nächste.
-77|Diagonal verlegt, mit Bordüre und gefliester Fensterbank.
-78|Passend bis an die Treppe geschnitten.
-79|Der Mosaikboden gibt Halt, auch wenn es nass ist.
-80|Klemmen halten die Kanten gleich hoch, bis der Kleber fest ist.
-81|Rustikale Fliesen in warmen Farben, direkt am Beet.
-82|Der Duschboden fällt von allen Seiten zum Ablauf.
-83|Er läuft über Wand und Wannenverkleidung.
-84|Große helle Fliesen. Der Sockel kommt noch.
-85|Travertin, diagonal verlegt, mit dunklem Stein als Rahmen.
-86|Ein klarer Kontrast, dazu eine Dusche mit Rinne.
-87|Sieht warm aus und verträgt Wasser.
-88|Ohne Stufe, mit Duschrinne und gefliester Trennwand.
-89|Gerade verlegt, Fuge auf Fuge.
-90|Marmoroptik in Blau, dazu weiße Wände.
-91|Auch ein kleiner Raum kann etwas hermachen.
-92|Metallprofile fassen Nische und Kanten ein.
-93|Klassisch und zeitlos, diagonal verlegt.
-94|Schmale Fliesen in Anthrazit als Akzent.
-""".strip().splitlines())
-
 CSS = """@font-face{font-family:A;src:url(%s);font-weight:100 900}*{margin:0;box-sizing:border-box}
 body{width:1080px;height:1920px;font-family:A;color:#fff;position:relative;overflow:hidden}
-.o{position:absolute;inset:0 0 auto 0;height:900px;background:linear-gradient(rgba(8,13,28,.78),rgba(8,13,28,.62) 45%%,rgba(8,13,28,0))}
+.o{position:absolute;inset:0 0 auto 0;height:820px;background:linear-gradient(rgba(8,13,28,.34),rgba(8,13,28,.5) 35%%,rgba(8,13,28,.44) 62%%,rgba(8,13,28,0))}
 .k{position:absolute;left:64px;right:64px;top:250px}
 .c{display:inline-block;background:#dc2626;padding:12px 22px 14px;font-size:38px;font-weight:650;border-radius:5px}
-h1{font-size:100px;line-height:1.02;font-weight:760;letter-spacing:-.025em;margin-top:26px;text-wrap:balance}
+h1{font-size:100px;line-height:1.02;font-weight:760;letter-spacing:-.025em;margin-top:26px;text-wrap:balance;text-shadow:0 2px 6px rgba(8,13,28,.55),0 0 34px rgba(8,13,28,.6)}
 .s{position:absolute;left:64px;right:170px;bottom:440px;background:#fff;color:#0f172a;border-left:14px solid #dc2626;padding:28px 36px 32px;border-radius:5px;font-size:50px;line-height:1.22;font-weight:600;text-wrap:balance}
 .e{position:absolute;inset:0;background:rgba(8,13,28,.74)}
 .e div{position:absolute;left:64px;right:64px;top:560px;background:#fff;color:#0f172a;border-radius:8px;border-bottom:14px solid #dc2626;padding:60px 56px 62px}
@@ -208,9 +160,34 @@ def ueber(f, lage, deck, dy=0):
     return (f * (1 - a) + rgb * a)
 
 
+def alle():
+    """id -> (Überschrift, Satz im Video, Fotos)"""
+    r = {e["id"]: (e["titel"], SATZ[e["id"][3:]], e["quellen"]) for e in eintraege() if e["id"][3:] in SATZ}
+    for z in NEU.splitlines():
+        n, bild, kopf, satz, _, _, _ = z.split("|")
+        r[f"KV-{n}"] = (kopf, satz, bild.split(">"))
+    return r
+
+
+def texte():
+    """Beiträge zu den KV-Videos für alle Kanäle"""
+    r = {}
+    for nr, z in enumerate(NEU.splitlines()):
+        n, _, kopf, _, text, pfad, thema = z.split("|")
+        i, k = f"KV-{n}", (nr + 2) % 4
+        frage = ""
+        if text.endswith("?"):  # Frage am Schluss bekommt eine eigene Zeile und lädt zum Kommentieren ein
+            m = re.match(r"(.*[.!?:]) ([^.!?]+\?)$", text)
+            text, frage = m[1], f"\n\n{m[2]} Schreiben Sie es gern in die Kommentare."
+        voll = f"{kopf}\n\n{text} Echtes Foto von unserer Arbeit.{frage}\n\n{RUF[k]}: "
+        r[i] = {"titel": kopf, "instagram": f"{voll}Link in Bio.\n\n{TAGS[thema]} {ORT_TAGS[k]}",
+                "andere": f"{voll}{SITE}{pfad}?utm_source={{netz}}&utm_medium=social&utm_campaign={i.lower()}"}
+    return r
+
+
 def video(arg):
-    eid, ziel, titel, quellen = arg
-    ziel, kat, nr = Path(ziel), katalog(), int(eid[3:])
+    eid, ziel, titel, satz, quellen = arg
+    ziel, kat, nr = Path(ziel), katalog(), int(eid[3:]) + (3 if eid[0] == "K" else 0)
     tmp = ziel / f"_{eid}"
     tmp.mkdir(parents=True, exist_ok=True)
     paar = len(quellen) == 2
@@ -218,7 +195,7 @@ def video(arg):
     logo = (WEB / "public/images/logo/tezgel-logo.png").as_uri()
     css = CSS % (WEB / "src/app/fonts/archivo-variabel.woff2").as_uri()
     teile = {f"k{i}": f'<div class=o></div><div class=k><span class=c>{c}</span><h1>{titel}</h1></div>' for i, c in enumerate(chips)}
-    teile["s"] = f"<div class=s>{SATZ[eid[3:]]}</div>"
+    teile["s"] = f"<div class=s>{satz}</div>"
     teile["e"] = f'<div class=e><div><img src="{logo}"><h2>Termin vor Ort, kostenfrei</h2><p><b>tezgel.de</b><br>06441 / 44 83 567</p></div></div>'
     for n, b in teile.items():
         (tmp / f"{n}.html").write_text(f"<!doctype html><meta charset=utf-8><style>{css}</style>{b}", encoding="utf-8")
@@ -274,14 +251,15 @@ def main():
         d = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
         d.update(x.split("=") for x in sys.argv[2:])
         p.write_text(json.dumps(dict(sorted(d.items())), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        (ROOT / "posting/kurzvideo-texte.json").write_text(json.dumps(texte(), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print(len(d), "Kurzvideos")
         return
     ziel = Path(sys.argv[1]).resolve()
     ziel.mkdir(parents=True, exist_ok=True)
-    alle = {e["id"]: e for e in eintraege() if e["id"][3:] in SATZ}
-    ids = sys.argv[2:] or list(alle)
+    a = alle()
+    ids = sys.argv[2:] or list(a)
     with ProcessPoolExecutor(4) as ex:
-        for r in ex.map(video, [(i, str(ziel), alle[i]["titel"], alle[i]["quellen"]) for i in ids]):
+        for r in ex.map(video, [(i, str(ziel), *a[i]) for i in ids]):
             print(r, flush=True)
 
 
