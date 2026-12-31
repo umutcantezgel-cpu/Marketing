@@ -49,7 +49,8 @@ nb-063|Folie|.6|1
 nb-063|Flur|0|.35
 nb-120||.5|1
 leistungen-einstieg||0|.15""".splitlines()]
-MEHR = """.o{height:760px}h1{font-size:88px;margin-top:0}
+FRAGE = "<span class='v r f'>Häufige Frage</span>"  # über den Titeln von R201 bis R240
+MEHR = """.f{margin:0 0 26px!important}.o{height:760px}h1{font-size:88px;margin-top:0}
 .b{position:absolute;left:64px;right:170px;bottom:440px;background:#fff;color:#0f172a;border-left:14px solid #dc2626;padding:28px 36px 32px;border-radius:5px}
 .b h2{font-size:62px;line-height:1.08;font-weight:750;letter-spacing:-.02em;text-wrap:balance}.b h2 i{font-style:normal;color:#dc2626;margin-right:.32em}
 .b p{font-size:44px;line-height:1.28;margin-top:12px;font-weight:560;color:#1e2a44;text-wrap:balance}
@@ -92,7 +93,7 @@ def szenen_aus(rid):
         q = t.split("|")
         if len(q) == 3:
             zahl = f"<i>{nr}</i>" if any(z in titel.lower() for z in ("fünf", "vier dinge")) else ""
-            r.append([q[0], f"<h1>{titel}</h1>", f"<h2>{zahl}{q[1]}</h2><p>{q[2]}</p>", SZENE])
+            r.append([q[0], f"{FRAGE if 201 <= int(rid[1:]) <= 240 else ''}<h1>{titel}</h1>", f"<h2>{zahl}{q[1]}</h2><p>{q[2]}</p>", SZENE])
             if q[0].startswith("karte:"):  # Der Ortsname steht nur über der Karte, nie über einem Foto
                 titel = next((v for k, v in FOLGE.items() if titel.startswith(k + " ")), "Das machen wir für Sie")
         elif ">" in q[0]:

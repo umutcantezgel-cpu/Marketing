@@ -4,6 +4,7 @@ Je Block: Nr|Titel|Zielseite|Satz im Text|Frage|Hashtags, danach je Szene Foto|Z
 Tipp-Reels beginnen ab R37.
 """
 from orte import KARTE, LEISTUNG, lade
+from reels_fragen import FRAGEN
 
 STANDARD = "#fliesenleger #wetzlar #gießen #lahndill #mittelhessen"
 DATEN = """
@@ -897,7 +898,7 @@ def leistung_ort():
 
 
 def bloecke():
-    for b in DATEN.strip().split("\n\n"):
+    for b in (DATEN.strip() + "\n\n" + FRAGEN.strip()).split("\n\n"):
         kopf, *szenen = b.strip().split("\n")
         rid, titel, ziel, satz, frage, tags = kopf.split("|")
         yield {"id": rid, "titel": titel, "ziel": ziel, "satz": satz, "frage": frage, "tags": tags, "szenen": szenen}
