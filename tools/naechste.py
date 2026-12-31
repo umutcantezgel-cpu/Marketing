@@ -36,6 +36,10 @@ _O = [0, 1, 3, 2, 4, 7, 6, 10, 5, 8, 9, 11, 12]  # große und nahe Orte zuerst
 NEU2 = [f"R{x}" for n in range(13) for x in ([145 + _O[n]] + ([184 + n] if n < 9 else []) + [158 + _O[(n + 4) % 13], 171 + _O[(n + 8) % 13]])]
 _I = REELS.index("R88")
 REELS = REELS[:_I] + [x for a, b in zip(NEU2, REELS[_I:]) for x in (a, b)] + REELS[_I + len(NEU2):] + NEU2[len(REELS) - _I:]
+# R201 bis R240 (31.12.): Reihe „Häufige Frage“, ab R186 jedes zweite Reel, wichtige Fragen (Geld, Dauer, Dusche) zuerst.
+FRAGEN = [f"R{x}" for x in "205 216 222 238 208 201 221 213 212 239 206 224 233 236 204 225 202 217 215 207 234 235 223 211 227 240 219 209 214 231 220 226 203 237 229 218 230 210 232 228".split()]
+_I = REELS.index("R186")
+REELS = REELS[:_I] + [x for a, b in zip(FRAGEN, REELS[_I:]) for x in (a, b)] + REELS[_I + len(FRAGEN):] + FRAGEN[len(REELS) - _I:]
 STORY_TZ = "119 118 120 122 065 121 114 123 126 115 124 113 116 125 117".split()
 
 
