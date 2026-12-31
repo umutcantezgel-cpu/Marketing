@@ -76,31 +76,51 @@ def feed():
                "alt": p["alt"] if echt else alt[p["id"]] + ". Text im Bild: " + t["facebook"].split("\n")[0]}
 
 
-def offen(erledigt):
-    """Offene Posts für einen Kanal. Jeder zweite ist ein Reel: Bis 28.12. hatten Reels auf Instagram im Schnitt 143 Aufrufe, Karussells 31, Einzelbilder 18."""
-    alle = [x for x in feed() if x["id"] not in erledigt and x["id"][3:] not in JAHR]
-    r, p, seit = [x for x in alle if "reel" in x], [x for x in alle if "reel" not in x], 0
+def kurz(x, k):
+    """Fotopost als Kurzvideo (tools/kurzvideos.py): gleicher Text, aber „links/rechts“ wird zu „zuerst/danach“."""
+    if x["id"] not in k:
+        return x
+    x = {**x, "reel": k[x["id"]], "titel": x["instagram"].split("\n")[0]}
+    for n in ("instagram", "andere"):
+        for alt, neu in (("Links liegen", "Zuerst liegen"), ("Rechts das Ergebnis", "Danach das Ergebnis"), ("Links die Gewebebahnen", "Zuerst die Gewebebahnen"), (", rechts der neue Boden", ", danach der neue Boden")):
+            x[n] = x[n].replace(alt, neu)
+    x.pop("alt", None)
+    return x
+
+
+def offen(erledigt, videos=1):
+    """Offene Posts für einen Kanal. „videos“ = so viele Videos kommen auf einen Bildpost.
+
+    LinkedIn 1 zu 1. Instagram und Facebook seit 31.12. 4 zu 1, dazu Fotoposts als Kurzvideo: Bis dahin hatten Videos auf Instagram
+    in der Mitte 114 Aufrufe, Karussells 30, Einzelbilder 18.
+    """
+    k = lade("kurzvideos.json", {}) if videos > 1 else {}
+    alle = [kurz(x, k) for x in feed() if x["id"] not in erledigt and x["id"][3:] not in JAHR]
+    lang, kurze, p, seit = [x for x in alle if x["id"].startswith("R")], [x for x in alle if x["id"] in k], [x for x in alle if "reel" not in x], 0
+    r = [x for paar in zip(lang, kurze) for x in paar] + lang[len(kurze):] + kurze[len(lang):]
     for i in reversed(erledigt):
-        if i.startswith("R") or seit == 1:
+        if not i.startswith("R") and i not in k:
             break
         seit += 1
     while r or p:
-        if r and (seit >= 1 or not p):
+        if r and (seit < videos or not p):
             yield r.pop(0)
-            seit = 0
+            seit += 1
         else:
             yield p.pop(0)
-            seit += 1
+            seit = 0
 
 
-def auswahl(erledigt, anzahl, naechster):
+def auswahl(erledigt, anzahl, naechster, videos=1):
     """Paare aus Post und Termin. Neujahrsposts kommen erst dran, wenn der Termin selbst im neuen Jahr liegt, dann vor allen anderen Bildposts."""
-    f, jahr = list(offen(erledigt)), [x for x in feed() if x["id"][3:] in JAHR and x["id"] not in erledigt]
+    f, jahr = list(offen(erledigt, videos)), [x for x in feed() if x["id"][3:] in JAHR and x["id"] not in erledigt]
     for _ in range(anzahl):
         if not f and not jahr:
             return
         t = naechster()
-        if jahr and t.year >= 2027 and not (f and "reel" in f[0]):
+        if jahr and t.year >= 2027 and jahr[0]["id"] == "TZ-111":  # Neujahrsgruß als allererster Post im neuen Jahr
+            f.insert(0, jahr.pop(0))
+        elif jahr and t.year >= 2027 and not (f and "reel" in f[0]):
             posts = [jahr.pop(0)] + [y for y in f if "reel" not in y]  # die übrigen Bildposts rücken einen Platz weiter, der Wechsel mit den Reels bleibt
             f = [y if "reel" in y else posts.pop(0) for y in f] + posts
         if f:
@@ -197,7 +217,7 @@ def main():
             v.append(termin(v, max([y + TAKT for y in v if y > jetzt()] + [jetzt() + timedelta(minutes=10)]), k))
             return v[-1]
 
-        for x, t in auswahl(stand["feed" if k == "instagram" else "facebook"], int(arg[1]), naechster):
+        for x, t in auswahl(stand["feed" if k == "instagram" else "facebook"], int(arg[1]), naechster, 4):
             x["text"] = x["instagram"] if k == "instagram" else x["andere"].replace("{netz}", "facebook")
             x["bild"] = x["bild_ig"] if k == "instagram" else x["bild_fl"] or x["bild_ig"]
             for y in ("instagram", "andere", "bild_ig", "bild_fl", "pdf"):
