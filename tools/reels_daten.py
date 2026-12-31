@@ -5,6 +5,7 @@ Tipp-Reels beginnen ab R37.
 """
 from orte import KARTE, LEISTUNG, lade
 from reels_fragen import FRAGEN
+from reels_runde2 import RUNDE2
 
 STANDARD = "#fliesenleger #wetzlar #gießen #lahndill #mittelhessen"
 DATEN = """
@@ -898,7 +899,7 @@ def leistung_ort():
 
 
 def bloecke():
-    for b in (DATEN.strip() + "\n\n" + FRAGEN.strip()).split("\n\n"):
+    for b in (DATEN.strip() + "\n\n" + FRAGEN.strip() + "\n\n" + RUNDE2.strip()).split("\n\n"):
         kopf, *szenen = b.strip().split("\n")
         rid, titel, ziel, satz, frage, tags = kopf.split("|")
         yield {"id": rid, "titel": titel, "ziel": ziel, "satz": satz, "frage": frage, "tags": tags, "szenen": szenen}
