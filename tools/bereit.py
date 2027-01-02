@@ -12,7 +12,9 @@ W = pathlib.Path(__file__).resolve().parent.parent
 HOCH = W / "posting/hochgeladen.json"
 
 
-def ids(hoch, kanal, pid):
+def ids(hoch, kanal, pid, pdf=False):
+    if pdf:  # LinkedIn-PDF steht unter li:<ID>; die Bilder des Posts passen dafür nicht
+        return [hoch["li:" + pid]] if isinstance(hoch.get("li:" + pid), str) else hoch.get("li:" + pid)
     for k in {"instagram": ("ig:",), "facebook": ("fl:",), "linkedin": ("li:", "fl:")}[kanal] + ("",):
         if k + pid in hoch:
             v = hoch[k + pid]
@@ -31,7 +33,7 @@ def zeige(kanal, rest):
         if "reel" in d:
             assets = [{"video": {"id": d["reel"], "metadata": {**({} if kanal == "linkedin" else {"thumbnailOffset": 2200}), "title": d["titel"]}}}]
         else:
-            liste = ids(hoch, kanal, pid)
+            liste = ids(hoch, kanal, pid, "pdf" in d)
             if not liste:
                 print("!! noch nicht hochgeladen:", d.get("pdf") or d.get("bild"))
                 continue

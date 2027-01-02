@@ -104,6 +104,7 @@ def offen(erledigt, videos=1):
 
     LinkedIn 1 zu 1. Instagram und Facebook seit 31.12. 4 zu 1, dazu Fotoposts als Kurzvideo: Bis dahin hatten Videos auf Instagram
     in der Mitte 114 Aufrufe, Karussells 30, Einzelbilder 18.
+    Instagram seit 2.1.2027 nur noch Videos, Bildposts erst danach: Videos lagen in der Mitte bei 120 Aufrufen, Bilder bei 7.
     """
     k = lade("kurzvideos.json", {}) if videos > 1 else {}
     alle = [kurz(x, k) for x in feed() if x["id"] not in erledigt and x["id"][3:] not in JAHR]
@@ -232,7 +233,7 @@ def main():
             v.append(termin(v, max([y + TAKT for y in v if y > jetzt()] + [jetzt() + timedelta(minutes=10)]), k))
             return v[-1]
 
-        for x, t in auswahl(stand["feed" if k == "instagram" else "facebook"], int(arg[1]), naechster, 4):
+        for x, t in auswahl(stand["feed" if k == "instagram" else "facebook"], int(arg[1]), naechster, 1000 if k == "instagram" else 4):
             x["text"] = x["instagram"] if k == "instagram" else x["andere"].replace("{netz}", "facebook")
             x["bild"] = x["bild_ig"] if k == "instagram" else x["bild_fl"] or x["bild_ig"]
             for y in ("instagram", "andere", "bild_ig", "bild_fl", "pdf"):
